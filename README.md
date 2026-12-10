@@ -4,6 +4,11 @@ Aplikasi untuk BPBD agar informasi resmi MAGMA Indonesia sampai ke orang yang ha
 
 > Sumber data: MAGMA Indonesia, PVMBG. Aplikasi ini bukan kanal peringatan resmi PVMBG dan tidak memprakirakan status maupun sebaran abu.
 
+## Mulai di sini
+1. Baca **[docs/CATATAN_TIM.md](docs/CATATAN_TIM.md)**: hasil cek API, aturan kerja tim, pembeda Jangkau.
+2. `cp .env.example .env`. Anggota selain pemegang kredensial: biarkan `JANGKAU_MODE=replay`.
+3. Backend: `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload` → `GET /api/health`, `GET /api/status-gunung`.
+
 ## Dokumen
 - [PRD.md](PRD.md): masalah, pengguna, batasan, fitur P0/P1/P2, arsitektur, jadwal.
 - [docs/MEGA_PROMPT.md](docs/MEGA_PROMPT.md): aturan keras, kontrak antar-modul, tugas per agen/orang.
