@@ -33,3 +33,6 @@ data/raw/
 Thumbs.db
 .vscode/
 .idea/
+
+# Token & cache lokal backend
+.cache/
