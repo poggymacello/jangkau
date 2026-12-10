@@ -1,0 +1,35 @@
+# Rahasia
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dokumentasi API MAGMA dari panitia (jangan dipublikasikan)
+docs/api-magma/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Data mentah besar (hasil pra-hitung yang kecil boleh di-commit)
+data/raw/
+*.tif
+*.pbf
+*.sqlite-journal
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
