@@ -34,5 +34,26 @@ docs/                 dokumentasi wajib lomba
 - Hanya endpoint yang ada di dokumentasi API resmi.
 - Catat setiap asisten AI yang dipakai di `docs/AI.md`.
 
-## Jadwal
-Klinik API Kam 10 Des · hackathon 10–13 Des · bekukan fitur Sab 12 Des 21.00 · kumpul Min 13 Des sore (batas sebelum 14 Des) · final Sel 15 Des, Bandung.
+> 🏆 **Dibuat untuk [MAGMA API Hackathon 2026](https://magma.esdm.go.id)**
+> Kompetisi pengembangan aplikasi berbasis API MAGMA Indonesia yang diselenggarakan oleh
+> Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementerian ESDM.
+> Tema: *Geological Disaster Resilience* · Masa pengembangan: 10–13 Desember 2026.
+>
+> ⚠️ Jangkau **bukan** aplikasi resmi PVMBG dan **bukan** kanal peringatan resmi PVMBG.
+> Sumber data: MAGMA Indonesia, PVMBG.
+
+## Tim Tangkuban Tech
+
+| Nama | Kampus | Peran | GitHub |
+| --- | --- | --- | --- |
+| Mohammed Ari Aziz | Institut Teknologi Bandung | Ketua tim · Data & parser rekomendasi | [@ARI_USERNAME](https://github.com/ARI_USERNAME) |
+| Poggy | Institut Teknologi Bandung | Backend lead · Gerbang MAGMA & mesin zona | [@poggymacello](https://github.com/poggymacello) |
+| Fayadh | Institut Teknologi Bandung | Frontend · Dashboard BPBD | [@FAYADH_USERNAME](https://github.com/FAYADH_USERNAME) |
+| Omar Abidi | Telkom University | Frontend · Lembar lapangan (PWA) | [@omar-abidi-dev](https://github.com/omar-abidi-dev) |
+| Syauqi | KAMPUS_SYAUQI | Validasi masalah & pitch | [@SYAUQI_USERNAME](https://github.com/SYAUQI_USERNAME) |
+
+## Hak Kekayaan Intelektual
+
+Sesuai Peraturan MAGMA API Hackathon 2026 (Bagian 9), hak ekonomi atas hasil karya ini
+dialihkan kepada PVMBG – Badan Geologi – Kementerian ESDM. Hak moral tetap pada tim pengembang.
+Komponen pihak ketiga tetap tunduk pada lisensinya masing-masing (lihat daftar komponen).
