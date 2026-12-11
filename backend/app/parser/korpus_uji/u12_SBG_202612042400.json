@@ -1,0 +1,20 @@
+{
+  "id": "u12_SBG_202612042400",
+  "gunung": "Sumbing",
+  "kode": "SBG",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/f360bcb0-6e3a-423c-be9e-97c2305e7796/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak mendekati dan bermalam di Kawah G. Sumbing.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

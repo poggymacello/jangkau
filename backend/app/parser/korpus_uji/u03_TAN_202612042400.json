@@ -1,0 +1,20 @@
+{
+  "id": "u03_TAN_202612042400",
+  "gunung": "Tandikat",
+  "kode": "TAN",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/04b0f90f-0e69-43ca-9c08-85668d22980e/detail",
+  "teks": "Pengunjung/wisatawan agar berhati-hati ketika berada di lokasi kawah karena struktur batunya labil dan mudah lepas serta tidak berkemah di dasar kawah karena dimungkinkan terdapat gas vulkanik beracun pada malam hari terutama pada saat cuaca buruk.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

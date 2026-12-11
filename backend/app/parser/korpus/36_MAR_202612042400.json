@@ -1,0 +1,20 @@
+{
+  "id": "36_MAR_202612042400",
+  "gunung": "Marapi",
+  "kode": "MAR",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/e6b5d66d-4e5f-4560-bdf0-b1d1b1fb9c8c/detail",
+  "teks": "1. Masyarakat di sekitar G. Marapi dan pendaki/pengunjung/wisatawan agar tidak memasuki dan tidak melakukan kegiatan di dalam wilayah radius 3 km dari pusat erupsi (Kawah Verbeek) G. Marapi.\n2. Masyarakat yang bermukim di sekitar lembah/aliran/bantaran sungai-sungai yang berhulu di puncak G. Marapi agar selalu mewaspadai potensi ancaman bahaya lahar yang dapat terjadi terutama di saat musim hujan.\n3. Jika terjadi hujan abu maka masyarakat diimbau untuk menggunakan masker penutup hidung dan mulut untuk menghindari gangguan saluran pernapasan (ISPA), serta perlengkapan lain untuk melindungi mata dan kulit. Selain itu agar mengamankan sarana air bersih serta membersihkan atap rumah dari abu vulkanik yang tebal agar tidak roboh\n4. Seluruh pihak agar menjaga suasana yang kondusif di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah.\n5. Pemerintah Daerah Kota Bukittinggi, Kota Padang Panjang, Kabupaten Tanah Datar, dan Kabupaten Agam agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi di Bandung atau dengan Pos Pengamatan G. Marapi di Jl. Prof. Hazairin No.168 Bukittinggi untuk mendapatkan informasi langsung tentang aktivitas G. Marapi.\n6. Masyarakat dapat memantau perkembangan aktivitas dan rekomendasi G. Marapi melalui aplikasi android MAGMA Indonesia yang dapat diunduh dari Google Playstore atau melalui website https://magma.esdm.go.id, https://vsi.esdm.go.id, dan https://geologi.esdm.go.id.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "pusat erupsi",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": "Kawah Verbeek = kawah puncak Marapi"
+  }
+}

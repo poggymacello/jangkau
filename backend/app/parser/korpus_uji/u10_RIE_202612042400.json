@@ -1,0 +1,20 @@
+{
+  "id": "u10_RIE_202612042400",
+  "gunung": "Inierie",
+  "kode": "RIE",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/97c5296d-dc41-4cb9-9987-aaba7b643a37/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak memasuki dan bermalam di kawah puncak G. Inierie.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "41_DIE_202612042400",
+  "gunung": "Dieng",
+  "kode": "DIE",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/f0d5ab23-dbd8-4c30-b12a-c710b25421e4/detail",
+  "teks": "1.\tMasyarakat dan pengunjung/wisatawan agar tidak memasuki wilayah radius 200 meter dari pusat Kawah Sileri dan tidak diperbolehkan bermalam di sekitar kawah.\n2.\tMasyarakat dan pengunjung/wisatawan agar tidak memasuki Kawah Timbang, mewaspadai gas beracun yang dapat mengalir ke bagian hilir kawah, dan juga agar waspada saat melakukan penggalian tanah di sekitarnya karena berpotensi terancam gas CO2 beracun.\n3.\tMasyarakat dan pengunjung/wisatawan agar tidak memasuki kawah-kawah lainnya di kompleks G. Dieng yang berpotensi terjadi erupsi freatik dan/atau memiliki konsentrasi gas tinggi yang berbahaya bagi kehidupan.\n4.\tSeluruh pihak agar menjaga suasana yang kondusif di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah.\n5.\tPemerintah Daerah Kabupaten Banjarnegara, Kabupaten Wonosobo, dan Kabupaten Batang agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) di Bandung atau dengan Pos Pengamatan Gunungapi Dieng di Desa Karang Tengah, Kecamatan Batur, Kabupaten Banjarnegara, Telepon (HP) 082330123236, untuk mendapatkan informasi langsung tentang aktivitas G. Dieng.\n6.\tMasyarakat agar memantau perkembangan aktivitas dan rekomendasi G. Dieng melalui Media Sosial Badan Geologi (IG: badan.geologi, X: badan geologi_, FB: Badan Geologi, Youtube: BadanGeologiBG, WA channel: Badan Geologi Kementerian ESDM dan Threads: Badan Geologi ? KESDM) serta melalui website Badan Geologi: https://geologi.esdm.go.id/pvmbg, Magma Indonesia: https://magma.esdm.go.id, dan Portal Mitigasi Bencana: https://vsi.esdm.go.id/portalmbg/.",
+  "harapan": {
+    "radius_km": 0.2,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "pusat Kawah Sileri; Kawah Timbang dan kawah lain tidak dipetakan"
+  }
+}

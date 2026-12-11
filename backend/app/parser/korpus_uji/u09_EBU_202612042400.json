@@ -1,0 +1,20 @@
+{
+  "id": "u09_EBU_202612042400",
+  "gunung": "Ebulobo",
+  "kode": "EBU",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/2e8f9b6e-c72b-431f-8ba6-f19b2a95b52c/detail",
+  "teks": "1. Masyarakat di sekitar G. Ebulobo dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun.  \n2. Masyarakat yang ada di sekitar G. Ebulobo dan seluruh pihak agar menjaga kondusifitas suasana di masyarakat, tidak menyebarkan narasi bohong (hoax) dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah. \n3. Pemerintah Daerah Provinsi/Kabupaten agar selalu berkoordinasi dengan Pos Pengamatan  G. Ebulobo yang berada  di Desa Kelewae, Kecamatan Boawae, Kabupaten Nagekeo, Nusa Tenggara Timur atau dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung.\n4. Informasi dan perkembangan aktivitas vulkanik G. Ebulobo dapat diakses melalui aplikasi MAGMA Indonesia yang dapat diunduh di Google Playstore atau melalui website https://magma.esdm.go.id, https://vsi.esdm.go.id dan website Badan Geologi https://geologi.esdm.go.id serta media sosial Badan Geologi.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

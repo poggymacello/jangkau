@@ -1,0 +1,20 @@
+{
+  "id": "u04_ROK_202612042400",
+  "gunung": "Rokatenda",
+  "kode": "ROK",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/e7fd7d5b-c4a0-4884-aba5-d9357c7fdee4/detail",
+  "teks": "1. Masyarakat disekitar G. Rokatenda dan wisatawan dihimbau agar tidak melakukan kegiatan di sekitar kawah G . Rokatenda untuk menghindari ancaman gas beracun  maupun disekitar lembah/sungai yang berhulu di G. Rokatenda untuk menghindari banjir lahar akibat hujan.\n2. Masyarakat agar senantiasa mengikuti arahan pemerintah daerah setempat serta tidak mempercayai isu-isu mengenai aktivitas G. Rokatenda yang tidak jelas sumbernya.\n3. Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi akan selalu berkoordinasi dengan BNPB, pemerintah setempat, BPBD provinsi Nusa Tenggara Timur dan BPBD Kab Sikka dalam memberikan informasi tentang aktivitas G. Rokatenda.\n4. Masyarakat maupun BNPB, BPBD,  provinsi Nusa Tenggara Timur, BPBD Kab Sikka dan instansi terkait lainnya dapat memantau perkembangan tingkat aktivitas maupun rekomendasi G. Rokatenda setiap saat melalui Magma Indonesia yang dapat diakses melalui website https://magma.esdm.go.id atau apps di Android Magma Indonesia yang dapat diunduh di Google Play Store.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

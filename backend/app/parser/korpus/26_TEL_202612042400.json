@@ -1,0 +1,20 @@
+{
+  "id": "26_TEL_202612042400",
+  "gunung": "Bur Ni Telong",
+  "kode": "TEL",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/633be4e2-6e30-4ef4-92f0-f29268908c42/detail",
+  "teks": "Masyarakat dan pengunjung/pendaki gunungapi burni telong tidak memasuki area kawah Bur Ni Telong dalam radius 300 meter dan tidak berada di daerah fumarola dan solfatara karena konsentrasi gas yang dapat membahayahkan kehidupan.",
+  "harapan": {
+    "radius_km": 0.3,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

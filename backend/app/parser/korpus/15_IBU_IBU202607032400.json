@@ -1,0 +1,25 @@
+{
+  "id": "15_IBU_IBU202607032400",
+  "gunung": "Ibu",
+  "kode": "IBU",
+  "jenis": "VAR",
+  "nomor": "IBU202607032400",
+  "tanggal": "2026-07-03",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/91a6387c-af56-4032-be60-ba9d87d92893/detail",
+  "teks": "1. Masyarakat di sekitar G. Ibu dan pengunjung/wisatawan agar tidak beraktivitas di dalam radius 2 km dan perluasan sektoral berjarak 3.5 km ke arah bukaan kawah di bagian utara dari kawah aktif G. Ibu.\n2. Jika terjadi hujan abu, masyarakat yang beraktivitas di luar rumah disarankan untuk menggunakan pelindung hidung, mulut (masker) dan mata (kacamata).\n3. Seluruh pihak agar menjaga kondusivitas suasana di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat agar selalu mengikuti arahan dari Pemerintah Daerah.\n4. Pemerintah Kabupaten Halmahera Barat agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi di Bandung atau dengan Pos Pengamatan G. Ibu di Gam Ici untuk mendapatkan informasi langsung tentang aktivitas G. Ibu.\n5. Masyarakat, instansi pemerintah, maupun instansi terkait lainnya dapat memantau perkembangan aktivitas maupun rekomendasi G. Ibu melalui aplikasi android Magma Indonesia, https://geologi.esdm.go.id www.vsi.esdm.go.id atau , dan media sosial PVMBG (facebook, twitter, dan instagram).",
+  "harapan": {
+    "radius_km": 2,
+    "pusat": "kawah",
+    "sektor_semua": [
+      {
+        "arah": "utara",
+        "km": 3.5
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "u11_PEU_202612042400",
+  "gunung": "Peut Sague",
+  "kode": "PEU",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/481f28a1-0319-4be0-9253-6623c668a2ff/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak memasuki dan bermalam di kawasan puncak G. Peut Sagoe.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

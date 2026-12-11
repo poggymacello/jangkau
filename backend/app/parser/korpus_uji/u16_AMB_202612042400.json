@@ -1,0 +1,20 @@
+{
+  "id": "u16_AMB_202612042400",
+  "gunung": "Ambang",
+  "kode": "AMB",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/b73ae265-4863-4310-b113-cfb85d71c2c1/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak  mendekati dan bermalam di sekitar kawah G. Ambang serta tidak mendekati lubang tembusan gas untuk menghindari potensi bahaya gas beracun.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

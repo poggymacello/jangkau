@@ -1,0 +1,29 @@
+{
+  "id": "09_LWK_202411031200",
+  "gunung": "Lewotobi Laki-laki",
+  "kode": "LWK",
+  "jenis": "VAR",
+  "nomor": "202411031200",
+  "tanggal": "2024-11-03",
+  "sumber": "Respons API MAGMA v2 (VAR) tersimpan di fixtures/lewotobi_nov2024/var.json",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/90298b87-6737-42a9-b73f-db68ad99c3c1/detail",
+  "teks": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606.",
+  "harapan": {
+    "radius_km": 3.5,
+    "pusat": "pusat erupsi",
+    "sektor_semua": [
+      {
+        "arah": "utara - timur laut",
+        "km": 4
+      },
+      {
+        "arah": "timur laut",
+        "km": 5
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

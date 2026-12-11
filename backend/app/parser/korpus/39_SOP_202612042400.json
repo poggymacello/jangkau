@@ -1,0 +1,46 @@
+{
+  "id": "39_SOP_202612042400",
+  "gunung": "Soputan",
+  "kode": "SOP",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/1b24505c-4cec-46ac-ad41-29ea841abd36/detail",
+  "teks": "(1)Masyarakat di sekitar G. Soputan maupun pengunjung/wisatawan/pendaki agar tidak beraktivitas di dalam radius 1.5 km dari puncak G. Soputan dan dalam wilayah sektoral arah barat-baratlaut sejauh 2.5 km yang merupakan daerah bukaan kawah, guna menghindari ancaman leleran lava dan awan panas guguran.     \n(2)Masyarakat yang bermukim/beraktivitas disekitar bantaran sungai yang berhulu di sekitar lereng G. Soputan juga di rekomendasikan agar mewaspadai terjadinya ancaman aliran lahar terutama ketika musim hujan, beberapa sungai yang perlu diwaspadai  di antaranya adalah S. Ranowangko, S. Lawian,  S. Popang dan Londola Kelewahu.     \n(3)Jika terjadi hujan abu, masyarakat dianjurkan menggunakan masker penutup hidung dan mulut, guna mengantisipasi terhadap gangguan saluran pernapasan.",
+  "harapan": {
+    "radius_km": 1.5,
+    "pusat": "puncak",
+    "sektor_semua": [
+      {
+        "arah": "barat - barat laut",
+        "km": 2.5
+      }
+    ],
+    "sungai": [
+      {
+        "nama": "Ranowangko",
+        "jarak_km": null,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Lawian",
+        "jarak_km": null,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Popang",
+        "jarak_km": null,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Londola Kelewahu",
+        "jarak_km": null,
+        "sempadan_m": null
+      }
+    ],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "16_SLA_202612042400",
+  "gunung": "Slamet",
+  "kode": "SLA",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/c26c9fa9-f4de-4b3e-8fe5-c39291816c9a/detail",
+  "teks": "Masyarakat dan pengunjung/wisatawan tidak berada/beraktivitas dalam radius 2 km dari kawah puncak G. Slamet.",
+  "harapan": {
+    "radius_km": 2,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

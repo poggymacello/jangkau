@@ -1,0 +1,20 @@
+{
+  "id": "u14_LER_202612042400",
+  "gunung": "Lereboleng",
+  "kode": "LER",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/855ae22b-0a49-4603-bf62-85f2948c01ee/detail",
+  "teks": "\n1) Masyarakat dan pengunjung/wisatawan tidak memasuki dan bermalam di kawasan puncak G. Lereboleng.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

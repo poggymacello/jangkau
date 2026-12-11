@@ -1,0 +1,25 @@
+{
+  "id": "40_SIN_202612042400",
+  "gunung": "Sinabung",
+  "kode": "SIN",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/cb191b3e-6c90-4c13-a6dd-c6344bb5dfe5/detail",
+  "teks": "1. Masyarakat dan pengunjung/wisatawan agar tidak melakukan aktivitas pada desa-desa yang sudah direlokasi, serta lokasi di dalam radius radial 3 km dari puncak G.Sinabung, serta radius 4 km untuk sektoral selatan-timur\n2. Masyarakat yang berada dan bermukim di dekat sungai-sungai yang berhulu di G. Sinabung agar tetap waspada terhadap bahaya lahar.\n3. Pemerintah Daerah Kabupaten Karo agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi atau Pos Pengamatan Gunung api Sinabung",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "puncak",
+    "sektor_semua": [
+      {
+        "arah": "selatan - timur",
+        "km": 4
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "desa yang sudah direlokasi tidak dipetakan"
+  }
+}

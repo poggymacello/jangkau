@@ -58,6 +58,10 @@ def buat_zona(k: Kejadian, g: Gunung) -> Zona:
         geom=geom,
         radius_km=hasil.radius_km,
         sektor=hasil.sektor,
+        sektor_semua=hasil.sektor_semua,
+        sungai=hasil.sungai,
+        alasan_cek="; ".join(dict.fromkeys(
+            ([hasil.alasan] if hasil.perlu_cek else []) + catatan)),
         perlu_cek=hasil.perlu_cek or bool(catatan) or kosong,
         label=label_zona(k.nomor, k.waktu_terbit.date().isoformat()),
         teks_asli=k.teks_rekomendasi or "",

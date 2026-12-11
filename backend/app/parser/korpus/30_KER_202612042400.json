@@ -1,0 +1,20 @@
+{
+  "id": "30_KER_202612042400",
+  "gunung": "Kerinci",
+  "kode": "KER",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/5af95765-6ca5-4a21-add5-a4a5a12a8aed/detail",
+  "teks": "1. Masyarakat di sekitar Gunung Api Kerinci dan pengunjung/wisatawan tidak diperbolehkan mendaki kawah yang ada dipuncak Gunung Api Kerinci di dalam radius 3 km dari kawah aktif (masyarakat dilarang beraktivitas di dalam radius bahaya/KRB III). Terkait potensi bahaya Gas Vulkanik konsentrasi tinggi serta lontaran batuan jika terjadi erupsi tiba-tiba tanpa didahului oleh gejala kenaikan aktivitas yang jelas.\n2. Sebaiknya jalur penerbangan di sekitar Gunung Api Kerinci dihindari karena sewaktu-waktu masih memiliki potensi letusan abu dengan ketinggian yang dapat mengganggu jalur penerbangan.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "teks juga merujuk kawasan rawan bencana III"
+  }
+}

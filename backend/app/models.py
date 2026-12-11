@@ -52,12 +52,29 @@ class Kejadian(BaseModel):
 
 
 class SektorParser(BaseModel):
-    arah: str                 # mis. "tenggara"
+    arah: str                 # mis. "tenggara" atau rentang "barat daya - barat laut"
     km: float
 
 
+class SungaiParser(BaseModel):
+    """Alur sungai yang disebut rekomendasi. TIDAK digambar (belum ada geometri sungai)."""
+    nama: str                 # mis. "Besuk Kobokan", "Boyong" (tanpa awalan "Sungai"/"S.")
+    jarak_km: Optional[float] = None    # "sejauh 13 km dari puncak"; None bila tidak disebut
+    sempadan_m: Optional[float] = None  # "500 meter dari tepi sungai"
+
+
+class RadiusLain(BaseModel):
+    """Radius dari pusat selain koordinat gunung (pulau baru, gunung lain). Tidak digambar."""
+    km: float
+    pusat: str                # mis. "pulau baru", "G. Barujari"
+
+
 class HasilParser(BaseModel):
-    """Format keluaran parser rekomendasi (MEGA_PROMPT §3). Diisi modul parser (tim data)."""
+    """Format keluaran parser rekomendasi (MEGA_PROMPT §3). Diisi modul parser (tim data).
+
+    Perluasan aditif (Des 2026): `sektor_semua`, `sungai`, `radius_lain`. Field lama
+    tetap: `sektor` = sektor pertama dari `sektor_semua` agar kode lama tetap jalan.
+    """
     radius_km: Optional[float] = None
     sektor: Optional[SektorParser] = None
     pusat: str = "kawah"
@@ -65,6 +82,9 @@ class HasilParser(BaseModel):
     perlu_cek: bool = True
     alasan: str = ""
     teks_asli: str
+    sektor_semua: list[SektorParser] = Field(default_factory=list)
+    sungai: list[SungaiParser] = Field(default_factory=list)
+    radius_lain: list[RadiusLain] = Field(default_factory=list)
 
 
 class Zona(BaseModel):
@@ -74,6 +94,9 @@ class Zona(BaseModel):
     geom: dict[str, Any]      # GeoJSON geometry
     radius_km: Optional[float] = None
     sektor: Optional[SektorParser] = None
+    sektor_semua: list[SektorParser] = Field(default_factory=list)   # aditif: semua sektor yakin
+    sungai: list[SungaiParser] = Field(default_factory=list)         # aditif: hanya teks, tidak digambar
+    alasan_cek: str = ""      # aditif: alasan perlu_cek dari parser/engine
     perlu_cek: bool = True
     disetujui_oleh: Optional[str] = None
     label: str                # "Berdasarkan rekomendasi PVMBG no. {nomor}" — JANGAN "KRB", JANGAN "aman"

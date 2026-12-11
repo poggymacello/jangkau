@@ -1,0 +1,25 @@
+{
+  "id": "50_KRA_202611261200",
+  "gunung": "Anak Krakatau",
+  "kode": "KRA",
+  "jenis": "VAR",
+  "nomor": "202611261200",
+  "tanggal": "2026-11-26",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/e68c3885-4796-4353-bd35-5ebc347394ff/detail",
+  "teks": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten).",
+  "harapan": {
+    "radius_km": 5,
+    "pusat": "pusat erupsi",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [
+      {
+        "km": 1,
+        "pusat": "pulau baru"
+      }
+    ],
+    "perlu_cek": true,
+    "catatan_label": "radius 1 km dari pulau baru (pusat lain)"
+  }
+}

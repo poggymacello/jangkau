@@ -1,0 +1,20 @@
+{
+  "id": "22_PAP_202612042400",
+  "gunung": "Papandayan",
+  "kode": "PAP",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/f5c3045c-1289-4b8c-8cdd-ae4a52128ce4/detail",
+  "teks": "A.\tMasyarakat di sekitar G. Papandayan dan pengunjung, wisatawan, pendaki tidak diperbolehkan beraktivitas dan menginap dalam kawasan bukaan kawah aktif yang ada di dalam kompleks G. Papandayan yaitu : Kawah Baru, Kawah Emas, Kawah Nangklak, Kawah Manuk/Balagadama dalam radius 500 meter, serta ketika cuaca mendung dan hujan.\n\nB.\tMasyarakat di sekitar G. Papandayan, pedagang, wisatawan, pendaki, dan pengelola wisata G. Papandayan agar mewaspadai terjadinya letusan freatik yang bersifat tiba-tiba dan  tanpa didahului oleh gejala-gejala vulkanik yang jelas.",
+  "harapan": {
+    "radius_km": 0.5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "radius dari empat kawah bernama"
+  }
+}

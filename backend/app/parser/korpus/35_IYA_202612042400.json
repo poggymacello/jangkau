@@ -1,0 +1,20 @@
+{
+  "id": "35_IYA_202612042400",
+  "gunung": "Iya",
+  "kode": "IYA",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/eb317a28-b777-44dc-88f3-d8b561db8086/detail",
+  "teks": "1) Masyarakat di sekitar G.iya dan Pengunjung/wisatawan di rekomendasikan agar tidak mendekati kawasan dan tidak melakukan aktivitas baik darat dan laut dalam radius 2 km dari kawah Aktif Gunung Iya, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun",
+  "harapan": {
+    "radius_km": 2,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

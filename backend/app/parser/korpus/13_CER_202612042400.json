@@ -1,0 +1,20 @@
+{
+  "id": "13_CER_202612042400",
+  "gunung": "Ciremai",
+  "kode": "CER",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/e73c8022-7047-45d9-92fd-19e55d8f6a40/detail",
+  "teks": "Masyarakat dan pengunjung/wisatawan agar tidak turun ke dasar kawah, dan hanya dapat beraktivitas di sepanjang bibir kawah dengan waktu yang tidak terlalu lama, terkait dengan potensi bahaya gas vulkanik konsentrasi tinggi",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

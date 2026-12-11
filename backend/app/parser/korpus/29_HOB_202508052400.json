@@ -1,0 +1,20 @@
+{
+  "id": "29_HOB_202508052400",
+  "gunung": "Hobal",
+  "kode": "HOB",
+  "jenis": "VAR",
+  "nomor": "202508052400",
+  "tanggal": "2025-08-05",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/7e6529b8-e9f7-42e6-8229-43942d03b819/detail",
+  "teks": "REKOMENDASI\n\n1. Masyarakat di sekitar G. Ile Werung maupun pengunjung/wisatawan untuk mewaspadai di sekitar area lokasi bualan 29 November 2021. Masyarakat direkomendasikan untuk tidak mendekati dan mengunjungi kawah puncak G. Ile Werung. \n\n2. Pemerintah Daerah (BPBD) agar selalu berkoordinasi dengan Pos Pengamatan  G. Ile Werung yang berada  di Desa Tubuk Rajan, Kecamatan Atadei, Kabupaten Lembata, NTT atau dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi di Bandung. \n\n3. Masyarakat agar tidak terpancing dengan berita yang tidak jelas sumbernya (Hoaks).\nInformasi mengenai aktivitas gunung api, gempabumi, dan gerakan tanah di Indonesia terkini dapat diperoleh melalui aplikasi/Website Magma Indonesia (https://magma.esdm.go.id) dan media sosial PVMBG (Facebook, Twitter, dan Instagram pvmbg_).",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

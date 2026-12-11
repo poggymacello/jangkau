@@ -1,0 +1,20 @@
+{
+  "id": "23_RAN_202612022400",
+  "gunung": "Anak Ranakah",
+  "kode": "RAN",
+  "jenis": "VAR",
+  "nomor": "202612022400",
+  "tanggal": "2026-12-02",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/ac52f9ac-88ae-4d03-8579-350bd14425ae/detail",
+  "teks": "Masyarakat di sekitar Gunung Api Anak Ranakah maupun pengunjung/ pendaki/ wisatawan agar tidak memasuki dan tidak melakukan aktivitas di dalam wilayah radius 1 KM dari pusat Aktivitas Gunung Api Anak Ranakah.",
+  "harapan": {
+    "radius_km": 1,
+    "pusat": "pusat aktivitas",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}
