@@ -71,3 +71,20 @@ jobs:
       - uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  osv-scanner:
+    # Kerentanan dependensi dari basis data OSV (Python + npm) di luar pip-audit/pnpm audit.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Pasang osv-scanner
+        run: go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest
+      - name: Pindai lockfile
+        run: |
+          "$(go env GOPATH)/bin/osv-scanner" scan source \
+            --lockfile backend/requirements.txt \
+            --lockfile web/dashboard/pnpm-lock.yaml
