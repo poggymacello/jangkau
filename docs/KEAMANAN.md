@@ -29,7 +29,7 @@ Semua pemeriksaan di atas berjalan otomatis di `.github/workflows/ci.yml` pada s
 | 5. Status tampil persis, tanpa prakiraan | Status dan teks rekomendasi disimpan dan ditampilkan verbatim. Tidak ada model abu, hitung mundur, atau label "aman" | `test_setiap_rute_info_bencana_berisi_atribusi`, `test_ui_tanpa_kata_aman_dan_krb`, `test_label_tanpa_krb_dan_tanpa_aman` |
 | 6. Atribusi tiga baris + waktu + data usang ditandai | Setiap rute GET yang memuat info bencana mengembalikan objek `atribusi` (sumber, waktu terbit, waktu diambil, disclaimer). Rute GET baru yang belum dikelompokkan membuat tes gagal | `test_semua_rute_get_sudah_dikelompokkan`; komponen `Attribution` di setiap layar |
 | 7. Tanpa logo PVMBG/Badan Geologi/ESDM | Tidak ada aset logo instansi di repo | Tinjauan manual `web/dashboard/public` |
-| 8. Semua komponen open source | MapLibre + OpenFreeMap, Web Push standar + ntfy, tanpa Google Maps/Mapbox v2+/FCM SDK | `docs/KOMPONEN.md` |
+| 8. Semua komponen open source | MapLibre + OpenFreeMap, Web Push standar + ntfy, tanpa SDK Google Maps/Mapbox v2+/FCM. Lapisan opsional non-open-source (citra Sentinel-2 dan Esri, Foto jalan Google Street View yang mati tanpa kunci) dicatat terbuka | `docs/KOMPONEN.md` |
 | 9. HTTPS, validasi input, tanpa unggah/admin tanpa autentikasi | Pydantic dengan pola ketat untuk setiap parameter, tanpa fitur unggah berkas, aksi operator wajib login. HSTS dikirim saat diakses lewat HTTPS | `test_validasi_input`, `test_tanpa_login_ditolak`, `test_header_keamanan_api` |
 | 10. Lampirkan hasil audit dependensi | Bagian 1 dokumen ini + log CI | `ci.yml` |
 | 11. Daftar AI | `docs/AI.md` | |
