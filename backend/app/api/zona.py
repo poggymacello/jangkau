@@ -2,8 +2,8 @@
 from __future__ import annotations
 
 from fastapi import APIRouter, Path
-from pydantic import BaseModel, Field
 
+from app import auth
 from app.api.umum import POLA_ID, atribusi_zona, st, zona_atau_404
 from app.engine.diff import diff_zona
 from app.engine.irisan import LokasiZona, irisan
@@ -91,14 +91,11 @@ def diff(zona_id: str = Path(pattern=POLA_ID)):
     }
 
 
-class Persetujuan(BaseModel):
-    oleh: str = Field(min_length=2, max_length=80, pattern=r"^[\w .,'()/\-]+$")
-
-
 @router.post("/zona/{zona_id}/setujui")
-def setujui(body: Persetujuan, zona_id: str = Path(pattern=POLA_ID)):
+def setujui(operator: auth.Operator, zona_id: str = Path(pattern=POLA_ID)):
+    """Hanya operator yang masuk. Nama penyetuju diambil dari sesi, bukan dari isian."""
     z = zona_atau_404(zona_id)
-    z = z.model_copy(update={"disetujui_oleh": body.oleh.strip()})
+    z = z.model_copy(update={"disetujui_oleh": operator})
     st().simpan_zona(z)
     return {"type": "Feature", "id": z.id, "geometry": z.geom, "properties": _properti(z),
             "teks_asli": z.teks_asli, "atribusi": atribusi_zona(z)}

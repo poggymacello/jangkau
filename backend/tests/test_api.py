@@ -6,7 +6,7 @@ from datetime import UTC, datetime, timedelta
 import pytest
 from fastapi.testclient import TestClient
 
-from app import engine, store
+from app import auth, engine, store
 from app.api import umum
 from app.main import app
 from tests import _uji_engine_data as uji
@@ -18,7 +18,16 @@ KUNCI_ATRIBUSI = {"sumber", "waktu_terbit", "diambil_pada", "url_resmi", "discla
 def c(tmp_path, monkeypatch):
     uji.siapkan(tmp_path, monkeypatch)
     umum.reset_batas()
-    return TestClient(app)
+    auth.reset()
+    monkeypatch.setenv("OPERATOR_AKUN", f"op.uji:{auth.hash_sandi(SANDI_UJI, iterasi=1000)}")
+    klien = TestClient(app)
+    r = klien.post("/api/operator/masuk", json={"nama": "op.uji", "sandi": SANDI_UJI})
+    assert r.status_code == 200
+    klien.headers["Authorization"] = f"Bearer {r.json()['token']}"
+    return klien
+
+
+SANDI_UJI = "sandi-uji-panjang-123"
 
 
 def _tanpa_teks_asli(o):
@@ -127,9 +136,8 @@ def test_perlu_cek_harus_disetujui(c):
     assert h.zona.perlu_cek and h.paket
     ids = [p.id for p in h.paket]
     assert c.post("/api/paket/kirim", json={"paket_ids": ids}).status_code == 409
-    b = _cek(c.post(f"/api/zona/{h.zona.id}/setujui", json={"oleh": "Operator Uji"}))
-    assert b["properties"]["disetujui_oleh"] == "Operator Uji"
-    assert c.post(f"/api/zona/{h.zona.id}/setujui", json={"oleh": "<x>"}).status_code == 422
+    b = _cek(c.post(f"/api/zona/{h.zona.id}/setujui"))
+    assert b["properties"]["disetujui_oleh"] == "op.uji"   # dari sesi, bukan isian
     r = c.post("/api/paket/kirim", json={"paket_ids": ids})
     assert r.status_code == 200 and len(r.json()["data"]) == len(ids)
 

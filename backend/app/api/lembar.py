@@ -1,18 +1,21 @@
 """Kirim paket, lembar lokasi bertoken, tombol Diterima, halaman info publik."""
 from __future__ import annotations
 
+import logging
 from datetime import UTC, datetime
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, Path
 from pydantic import BaseModel, Field, StringConstraints
 
+from app import auth
 from app.api.umum import KET_DALAM, KET_LUAR, POLA_ID, POLA_TOKEN, atribusi, batasi, st
 from app.engine.irisan import cari_lokasi, di_dalam_zona, jarak_km
 from app.engine.paket import buat_token, hash_token, kedaluwarsa
 from app.models import Gunung, Lokasi
 
 router = APIRouter(tags=["lembar"])
+log = logging.getLogger(__name__)
 
 
 def _status_gunung(g: Gunung) -> dict:
@@ -45,7 +48,7 @@ class PermintaanKirim(BaseModel):
 
 
 @router.post("/paket/kirim")
-def kirim(body: PermintaanKirim):
+def kirim(body: PermintaanKirim, operator: auth.Operator):
     s = st()
     daftar = []
     for pid in dict.fromkeys(body.paket_ids):
@@ -65,7 +68,8 @@ def kirim(body: PermintaanKirim):
         # token mentah hanya keluar di sini, tidak pernah disimpan
         hasil.append({"paket_id": p.id, "lokasi_id": p.lokasi_id, "konfirmasi_id": k.id,
                       "tautan": f"/l/{token}", "kedaluwarsa": k.kedaluwarsa.isoformat()})
-    return {"data": hasil}
+    log.info("Operator %s mengirim %d paket", operator, len(hasil))
+    return {"data": hasil, "dikirim_oleh": operator}
 
 
 def _konfirmasi_valid(token: str):
