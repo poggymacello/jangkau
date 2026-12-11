@@ -4,30 +4,194 @@ Aplikasi untuk BPBD agar informasi resmi MAGMA Indonesia sampai ke orang yang ha
 
 > Sumber data: MAGMA Indonesia, PVMBG. Aplikasi ini bukan kanal peringatan resmi PVMBG dan tidak memprakirakan status maupun sebaran abu.
 
-## Mulai di sini
-1. Baca **[docs/CATATAN_TIM.md](docs/CATATAN_TIM.md)**: hasil cek API, aturan kerja tim, pembeda Jangkau.
-2. `cp .env.example .env`. Anggota selain pemegang kredensial: biarkan `JANGKAU_MODE=replay`.
-3. Akun operator (untuk setujui zona & kirim paket): `cd backend && python -m scripts.buat_operator <nama>` → tempel hasilnya ke `OPERATOR_AKUN` di `.env`. Tanpa akun, kedua aksi itu ditolak.
-4. Backend: `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload` → `GET /api/health`, `GET /api/gunung`.
-5. Notifikasi (opsional): `cd backend && python -m scripts.buat_vapid` → tempel ke `.env` untuk Web Push. Untuk ntfy isi `NTFY_URL` (dan `NTFY_TOKEN` bila server memakai kontrol akses).
+Setiap kali PVMBG menerbitkan laporan aktivitas (VAR), laporan erupsi (VEN), atau VONA, Jangkau mengambilnya lewat API MAGMA, menampilkan teks rekomendasinya apa adanya, menggambar zona yang disebut teks itu bila bisa dipetakan, lalu menyiapkan lembar satu halaman untuk setiap lokasi di dalam zona. Penanggung jawab lokasi membuka lembar itu dan menekan "Diterima". Operator BPBD melihat lokasi mana yang sudah menerima dan mana yang belum.
+
+Repo: <https://github.com/poggymacello/jangkau> (privat sampai pengumpulan).
+
+## Daftar isi
+1. [Masalah](#masalah)
+2. [Fitur dan cara kerja](#fitur-dan-cara-kerja)
+3. [Pemanfaatan API MAGMA](#pemanfaatan-api-magma)
+4. [Teknologi](#teknologi)
+5. [Instalasi](#instalasi)
+6. [Dokumen](#dokumen)
+7. [Struktur repo](#struktur-repo)
+
+## Masalah
+
+Rekomendasi PVMBG terbit sebagai teks bebas. Penerjemahan teks itu menjadi daftar desa, jalur pendakian, dermaga, atau tambang yang harus diberi tahu masih dikerjakan manual di daerah, dan tidak ada catatan siapa yang sudah menerima informasinya.
+
+| Masalah | Bukti |
+|---|---|
+| Rekomendasi berupa teks jarak dan sektor. Peta detail gunung di MAGMA menampilkan satu penanda tanpa lingkaran atau poligon, dan lokasi hanya disebut per kabupaten | Pemeriksaan tim atas halaman publik magma.esdm.go.id (struktur DOM halaman detail gunung), 8 Des 2026 |
+| Penerjemahan radius ke daftar desa dikerjakan lewat rapat | Agung 2017: ESDM merilis daftar sepuluh desa dalam radius 6 km hasil rapat di kantor Bupati ([esdm.go.id](https://www.esdm.go.id/id/media-center/arsip-berita/daftar-sepuluh-desa-yang-masuk-dalam-radius-bahaya-6-km-dari-kawah-gunung-agung)) |
+| Zona berubah di dalam level yang sama | Lewotobi Laki-laki, 1 sampai 11 Nov 2024: radius 3 km, lalu 3,5 km, lalu 7 km; sektor barat daya sampai barat laut 8 km, lalu 9 km. Teks asli di `fixtures/lewotobi_nov2024/var.json` |
+| Korban banyak yang bukan penduduk desa: pendaki, jurnalis, penambang | Marapi 3 Des 2023, 24 pendaki tewas ([mongabay](https://www.mongabay.co.id/2023/12/15/izin-pendakian-saat-marapi-status-waspada-ombudsman-nilai-ada-maladministrasi/)); Semeru 19 Nov 2025, 187 orang tertahan di Ranu Kumbolo (detikJatim, artikel d-8218673) |
+| Dampak besar bisa terjadi tanpa perubahan status | Anak Krakatau, 4 sampai 9 Sep 2026: semua VAR tetap Level III dengan radius 3 km, sementara VEN dan VONA terus terbit (`fixtures/krakatau_sep2026/`) |
+| Tidak ada bukti siapa yang sudah menerima peringatan | Semeru 2021: Bupati mengaku menerima surat, warga mengaku tidak ([bisnis.com](https://kabar24.bisnis.com/read/20211207/15/1474722)) |
+
+Pengguna utama adalah operator Pusdalops BPBD kabupaten/kota. Pengguna kedua adalah penanggung jawab lokasi: kepala desa, petugas pos pendakian, pengelola dermaga, tambang, dan objek wisata. Rinciannya di [PRD.md](PRD.md) §1 dan §2.
+
+## Fitur dan cara kerja
+
+### Alur
+1. **Ambil.** Poller backend memanggil API MAGMA paling cepat sekali per 60 detik dan menyimpan setiap VAR, VEN, VONA, dan perubahan status yang baru.
+2. **Urai.** Parser membaca teks rekomendasi. Bila polanya jelas, parser menghasilkan pusat, radius, dan sektor. Bila ragu, hasilnya ditandai `perlu_cek` dan zona tidak digambar; yang tampil hanya teks asli.
+3. **Iris dan bandingkan.** Mesin zona mengiris zona dengan data lokasi yang sudah dipra-hitung, lalu membandingkannya dengan zona dari rekomendasi sebelumnya: lokasi mana yang baru masuk, tetap, atau keluar.
+4. **Setujui dan kirim.** Operator memeriksa zona dan teks asli, menyetujui, lalu mengirim paket. Setiap lokasi mendapat tautan lembar `/l/{token}` (lewat Web Push, ntfy, atau disalin ke WhatsApp).
+5. **Diterima.** Penanggung jawab membuka lembar di HP dan menekan "Diterima". Lembar tetap bisa dibuka tanpa sinyal setelah sekali dimuat.
+6. **Pantau.** Panel operasi menunjukkan lokasi yang sudah menerima dan yang belum. Warga yang memindai QR di lokasi membuka halaman info `/info/{lokasi}`.
+
+Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tanggal Y". Zona itu bukan KRB. Lokasi di luar zona ditulis "tidak termasuk radius rekomendasi saat ini". Jangkau tidak mengeluarkan perintah evakuasi atau penutupan; kewenangan itu ada pada Pemda, BPBD, dan pengelola kawasan.
+
+### Status setiap fitur
+
+**Memakai data asli MAGMA** (langsung dari API di mode live, atau dari respons API asli yang disimpan di `fixtures/` pada mode replay):
+
+| Fitur | Tempat di kode |
+|---|---|
+| Status dan level semua gunung, tampil persis seperti MAGMA | `backend/app/gateway/sumber.py`, `GET /api/gunung` |
+| Linimasa VAR, VEN, VONA, termasuk kejadian yang tidak mengubah status | `GET /api/gunung/{kode}/kejadian`, rute dasbor `/linimasa` |
+| Teks rekomendasi asli di samping setiap zona | `backend/app/engine/zona.py`, `GET /api/zona/{id}` |
+| Diff zona terhadap rekomendasi sebelumnya | `backend/app/engine/diff.py`, `GET /api/zona/{id}/diff` |
+| Persetujuan zona dan pengiriman paket oleh operator yang login | `POST /api/zona/{id}/setujui`, `POST /api/paket/kirim` |
+| Lembar lokasi bertoken dengan tombol Diterima, juga tanpa sinyal | `backend/app/api/lembar.py`, rute dasbor `/l/{token}` |
+| Notifikasi Web Push (VAPID) dan ntfy | `backend/app/notify/` |
+| Kartu kutipan resmi bertanggal: operator menyalin kalimat resmi apa adanya beserta tautan sumber | `backend/app/api/kutipan.py` |
+| Halaman info untuk QR di lokasi | `GET /api/info/{lokasi_id}`, rute dasbor `/info/{lokasi}` |
+| Atribusi tiga baris, waktu terbit, umur data, dan penanda data usang di setiap tampilan | komponen `Attribution`, objek `atribusi` di setiap respons |
+| Mode replay untuk demo dan pengembangan tanpa kredensial | `SumberReplay`, `POST /api/replay/langkah` |
+
+**Simulasi berlabel.** Bagian berikut memakai skenario Gunung Merapi rekaan dan selalu berlabel SIMULASI di layar. Posisi puncak, alur sungai, dan lokasi diambil dari OpenStreetMap, dan teks rekomendasinya teks BPPTKG 2026; perubahan rekomendasi, jam terbit, penanggung jawab, dan status konfirmasinya rekaan. Rinciannya di [web/dashboard/README.md](web/dashboard/README.md).
+- Modul pendaki: `/pendaki`, form check-in `/daftar/:trailId`, tiket `/tiket/:ticketId`.
+- Perangkat LoRa, gateway, dan sirene: `/perangkat`. Rancangannya di [docs/LORA_DAN_PENDAKI.md](docs/LORA_DAN_PENDAKI.md).
+- Medan 3D dan pandangan dari lokasi: `/3d`.
+- Pratinjau lembar `/lembar/:id`.
+- Seluruh dasbor bila dibangun dengan `VITE_JANGKAU_SUMBER=simulasi`.
+
+**Dalam pengerjaan** (belum bisa diklaim jadi):
+- **Data geo lima gunung demo** (Awu, Lewotobi Laki-laki, Anak Krakatau, Dukono, Semeru): batas desa, perkiraan penduduk, jalur, pos, dermaga, tambang, dan objek wisata, disimpan sebagai `data/lokasi/{KODE}.geojson`. Selama berkas ini belum ada, irisan zona di mode data asli kosong dan panel lokasi tidak berisi.
+- **Parser lengkap.** Parser yang ada di `main` adalah versi sementara: hanya satu nilai radius dan pola "sektor <arah> sejauh X km". Teks lain ditandai `perlu_cek`. Parser lengkap (rentang arah, beberapa pusat, alur sungai, sempadan) sedang dikerjakan di branch terpisah dengan tanda tangan fungsi yang sama.
+- **Kit deploy HTTPS** di [docs/DEPLOY.md](docs/DEPLOY.md).
+
+## Pemanfaatan API MAGMA
+
+Semua panggilan ke MAGMA lewat satu pintu, `MagmaClient.get()` di [backend/app/gateway/client.py](backend/app/gateway/client.py). Peramban tidak pernah memanggil MAGMA dan tidak pernah memegang kredensial; dasbor hanya memanggil `/api/*` milik Jangkau. Hal ini dijaga tes `test_ui_tidak_memanggil_magma_langsung` di `backend/tests/test_kepatuhan.py`, yang memindai seluruh `web/dashboard/src`.
+
+### Endpoint yang dipanggil kode
+
+Hanya endpoint di tabel ini yang benar-benar dipanggil. Daftar prefiks yang diizinkan (`ALLOWED_PREFIXES`) sedikit lebih luas, tetapi prefiks yang tidak ada di tabel tidak dipakai modul mana pun.
+
+| Endpoint | Untuk apa | Seberapa sering / TTL cache | Modul pemanggil |
+|---|---|---|---|
+| `POST /api/login/stakeholder` | Meminta token Bearer | Hanya bila belum ada token, token tersisa kurang dari 5 menit, atau API menjawab 401. Token disimpan di `.cache/token.json` dan dipakai ulang sampai 00:00 UTC setelah `expired_at` | `client.py`, `_login()` |
+| `GET /api/v2/volcano/list` | Daftar gunung: kode, nama, koordinat puncak (pusat zona), zona waktu | Setiap siklus poller, cache 3600 dtk | `sumber.py`, `SumberLive.daftar_gunung()`, dipanggil `scheduler.run_once()` |
+| `GET /api/v2/volcano/list/status-date` | Level dan tanggal berlaku semua gunung | Setiap siklus poller, cache 300 dtk | `SumberLive.daftar_gunung()` |
+| `GET /api/v2/volcano/ven?page=1` | VEN terbaru: pemicu setiap letusan, berisi teks rekomendasi | Setiap siklus poller, cache 55 dtk | `SumberLive.kejadian_baru()` |
+| `GET /api/v2/volcano/vona?page=1` | VONA terbaru: kode warna, tinggi dan arah abu, ditampilkan sebagai teks tanpa model sebaran | Setiap siklus poller, cache 55 dtk | `SumberLive.kejadian_baru()` |
+| `GET /api/v2/volcano/var/{kode}` | VAR terbaru dan teks rekomendasi per gunung yang dipantau | Setiap siklus poller, satu panggilan per gunung, cache 55 dtk. Gunung yang dipantau: `JANGKAU_PANTAU` (bawaan `LWK,KRA,DUK,SMR,AWU`) ditambah semua gunung Level III dan IV | `SumberLive.kejadian_baru()` |
+| `GET /api/v2/volcano/var/filter`, `/ven/filter`, `/vona/filter` | Riwayat per rentang tanggal untuk membuat fixture replay | Dijalankan manual, sekali per pembaruan fixture, semua halaman sampai 10 halaman, tanpa cache | [backend/scripts/ambil_fixtures.py](backend/scripts/ambil_fixtures.py) |
+
+`SumberLive.riwayat_filter()` (endpoint `*/filter`, cache 600 dtk) sudah tersedia untuk riwayat per gunung, tetapi belum dipanggil rute mana pun.
+
+### Aturan pemanggilan
+- **Login paling banyak sekali per jam.** Token disimpan di server dan dipakai ulang. Login baru hanya terjadi pada tiga keadaan di tabel; tidak ada login per permintaan.
+- **Cache dan jeda.** Setiap respons disimpan di memori per path dan parameter selama TTL di tabel. Di antara dua panggilan jaringan ada jeda paling sedikit 3 detik (`MIN_GAP_SECONDS`). Poller berjalan paling cepat setiap 60 detik (`POLL_INTERVAL_SECONDS`; nilai di bawah 60 dinaikkan ke 60).
+- **Hanya endpoint terdokumentasi.** Path di luar `ALLOWED_PREFIXES` ditolak sebelum permintaan keluar.
+- **Satu mesin live.** Hanya satu mesin tim yang memakai `JANGKAU_MODE=live`. Anggota lain memakai replay, sehingga kredensial tidak dibagi dan batas login tidak terlampaui.
+- **Mode replay.** `SumberReplay` membaca respons asli API yang disimpan di `fixtures/` (diambil 11 Des 2026 dengan `ambil_fixtures.py`) dan memutarnya secara kronologis, satu kejadian per langkah. Mode ini tidak menyentuh jaringan; CI selalu berjalan di mode ini. Skenario: `lewotobi_nov2024`, `krakatau_sep2026`, `dukono_mei2026`, `semeru_des2026`, `awu_des2026`, atau `semua`.
+
+Endpoint CAP publik (`/api/public/cap/*`) belum dipanggil kode. Usulan cara rekomendasi terstruktur dipetakan ke CAP ada di [docs/USULAN_PVMBG.md](docs/USULAN_PVMBG.md).
+
+## Teknologi
+
+| Lapisan | Komponen |
+|---|---|
+| Backend | Python, FastAPI, Uvicorn, httpx, APScheduler, Shapely, pyproj, SQLite (pustaka standar), pywebpush, python-dotenv |
+| Dasbor dan lembar | React, Vite, TypeScript, TanStack Router, Tailwind CSS, komponen shadcn/ui, MapLibre GL JS dengan peta dasar OpenFreeMap, PMTiles untuk peta tanpa sinyal, Workbox (service worker), idb-keyval |
+| Notifikasi | Web Push standar (VAPID) dan ntfy (open source, bisa dipasang sendiri) |
+| CI | GitHub Actions: ruff, pytest, pip-audit, pnpm audit, osv-scanner, gitleaks |
+
+Versi dan lisensi setiap paket ada di [docs/KOMPONEN.md](docs/KOMPONEN.md). Lapisan citra opsional di dasbor (Sentinel-2 cloudless berlisensi non-komersial, Esri World Imagery, dan tombol Google Street View yang hanya muncul bila kuncinya diisi) beserta penggantinya dijelaskan di [web/dashboard/README.md](web/dashboard/README.md). Peta utama tetap MapLibre dengan OpenFreeMap.
+
+## Instalasi
+
+Kebutuhan: Python 3.12, Node.js 22, pnpm (versi di `packageManager` pada `web/dashboard/package.json`), Git.
+
+> Python: CI memakai 3.11 terbaru. `pip-licenses==6.0.1` di `requirements-dev.txt` menolak Python 3.11.0 sampai 3.11.14, jadi pakai 3.12 bila pemasangan alat dev gagal.
+
+### 1. Konfigurasi
+```bash
+git clone https://github.com/poggymacello/jangkau.git
+cd jangkau
+cp .env.example .env
+```
+`.env` ada di akar repo dan tidak pernah di-commit. Anggota tanpa kredensial MAGMA cukup membiarkan `JANGKAU_MODE=replay`.
+
+### 2. Backend
+```bash
+cd backend
+python -m venv .venv
+source .venv/bin/activate            # Windows: .venv\Scripts\activate
+pip install -r requirements.txt -r requirements-dev.txt
+
+python -m scripts.buat_operator bpbd.demo   # minta sandi (min. 12 karakter), cetak satu baris
+# tempel baris itu ke OPERATOR_AKUN di .env (beberapa akun dipisah ;)
+
+python -m scripts.buat_vapid                # opsional, untuk Web Push; tempel dua barisnya ke .env
+
+uvicorn app.main:app --reload               # http://localhost:8000
+```
+Cek `GET http://localhost:8000/api/health` dan `GET http://localhost:8000/api/gunung`. Spesifikasi rute ada di [backend/openapi.yaml](backend/openapi.yaml) dan di `/docs` saat server berjalan.
+
+Tanpa akun operator, aksi setujui zona, kirim paket, dan kendali replay ditolak. Untuk ntfy isi `NTFY_URL` (dan `NTFY_TOKEN` bila server memakai kontrol akses).
+
+### 3. Dasbor
+```bash
+cd web/dashboard
+pnpm install
+pnpm dev                                    # http://localhost:5173
+```
+Vite meneruskan `/api` ke `http://localhost:8000` (ubah dengan variabel `JANGKAU_API_TARGET`), jadi backend harus jalan lebih dulu dan `CORS_ORIGINS` tidak perlu diisi saat pengembangan. Salin `web/dashboard/.env.example` ke `web/dashboard/.env.local` bila ingin mengubah `VITE_JANGKAU_SUMBER` (`api` bawaan, atau `simulasi`).
+
+### 4. Mode replay (tanpa kredensial)
+- `JANGKAU_MODE=replay` adalah bawaan. Pilih skenario awal dengan `JANGKAU_SKENARIO` (bawaan `lewotobi_nov2024`).
+- Replay tidak maju sendiri. Majukan lewat `POST /api/replay/langkah` setelah login operator (`POST /api/operator/masuk`), misalnya dengan badan `{"n": 1}`, `{"jenis": "VEN"}`, atau `{"skenario": "krakatau_sep2026"}`. Untuk maju otomatis setiap siklus poller, set `JANGKAU_REPLAY_OTOMATIS=1`.
+
+### 5. Mode live (hanya satu mesin tim)
+Isi `MAGMA_APP_ID` dan `MAGMA_SECRET_KEY` di `.env`, set `JANGKAU_MODE=live`, lalu jalankan backend seperti di atas. Untuk memperbarui fixture replay: `cd backend && python -m scripts.ambil_fixtures`.
+
+### 6. Tes dan pemeriksaan
+```bash
+ruff check backend                          # dari akar repo
+cd backend && pytest -q                     # memakai mode replay, tanpa jaringan
+pip-audit -r requirements.txt
+cd ../web/dashboard && pnpm build && pnpm lint && pnpm audit --prod --audit-level high
+gitleaks detect                             # sebelum push
+```
+Semua pemeriksaan ini juga berjalan di CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)). Hasil terakhirnya di [docs/KEAMANAN.md](docs/KEAMANAN.md).
 
 ## Dokumen
 - [PRD.md](PRD.md): masalah, pengguna, batasan, fitur P0/P1/P2, arsitektur, jadwal.
-- [docs/MEGA_PROMPT.md](docs/MEGA_PROMPT.md): aturan keras, kontrak antar-modul, tugas per agen/orang.
-- [docs/KEAMANAN.md](docs/KEAMANAN.md): hasil audit, pemetaan aturan lomba ke kontrol dan tes, temuan dan perbaikan.
+- [docs/KEAMANAN.md](docs/KEAMANAN.md): hasil audit, pemetaan aturan lomba ke kontrol dan tes.
 - [docs/KOMPONEN.md](docs/KOMPONEN.md): daftar komponen dan lisensi (SBOM, dibuat `backend/scripts/sbom.py`).
+- [docs/AI.md](docs/AI.md): asisten AI yang dipakai dan kegunaannya.
+- [docs/CATATAN_TIM.md](docs/CATATAN_TIM.md): hasil cek API, aturan kerja tim, pembeda Jangkau.
+- [docs/DEPLOY.md](docs/DEPLOY.md): menjalankan Jangkau di server dengan HTTPS (sedang disusun).
+- [docs/USULAN_PVMBG.md](docs/USULAN_PVMBG.md): usulan rekomendasi terstruktur dan cara PVMBG mengadopsi Jangkau.
+- [docs/MEGA_PROMPT.md](docs/MEGA_PROMPT.md): aturan keras dan kontrak antar-modul.
 
-## Struktur
+## Struktur repo
 ```
-backend/app/gateway   klien MAGMA: token (login ≤1×/jam), cache, poller, mode replay
-backend/app/parser    parser teks rekomendasi + korpus tes
+backend/app/gateway   klien MAGMA: token (login paling banyak 1x/jam), cache, jeda 3 dtk, mode replay
+backend/app/parser    parser teks rekomendasi (versi sementara; parser lengkap dalam pengerjaan)
 backend/app/engine    zona, irisan, diff, paket per lokasi
-backend/app/api       REST untuk dashboard & lembar
+backend/app/api       REST untuk dasbor, lembar, dan halaman info
 backend/app/notify    Web Push (VAPID) dan ntfy untuk penanggung jawab lokasi
-data/                 skrip pra-hitung data geo + SUMBER.md
-fixtures/             replay resmi (Lewotobi, Anak Krakatau, Dukono) + URL sumber
-web/dashboard         dashboard BPBD (Vite + TS + MapLibre)
-web/dashboard/src     juga lembar lokasi PWA /l/{token} + halaman info QR /info/{lokasi}
+backend/scripts       akun operator, kunci VAPID, ambil fixture, SBOM, ekspor OpenAPI
+data/                 data lokasi pra-hitung per gunung (dalam pengerjaan)
+fixtures/             respons asli API MAGMA untuk replay: Lewotobi, Anak Krakatau, Dukono, Semeru, Awu
+web/dashboard         dasbor BPBD (React, Vite, TS, MapLibre), lembar /l/{token}, halaman /info/{lokasi}
 docs/                 dokumentasi wajib lomba
 ```
 
