@@ -1,14 +1,32 @@
 import { Header } from '@/components/layout/header'
-import { LevelBadge } from './components/status'
+import { angkaLevel } from './api/mappers'
+import { gunungAktif, kejadianLevelReplay, useApi } from './api/store'
+import { useTampilSimulasi } from './api/sumber'
+import { LevelBadge, LevelTeks } from './components/status'
 import { VOLCANO } from './data'
 
 export function PageHeader({ title }: { title: string }) {
+  const simulasi = useTampilSimulasi()
+  const g = useApi(gunungAktif)
+  const lvReplay = useApi(kejadianLevelReplay)
   return (
     <Header>
       <h1 className='text-base font-bold tracking-tight'>{title}</h1>
       <div className='ms-auto flex items-center gap-3 text-xs text-muted-foreground'>
-        <span className='hidden font-medium sm:inline'>{VOLCANO.name}</span>
-        <LevelBadge level={VOLCANO.level} />
+        {simulasi ? (
+          <>
+            <span className='hidden font-medium sm:inline'>{VOLCANO.name}</span>
+            <LevelBadge level={VOLCANO.level} />
+          </>
+        ) : g ? (
+          <>
+            <span className='hidden font-medium sm:inline'>{g.nama}</span>
+            <LevelTeks
+              teks={lvReplay?.level_teks ?? g.status_teks}
+              level={angkaLevel(lvReplay?.level_teks ?? g.status_teks, lvReplay ? null : g.level)}
+            />
+          </>
+        ) : null}
       </div>
     </Header>
   )

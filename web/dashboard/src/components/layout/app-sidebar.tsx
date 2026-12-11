@@ -26,6 +26,8 @@ import {
 } from '@/components/ui/sidebar'
 import { ROLES, useJangkau, type Mode, type RoleId } from '@/features/jangkau/store'
 import { SCENARIOS, useLapangan, type ScenarioId } from '@/features/jangkau/lapangan/store'
+import { MODE_API } from '@/features/jangkau/api/sumber'
+import { OperatorMenu } from '@/features/jangkau/api/ui/operator'
 import { sidebarData } from './data/sidebar-data'
 import { NavGroup } from './nav-group'
 
@@ -38,19 +40,30 @@ function ScenarioMenu() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <SidebarMenuButton tooltip='Skenario demo'>
+        <SidebarMenuButton tooltip={MODE_API ? 'Simulasi pendaki & LoRa' : 'Skenario demo'}>
           <FlaskConical />
-          <span>Skenario: {mode === 'live' ? 'normal' : 'data basi'}</span>
+          <span>
+            {MODE_API
+              ? 'Simulasi pendaki & LoRa'
+              : `Skenario: ${mode === 'live' ? 'normal' : 'data basi'}`}
+          </span>
         </SidebarMenuButton>
       </DropdownMenuTrigger>
       <DropdownMenuContent side='right' align='end' className='w-72'>
-        <DropdownMenuLabel className='text-xs text-muted-foreground'>Skenario demo</DropdownMenuLabel>
-        <DropdownMenuRadioGroup value={mode} onValueChange={(v) => setMode(v as Mode)}>
-          <DropdownMenuRadioItem value='live'>Normal</DropdownMenuRadioItem>
-          <DropdownMenuRadioItem value='stale'>Data basi (47 menit)</DropdownMenuRadioItem>
-        </DropdownMenuRadioGroup>
-        <DropdownMenuSeparator />
-        <DropdownMenuLabel className='text-xs text-muted-foreground'>Simulasi</DropdownMenuLabel>
+        {/* Mode api: umur data dan peran berasal dari backend, jadi pilihan demo ini disembunyikan. */}
+        {!MODE_API && (
+          <>
+            <DropdownMenuLabel className='text-xs text-muted-foreground'>Skenario demo</DropdownMenuLabel>
+            <DropdownMenuRadioGroup value={mode} onValueChange={(v) => setMode(v as Mode)}>
+              <DropdownMenuRadioItem value='live'>Normal</DropdownMenuRadioItem>
+              <DropdownMenuRadioItem value='stale'>Data basi (47 menit)</DropdownMenuRadioItem>
+            </DropdownMenuRadioGroup>
+            <DropdownMenuSeparator />
+          </>
+        )}
+        <DropdownMenuLabel className='text-xs text-muted-foreground'>
+          {MODE_API ? 'Simulasi pendaki & LoRa (bukan data MAGMA)' : 'Simulasi'}
+        </DropdownMenuLabel>
         {(Object.keys(SCENARIOS) as ScenarioId[]).map((id) => (
           <DropdownMenuItem key={id} onSelect={() => run(id)} className='items-start'>
             <Play className='mt-0.5' />
@@ -60,18 +73,22 @@ function ScenarioMenu() {
             </span>
           </DropdownMenuItem>
         ))}
-        <DropdownMenuSeparator />
-        <DropdownMenuLabel className='text-xs text-muted-foreground'>Peran demo</DropdownMenuLabel>
-        <DropdownMenuRadioGroup value={role} onValueChange={(v) => setRole(v as RoleId)}>
-          {(Object.keys(ROLES) as RoleId[]).map((r) => (
-            <DropdownMenuRadioItem key={r} value={r}>
-              <span className='grid'>
-                <span>{ROLES[r].name}</span>
-                <span className='text-xs text-muted-foreground'>{ROLES[r].title}</span>
-              </span>
-            </DropdownMenuRadioItem>
-          ))}
-        </DropdownMenuRadioGroup>
+        {!MODE_API && (
+          <>
+            <DropdownMenuSeparator />
+            <DropdownMenuLabel className='text-xs text-muted-foreground'>Peran demo</DropdownMenuLabel>
+            <DropdownMenuRadioGroup value={role} onValueChange={(v) => setRole(v as RoleId)}>
+              {(Object.keys(ROLES) as RoleId[]).map((r) => (
+                <DropdownMenuRadioItem key={r} value={r}>
+                  <span className='grid'>
+                    <span>{ROLES[r].name}</span>
+                    <span className='text-xs text-muted-foreground'>{ROLES[r].title}</span>
+                  </span>
+                </DropdownMenuRadioItem>
+              ))}
+            </DropdownMenuRadioGroup>
+          </>
+        )}
       </DropdownMenuContent>
     </DropdownMenu>
   )
@@ -119,6 +136,11 @@ export function AppSidebar() {
       </SidebarContent>
       <SidebarFooter>
         <SidebarMenu>
+          {MODE_API && (
+            <SidebarMenuItem>
+              <OperatorMenu />
+            </SidebarMenuItem>
+          )}
           <SidebarMenuItem>
             <ScenarioMenu />
           </SidebarMenuItem>

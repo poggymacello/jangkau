@@ -57,7 +57,8 @@ app.include_router(api_router)
 
 @app.get("/api/health")
 def health():
-    hasil = {"ok": True}
+    from app import config
+    hasil = {"ok": True, "mode": config.JANGKAU_MODE}
     try:
         from app import store
         hasil["umur_data"] = store.umur_data()

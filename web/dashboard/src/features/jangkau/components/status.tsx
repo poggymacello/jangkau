@@ -74,3 +74,36 @@ export function CraterMark({ className }: { className?: string }) {
     </svg>
   )
 }
+
+const WARNA_LEVEL = {
+  1: 'bg-level-1 text-white',
+  2: 'bg-level-2 text-black',
+  3: 'bg-level-3 text-black',
+  4: 'bg-level-4 text-white',
+} as const
+
+/**
+ * Lencana level untuk data nyata: teks status resmi ditampilkan verbatim dari backend,
+ * angka level hanya dipakai untuk memilih warna.
+ */
+export function LevelTeks({
+  teks,
+  level,
+  className,
+}: {
+  teks: string | null | undefined
+  level: 1 | 2 | 3 | 4 | null
+  className?: string
+}) {
+  return (
+    <span
+      className={cn(
+        'inline-flex h-7 items-center rounded-full px-3 text-xs font-bold whitespace-nowrap',
+        level ? WARNA_LEVEL[level] : 'border bg-muted text-foreground',
+        className
+      )}
+    >
+      {teks || 'Status tidak tersedia'}
+    </span>
+  )
+}

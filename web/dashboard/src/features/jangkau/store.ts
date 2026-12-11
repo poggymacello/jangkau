@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { toast } from 'sonner'
 import { INITIAL_SITES, type Site } from './data'
+import { MODE_API } from './api/sumber'
 import { type Basemap } from './map-style'
 
 /**
@@ -132,8 +133,9 @@ const ev = (e: Omit<TimelineEvent, 'id' | 'time'>): TimelineEvent => ({
 })
 
 export const useJangkau = create<State>()((set, get) => ({
-  sites: INITIAL_SITES,
-  events: INITIAL_EVENTS,
+  // Mode api: lokasi diisi dari backend (api/store.ts), skenario Merapi tidak dimuat.
+  sites: MODE_API ? [] : INITIAL_SITES,
+  events: MODE_API ? [] : INITIAL_EVENTS,
   mode: 'live',
   role: 'operator',
   base: 'topo',

@@ -17,6 +17,7 @@ import { Route as AppLokasiRouteImport } from './routes/_app/lokasi'
 import { Route as AppPendakiRouteImport } from './routes/_app/pendaki'
 import { Route as AppPerangkatRouteImport } from './routes/_app/perangkat'
 import { Route as DaftarTrailIdRouteImport } from './routes/daftar/$trailId'
+import { Route as LTokenRouteImport } from './routes/l/$token'
 import { Route as LembarSiteIdRouteImport } from './routes/lembar/$siteId'
 import { Route as TiketTicketIdRouteImport } from './routes/tiket/$ticketId'
 
@@ -59,6 +60,11 @@ const DaftarTrailIdRoute = DaftarTrailIdRouteImport.update({
   path: '/daftar/$trailId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LTokenRoute = LTokenRouteImport.update({
+  id: '/l/$token',
+  path: '/l/$token',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LembarSiteIdRoute = LembarSiteIdRouteImport.update({
   id: '/lembar/$siteId',
   path: '/lembar/$siteId',
@@ -78,6 +84,7 @@ export interface FileRoutesByFullPath {
   '/pendaki': typeof AppPendakiRoute
   '/perangkat': typeof AppPerangkatRoute
   '/daftar/$trailId': typeof DaftarTrailIdRoute
+  '/l/$token': typeof LTokenRoute
   '/lembar/$siteId': typeof LembarSiteIdRoute
   '/tiket/$ticketId': typeof TiketTicketIdRoute
 }
@@ -88,6 +95,7 @@ export interface FileRoutesByTo {
   '/pendaki': typeof AppPendakiRoute
   '/perangkat': typeof AppPerangkatRoute
   '/daftar/$trailId': typeof DaftarTrailIdRoute
+  '/l/$token': typeof LTokenRoute
   '/lembar/$siteId': typeof LembarSiteIdRoute
   '/tiket/$ticketId': typeof TiketTicketIdRoute
   '/': typeof AppIndexRoute
@@ -101,6 +109,7 @@ export interface FileRoutesById {
   '/_app/pendaki': typeof AppPendakiRoute
   '/_app/perangkat': typeof AppPerangkatRoute
   '/daftar/$trailId': typeof DaftarTrailIdRoute
+  '/l/$token': typeof LTokenRoute
   '/lembar/$siteId': typeof LembarSiteIdRoute
   '/tiket/$ticketId': typeof TiketTicketIdRoute
   '/_app/': typeof AppIndexRoute
@@ -115,6 +124,7 @@ export interface FileRouteTypes {
     | '/pendaki'
     | '/perangkat'
     | '/daftar/$trailId'
+    | '/l/$token'
     | '/lembar/$siteId'
     | '/tiket/$ticketId'
   fileRoutesByTo: FileRoutesByTo
@@ -125,6 +135,7 @@ export interface FileRouteTypes {
     | '/pendaki'
     | '/perangkat'
     | '/daftar/$trailId'
+    | '/l/$token'
     | '/lembar/$siteId'
     | '/tiket/$ticketId'
     | '/'
@@ -137,6 +148,7 @@ export interface FileRouteTypes {
     | '/_app/pendaki'
     | '/_app/perangkat'
     | '/daftar/$trailId'
+    | '/l/$token'
     | '/lembar/$siteId'
     | '/tiket/$ticketId'
     | '/_app/'
@@ -145,6 +157,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   AppRouteRoute: typeof AppRouteRouteWithChildren
   DaftarTrailIdRoute: typeof DaftarTrailIdRoute
+  LTokenRoute: typeof LTokenRoute
   LembarSiteIdRoute: typeof LembarSiteIdRoute
   TiketTicketIdRoute: typeof TiketTicketIdRoute
 }
@@ -207,6 +220,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DaftarTrailIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/l/$token': {
+      id: '/l/$token'
+      path: '/l/$token'
+      fullPath: '/l/$token'
+      preLoaderRoute: typeof LTokenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lembar/$siteId': {
       id: '/lembar/$siteId'
       path: '/lembar/$siteId'
@@ -249,6 +269,7 @@ const AppRouteRouteWithChildren = AppRouteRoute._addFileChildren(
 const rootRouteChildren: RootRouteChildren = {
   AppRouteRoute: AppRouteRouteWithChildren,
   DaftarTrailIdRoute: DaftarTrailIdRoute,
+  LTokenRoute: LTokenRoute,
   LembarSiteIdRoute: LembarSiteIdRoute,
   TiketTicketIdRoute: TiketTicketIdRoute,
 }

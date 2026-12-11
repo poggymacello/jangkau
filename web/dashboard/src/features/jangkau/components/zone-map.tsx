@@ -30,6 +30,7 @@ import {
   RIVER_LABELS,
   ZONE,
 } from '../merapi-geo'
+import { useTampilSimulasi } from '../api/sumber'
 import { useJangkau } from '../store'
 import { panoFor } from '../views'
 import { Relief } from './relief'
@@ -235,8 +236,11 @@ export function SiteCard({
   const sendNew = useJangkau((s) => s.sendNew)
   const resend = useJangkau((s) => s.resend)
   const openPhone = useJangkau((s) => s.openPhone)
+  // Mode api: tombol kirim/telepon/lembar milik skenario disembunyikan; pengiriman nyata
+  // lewat panel operasi (POST /api/paket/kirim).
+  const simulasi = useTampilSimulasi()
   const st = STATUS[site.status]
-  const live = mode === 'live'
+  const live = mode === 'live' && simulasi
   const when =
     site.status === 'received'
       ? `${site.ackAt}${site.channel === 'phone' ? ' via telepon' : site.channel === 'lora' ? ' via tombol LoRa' : ''}`
@@ -263,7 +267,7 @@ export function SiteCard({
           {site.name}
         </div>
         <div className='mt-0.5 text-xs text-muted-foreground'>
-          {site.type} · {site.desa}, {site.kab}
+          {site.type} · {[site.desa, site.kab].filter(Boolean).join(', ')}
         </div>
         <div className='mt-0.5 text-xs text-muted-foreground'>
           <span className='tnum'>{fmtKm(site.km)} km</span> dari puncak ·{' '}
@@ -319,19 +323,21 @@ export function SiteCard({
               </Button>
             </>
           )}
-        <Button
-          asChild
-          size='icon'
-          variant='ghost'
-          className='ms-auto size-8'
-          aria-label='Buka lembar lokasi'
-        >
-          <a href={`/lembar/${site.id}`} target='_blank' rel='noreferrer'>
-            <ExternalLink />
-          </a>
-        </Button>
+        {simulasi && (
+          <Button
+            asChild
+            size='icon'
+            variant='ghost'
+            className='ms-auto size-8'
+            aria-label='Buka lembar lokasi'
+          >
+            <a href={`/lembar/${site.id}`} target='_blank' rel='noreferrer'>
+              <ExternalLink />
+            </a>
+          </Button>
+        )}
       </div>
-      <SiteViews site={site} />
+      {simulasi && <SiteViews site={site} />}
     </div>
   )
 }
@@ -434,7 +440,7 @@ function KeepPopupInView({ id }: { id: string }) {
 }
 
 /** Fokus ke lokasi yang dipilih dari daftar. */
-function FlyToFocus({ panel }: { panel: number }) {
+export function FlyToFocus({ panel }: { panel: number }) {
   const { map } = useMap()
   const focus = useJangkau((s) => s.focus)
   useEffect(() => {
@@ -452,7 +458,7 @@ function FlyToFocus({ panel }: { panel: number }) {
 }
 
 /** Miringkan kamera saat 3D dinyalakan, kembali tegak saat dimatikan. */
-function TiltCamera({ threeD }: { threeD: boolean }) {
+export function TiltCamera({ threeD }: { threeD: boolean }) {
   const { map, isLoaded } = useMap()
   const first = useRef(true)
   useEffect(() => {

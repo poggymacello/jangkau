@@ -24,7 +24,7 @@ function rightLabel(s: Site) {
   }
 }
 
-function SiteRow({ site }: { site: Site }) {
+export function SiteRow({ site }: { site: Site }) {
   const selected = useJangkau((s) => s.selectedId === site.id)
   const hover = useJangkau((s) => s.hover)
   const focusSite = useJangkau((s) => s.focusSite)
@@ -53,7 +53,7 @@ function SiteRow({ site }: { site: Site }) {
   )
 }
 
-function Bar({ c }: { c: ReturnType<typeof countSites> }) {
+export function Bar({ c }: { c: ReturnType<typeof countSites> }) {
   const seg = [
     { n: c.received, cls: 'bg-received' },
     { n: c.waiting, cls: 'bg-waiting' },

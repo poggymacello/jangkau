@@ -8,6 +8,11 @@ import { PhoneDialog } from './components/phone-dialog'
 import { StreetViewDialog } from './components/street-view-dialog'
 import { OpsMap } from './components/zone-map'
 import { useJangkau } from './store'
+import { MODE_API } from './api/sumber'
+import { ApiOpsPanel } from './api/ui/ops-panel-api'
+import { ApiOpsMap } from './api/ui/zone-map-api'
+import { useLapangan } from './lapangan/store'
+import { SimulasiChip } from './components/sumber-label'
 
 export function ProtoChip() {
   return (
@@ -15,6 +20,12 @@ export function ProtoChip() {
       <FlaskConical className='size-3' /> Simulasi
     </span>
   )
+}
+
+/** Mode api: lapisan pendaki & LoRa tidak punya backend, jadi diberi label simulasi saat tampil. */
+function FieldChip() {
+  const on = useLapangan((s) => s.layer)
+  return on ? <SimulasiChip teks='Pendaki & LoRa: simulasi Merapi' /> : null
 }
 
 export function PetaPage() {
@@ -28,7 +39,7 @@ export function PetaPage() {
       className='relative flex flex-col md:h-full md:overflow-hidden md:rounded-xl'
     >
       <div className='relative h-[58svh] md:absolute md:inset-0 md:h-auto'>
-        <OpsMap className='h-full' />
+        {MODE_API ? <ApiOpsMap className='h-full' /> : <OpsMap className='h-full' />}
         <div className='pointer-events-none absolute inset-x-3 top-3 flex items-start justify-between md:left-auto'>
           <SidebarTrigger
             variant='outline'
@@ -42,7 +53,7 @@ export function PetaPage() {
               onThreeD={setThreeD}
             />
             <FieldToggle />
-            <ProtoChip />
+            {MODE_API ? <FieldChip /> : <ProtoChip />}
             <div className='hidden basis-full justify-end md:flex'>
               <FieldLegend />
             </div>
@@ -52,7 +63,11 @@ export function PetaPage() {
           <Attribution className='pointer-events-auto w-fit rounded-xl border bg-background/85 px-3 py-2 text-[10px] shadow-sm backdrop-blur min-[1360px]:text-[11px]' />
         </div>
       </div>
-      <OpsPanel className='md:absolute md:top-3 md:bottom-3 md:left-3 md:w-[396px]' />
+      {MODE_API ? (
+        <ApiOpsPanel className='md:absolute md:top-3 md:bottom-3 md:left-3 md:w-[396px]' />
+      ) : (
+        <OpsPanel className='md:absolute md:top-3 md:bottom-3 md:left-3 md:w-[396px]' />
+      )}
       <Attribution className='border-t px-5 py-4 md:hidden' />
       <PhoneDialog />
       <StreetViewDialog />
