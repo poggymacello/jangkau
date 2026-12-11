@@ -46,10 +46,10 @@ docs/                 dokumentasi wajib lomba
 
 | Nama | Kampus | Peran | GitHub |
 | --- | --- | --- | --- |
-| Mohammed Ari Aziz | Institut Teknologi Bandung | Ketua tim · Data & parser rekomendasi | [@ARI_USERNAME](https://github.com/ARI_USERNAME) |
+| Mohammed Ari Aziz | Institut Teknologi Bandung | Ketua tim · Data & parser rekomendasi | [@13222093](https://github.com/13222093) |
 | Omar Abidi | Telkom University | Lead Field Delivery · PWA lembar lapangan | [@omar-abidi-dev](https://github.com/omar-abidi-dev) |
 | Poggy | Institut Teknologi Bandung | Backend lead · Gerbang MAGMA & mesin zona | [@poggymacello](https://github.com/poggymacello) |
-| Fayadh | Institut Teknologi Bandung | Frontend · Dashboard BPBD | [@FAYADH_USERNAME](https://github.com/FAYADH_USERNAME) |
+| Fayadh | Institut Teknologi Bandung | Frontend · Dashboard BPBD | [@inforable](https://github.com/inforable) |
 | Syauqi | Institut Teknologi Bandung | Validasi masalah & pitch | [@SYAUQI_USERNAME](https://github.com/SYAUQI_USERNAME) |
 
 ## Hak Kekayaan Intelektual
