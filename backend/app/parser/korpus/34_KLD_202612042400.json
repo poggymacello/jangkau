@@ -1,0 +1,20 @@
+{
+  "id": "34_KLD_202612042400",
+  "gunung": "Kelud",
+  "kode": "KLD",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/aceb18a8-4d7b-4c92-8664-067e6e313c7c/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak mendekati kawah G. Kelud dalam radius 1 km.\n\n2) Masyarakat dan penambang mewaspadai potensi lahar di sepanjang aliran sungai yang berhulu di puncak G. Kelud.",
+  "harapan": {
+    "radius_km": 1,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

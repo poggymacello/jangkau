@@ -1,0 +1,29 @@
+{
+  "id": "12_LEW_202612042400",
+  "gunung": "Ili Lewotolok",
+  "kode": "LEW",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/c61a115d-494e-4d7c-8edf-c5cef5c91f21/detail",
+  "teks": "1. Masyarakat di sekitar G. Ili Lewotolok maupun pengunjung/pendaki/wisatawan agar tidak memasuki dan tidak melakukan aktivitas di dalam wilayah radius 2 km dan 3 km sektor selatan dan tenggara dari pusat aktivitas G. Ili Lewotolok.\n\n2. Mewaspadai potensi ancaman bahaya guguran/longsoran lava dan awan panas pada sektor selatan dan tenggara, sektor barat, serta sektor timur laut G. Ili Lewotolok. \n\n3. Masyarakat yang berada di sekitar G. Ili Lewotolok diimbau menggunakan masker pelindung mulut dan hidung serta perlengkapan lain untuk melindungi mata dan kulit serta menghindari gangguan pernapasan (ISPA) maupun gangguan kesehatan Iainnya, serta menutup tempat penampungan air bersih agar terhindar dari paparan abu vulkanik.\n\n4. Pemerintah daerah dan masyarakat senantiasa berkoordinasi dengan Pos Pengamatan G. Ili Lewotolok di Desa Laranwutun, Kecamatan Ile Ape atau Pusat Vulkanologi dan Mitigasi Bencana Geologi atau Badan Geologi di Bandung untuk mendapatkan informasi terkait aktivitas G. Ili Lewotolok. \n\n5. Perkembangan aktivitas serta rekomendasi teknis G. Ili Lewotolok dapat juga dipantau melalui aplikasi/website Magma Indonesia (www.vsi.esdm.go.id atau https://magma.esdm.go.id) dan media sosial Badan Geologi, serta website Badan Geologi (www.geologi.esdm.go.id).",
+  "harapan": {
+    "radius_km": 2,
+    "pusat": "pusat aktivitas",
+    "sektor_semua": [
+      {
+        "arah": "selatan",
+        "km": 3
+      },
+      {
+        "arah": "tenggara",
+        "km": 3
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": "butir 2 (sektor tanpa jarak) hanya kewaspadaan"
+  }
+}

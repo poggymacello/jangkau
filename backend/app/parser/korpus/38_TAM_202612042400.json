@@ -1,0 +1,20 @@
+{
+  "id": "38_TAM_202612042400",
+  "gunung": "Tambora",
+  "kode": "TAM",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/4052482f-ba1a-4e3a-9454-e5db7468be81/detail",
+  "teks": "Pada tingkat aktivitas Level II (Waspada), masyarakat di sekitar Gunung Tambora serta pengunjung atau wisatawan direkomendasikan untuk tidak memasuki atau melakukan aktivitas di dalam radius 3 km dari pusat aktivitas Gunung Tambora. Selain itu masyarakat juga tidak diperbolehkan turun ke dasar kaldera, tidak mendekati kerucut parasit Doro Afi Toi maupun Doro Afi Bou, serta tidak mendekati lubang-lubang tembusan gas yang terdapat di dasar kaldera. Masyarakat juga diimbau untuk mewaspadai potensi bahaya guguran atau longsoran batuan pada tebing dan dinding kaldera, yang sewaktu-waktu dapat terjadi akibat ketidakstabilan lereng.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "pusat aktivitas",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "kerucut parasit Doro Afi Toi/Bou tidak dipetakan"
+  }
+}

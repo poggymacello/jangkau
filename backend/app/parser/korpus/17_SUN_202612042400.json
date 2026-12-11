@@ -1,0 +1,20 @@
+{
+  "id": "17_SUN_202612042400",
+  "gunung": "Sundoro",
+  "kode": "SUN",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/c72c4c5c-6643-4400-8449-61ff1e8135a9/detail",
+  "teks": "1). Masyarakat dan pengunjung/wisatawan tidak turun, mendekati dan bermalam di Kawah G. Sundoro dalam radius 250 m.",
+  "harapan": {
+    "radius_km": 0.25,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

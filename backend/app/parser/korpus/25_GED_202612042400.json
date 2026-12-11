@@ -1,0 +1,20 @@
+{
+  "id": "25_GED_202612042400",
+  "gunung": "Gede",
+  "kode": "GED",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/4a4bd4c2-28d3-4d7d-b17b-0a6cf958d572/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak menuruni, mendekati dan bermalam di Kawah G. Gede dalam radius 600 m.",
+  "harapan": {
+    "radius_km": 0.6,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

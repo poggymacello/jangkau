@@ -1,0 +1,20 @@
+{
+  "id": "u22_EGO_202612042400",
+  "gunung": "Egon",
+  "kode": "EGO",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/f7fdeea1-9d89-41d6-8ec6-b47b1732cf79/detail",
+  "teks": "Masyarakat dan pengunjung/wisatawan tidak  mendekati, menuruni dasar kawah serta bermalam di sekitar kawah Gunung api Egon.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

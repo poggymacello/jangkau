@@ -1,0 +1,20 @@
+{
+  "id": "21_BAT_202612042400",
+  "gunung": "Batur",
+  "kode": "BAT",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/db52494c-38f0-436a-ac9c-ed81027dd853/detail",
+  "teks": "Masyarakat di sekitar G. Batur dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

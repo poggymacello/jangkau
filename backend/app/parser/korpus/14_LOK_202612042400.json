@@ -1,0 +1,20 @@
+{
+  "id": "14_LOK_202612042400",
+  "gunung": "Lokon",
+  "kode": "LOK",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/da598117-d277-4edb-b97e-1cf8ede1fc68/detail",
+  "teks": "(1)Masyarakat dan wisatawan untuk tidak mendekati dan melakukan aktivitas di dalam radius 1.5 km dari Kawah Tompaluan (Pusat Aktivitas)\n(2)Jika terjadi letusan & hujan abu, masyarakat di himbau untuk tetap berada di dalam rumah, dan apabila berada di luar rumah disarankan untuk menggunakan pelindung hidung, mulut (masker) dan mata (kacamata).\n(3)Mewaspadai potensi lahar pada sungai-sungai yang berhulu dari puncak G. Lokon terutama pada musim hujan.",
+  "harapan": {
+    "radius_km": 1.5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "pusat Kawah Tompaluan; koordinat gunung belum tentu kawah ini"
+  }
+}

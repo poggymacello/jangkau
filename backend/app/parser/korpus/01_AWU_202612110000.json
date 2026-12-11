@@ -1,0 +1,20 @@
+{
+  "id": "01_AWU_202612110000",
+  "gunung": "Awu",
+  "kode": "AWU",
+  "jenis": "VAR",
+  "nomor": "202612110000",
+  "tanggal": "2026-12-11",
+  "sumber": "Respons API MAGMA v2 (VAR) tersimpan di fixtures/awu_des2026/var.json",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/2b71f403-ea37-48c3-a518-c492fe2547a2/detail",
+  "teks": "1. Masyarakat dan pengunjung/wisatawan agar tidak mendekati dan beraktivitas di dalam radius 4 kilometer dari kawah puncak G. Awu.\n2. Masyarakat di sekitar G. Awu diharap tetap tenang, tidak terpancing isu-isu mengenai aktivitas G. Awu yang tidak dapat dipertanggungjawabkan kebenarannya. Masyarakat harap mengikuti arahan dari Badan Penanggulangan Bencana Daerah Kabupaten Kepulauan Sangihe.\n3. Masyarakat maupun Pemerintah Daerah dan instansi terkait lainnya dapat memantau perkembangan tingkat aktivitas maupun rekomendasi G. Awu setiap saat melalui aplikasi MAGMA Indonesia yang dapat diakses melalui website https://magma.esdm.go.id atau melalui aplikasi android MAGMA Indonesia yang dapat diunduh di Google Play.",
+  "harapan": {
+    "radius_km": 4,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

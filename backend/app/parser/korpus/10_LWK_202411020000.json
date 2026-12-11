@@ -1,0 +1,34 @@
+{
+  "id": "10_LWK_202411020000",
+  "gunung": "Lewotobi Laki-laki",
+  "kode": "LWK",
+  "jenis": "VAR",
+  "nomor": "202411020000",
+  "tanggal": "2024-11-02",
+  "sumber": "Respons API MAGMA v2 (VAR) tersimpan di fixtures/lewotobi_nov2024/var.json",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/e32e8289-df9f-43d7-b545-8f360633d31e/detail",
+  "teks": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan\nG. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur atauPusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "pusat erupsi",
+    "sektor_semua": [
+      {
+        "arah": "utara - timur laut",
+        "km": 4
+      },
+      {
+        "arah": "timur laut",
+        "km": 5
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [
+      {
+        "km": 3,
+        "pusat": "G. Lewotobi Perempuan"
+      }
+    ],
+    "perlu_cek": true,
+    "catatan_label": "radius 3 km juga dari G. Lewotobi Perempuan (pusat lain)"
+  }
+}

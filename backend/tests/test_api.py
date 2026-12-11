@@ -130,8 +130,9 @@ def test_token_kedaluwarsa(c):
 
 
 def test_perlu_cek_harus_disetujui(c):
-    teks = ("Tidak beraktivitas dalam radius 7 Km dari pusat erupsi, "
-            "serta sektoral 9 km pada arah Barat Daya - Barat Laut.")
+    # radius dari pulau baru (pusat lain) tidak bisa digambar -> zona perlu_cek
+    teks = ("Tidak beraktivitas dalam radius 7 Km dari pusat erupsi. "
+            "Tidak memasuki wilayah radius 1 km dari pulau baru di sektor barat laut.")
     h = engine.proses_kejadian(uji.kejadian("VAR", "1", teks))
     assert h.zona.perlu_cek and h.paket
     ids = [p.id for p in h.paket]

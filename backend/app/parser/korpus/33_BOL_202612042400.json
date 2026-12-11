@@ -1,0 +1,20 @@
+{
+  "id": "33_BOL_202612042400",
+  "gunung": "Ili Boleng",
+  "kode": "BOL",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/89094f01-97e6-489f-9bdf-1227ed56b542/detail",
+  "teks": "Berdasarkan hasil analisis dan evaluasi secara menyeluruh, maka tingkat aktivitas Gunungapi Ili Boleng berada pada Level I (Normal) dengan rekomendasi :\n\r\n1. Masyarakat di sekitar G. Ili Boleng dan pengunjung/wisatawan agar tidak beraktivitas dalam radius 500 meter dari pusat kawah utama di puncak G. Ili Boleng.\r\n2. Untuk informasi lebih lanjut dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung, Jawa Barat di nomor telepon (022) 7272606 atau Pos Pengamatan G. Ili Boleng di Wotan, Kelurahan Waiwerang kota, Kecamatan Adonara Timur, Flores Timur.\n3. Masyarakat agar memantau perkembangan aktivitas dan rekomendasi G. Ili Boleng melalui Media Sosial Badan Geologi (IG: badan.geologi, X: badan geologi_, FB: Badan Geologi, Youtube: BadanGeologiBG, WA channel: Badan Geologi Kementerian ESDM dan Threads: Badan Geologi - KESDM) serta melalui website Badan Geologi: https://geologi.esdm.go.id/pvmbg, Magma Indonesia: https://magma.esdm.go.id, dan Portal Mitigasi Bencana: https://vsi.esdm.go.id/portalmbg/.\r\n\nTingkat aktivitas G. Ili Boleng akan dievaluasi kembali secara berkala atau jika terjadi perubahan aktivitas yang signifikan. Tingkat aktivitas dan rekomendasi G. Ili Boleng ini tetap berlaku selama surat/laporan evaluasi berikutnya belum diterbitkan.",
+  "harapan": {
+    "radius_km": 0.5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

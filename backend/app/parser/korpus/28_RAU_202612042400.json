@@ -1,0 +1,20 @@
+{
+  "id": "28_RAU_202612042400",
+  "gunung": "Raung",
+  "kode": "RAU",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/c6d9603b-0907-422e-aa45-d24dbac6a920/detail",
+  "teks": "Masyarakat dan pengunjung/wisatawan tidak diperbolehkan mendekati pusat erupsi di kawah puncak dengan radius 3km dan menuruni kaldera.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "pusat erupsi",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

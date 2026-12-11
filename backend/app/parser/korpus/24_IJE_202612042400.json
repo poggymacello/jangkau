@@ -1,0 +1,26 @@
+{
+  "id": "24_IJE_202612042400",
+  "gunung": "Ijen",
+  "kode": "IJE",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/cc83e883-7c23-4525-a55d-d371970a1e8f/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak turun dan mendekati dasar Kawah G. Ijen.\n\n2) Masyarakat dan pengunjung/wisatawan tidak bermalam/berkemah di kawasan kawah G. Ijen dalam radius 500 m.\n\n3) Masyarakat dan pengunjung/wisatawan mewaspadai potensi aliran gas CO2 di sepanjang Sungai Banyupait-Banyuputih\n\n4) Masyarakat dan pengunjung/wisatawan mewaspadai potensi gas beracun di sekitar kawah G. Ijen.",
+  "harapan": {
+    "radius_km": 0.5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [
+      {
+        "nama": "Banyupait-Banyuputih",
+        "jarak_km": null,
+        "sempadan_m": null
+      }
+    ],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "aliran gas CO2 di sungai bernama"
+  }
+}

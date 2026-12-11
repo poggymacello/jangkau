@@ -1,0 +1,20 @@
+{
+  "id": "03_DUK_202606012400",
+  "gunung": "Dukono",
+  "kode": "DUK",
+  "jenis": "VAR",
+  "nomor": "202606012400",
+  "tanggal": "2026-06-01",
+  "sumber": "Respons API MAGMA v2 (VAR) tersimpan di fixtures/dukono_mei2026/var.json",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/3e9c7429-3206-4946-94b9-7b53bfa7bfe5/detail",
+  "teks": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+  "harapan": {
+    "radius_km": 4,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": "Kawah Malupang Warirang = kawah aktif utama Dukono"
+  }
+}

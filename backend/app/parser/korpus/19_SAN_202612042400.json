@@ -1,0 +1,25 @@
+{
+  "id": "19_SAN_202612042400",
+  "gunung": "Sangeangapi",
+  "kode": "SAN",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/59c94182-e542-45d4-9b86-28b19c123ec0/detail",
+  "teks": "Masyarakat/pengunjung/wisatawan untuk tidak melakukan aktivitas dalam radius 3 KM\ndari pusat aktivitas (kawah utama) dan sektoral Timur - Tenggara sampai garis\npantai 6.5 KM",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "pusat aktivitas",
+    "sektor_semua": [
+      {
+        "arah": "timur - tenggara",
+        "km": 6.5
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "sektor dibatasi 'sampai garis pantai'"
+  }
+}

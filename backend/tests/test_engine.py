@@ -111,12 +111,33 @@ def test_vona_tanpa_zona_tidak_mengarang(db):
 
 
 def test_perlu_cek_hanya_gambar_bagian_yakin(db):
+    # alur sungai belum bisa digambar: hanya radius yang tergambar, zona perlu_cek
+    teks = ("1. Tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi. "
+            "Tidak beraktivitas di sepanjang Besuk Kobokan, sejauh 13 km dari puncak.")
+    h = engine.proses_kejadian(uji.kejadian("VAR", "1", teks))
+    assert h.zona.perlu_cek and h.zona.radius_km == 7.0 and h.zona.sektor is None
+    assert [s.nama for s in h.zona.sungai] == ["Besuk Kobokan"] and "Besuk Kobokan" in h.zona.alasan_cek
+    assert h.zona.teks_asli == teks
+    assert _luas_km2(h.zona.geom) == pytest.approx(math.pi * 49, rel=0.02)
+
+
+def test_sektor_rentang_lewotobi_digambar(db):
     teks = ("1. Masyarakat tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi, "
             "serta sektoral 9 km pada arah Barat Daya - Barat Laut.")
     h = engine.proses_kejadian(uji.kejadian("VAR", "1", teks))
-    assert h.zona.perlu_cek and h.zona.radius_km == 7.0 and h.zona.sektor is None
-    assert h.zona.teks_asli == teks
-    assert _luas_km2(h.zona.geom) == pytest.approx(math.pi * 49, rel=0.02)
+    assert not h.zona.perlu_cek and h.zona.radius_km == 7.0
+    assert [(s.arah, s.km) for s in h.zona.sektor_semua] == [("barat daya - barat laut", 9.0)]
+    # lingkaran 7 km + irisan 90 derajat dari 7 sampai 9 km
+    assert _luas_km2(h.zona.geom) == pytest.approx(math.pi * 49 + math.pi / 4 * (81 - 49), rel=0.02)
+
+
+def test_banyak_sektor_digabung():
+    h = HasilParser(radius_km=2, sektor_semua=[SektorParser(arah="selatan", km=3),
+                                               SektorParser(arah="tenggara", km=3)], teks_asli="x")
+    geom, catatan = zmod.buat_geom(h, uji.GUNUNG)
+    assert not catatan
+    # lingkaran 2 km + dua oktan (total 90 derajat) dari 2 sampai 3 km
+    assert _luas_km2(geom) == pytest.approx(math.pi * 4 + math.pi / 4 * (9 - 4), rel=0.02)
 
 
 def test_tanpa_angka_zona_kosong(db):

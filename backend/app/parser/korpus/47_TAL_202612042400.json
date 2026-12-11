@@ -1,0 +1,20 @@
+{
+  "id": "47_TAL_202612042400",
+  "gunung": "Talang",
+  "kode": "TAL",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/91d0f837-554f-4dfa-8aed-fead3dd01378/detail",
+  "teks": "1.\tMasyarakat di sekitar G. Talang dan pengunjung/wisatawan tidak mendekati dan bermalam di sekitar kawah G. Talang (Kawah Selatan dan Kawah Utama) dalam radius 500 m.\n2.\tMasyarakat di sekitar G. Talang dan pengunjung/wisatawan mewaspadai potensi longsor di kawasan Kawah Selatan G. Talang.\n3.\tMasyarakat di sekitar G. Talang diharap tenang, beraktivitas seperti biasa, tidak terpancing isu-isu tentang erupsi G. Talang dan tetap mengikuti perkembangan aktivitas G. Talang melalui aplikasi MAGMA Indonesia yang dapat diunduh di Google Playstore atau melalui website https://magma.esdm.go.id.\n4.\tPemerintah Daerah, BPBD Provinsi dan Kabupaten agar senantiasa berkoordinasi dengan Pos Pengamatan Gunung Api Talang di Batu Bajanjang, Kecamatan Lembang",
+  "harapan": {
+    "radius_km": 0.5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "radius dari Kawah Selatan dan Kawah Utama"
+  }
+}

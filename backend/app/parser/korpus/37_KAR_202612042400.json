@@ -1,0 +1,25 @@
+{
+  "id": "37_KAR_202612042400",
+  "gunung": "Karangetang",
+  "kode": "KAR",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/ca55f022-a3fc-4307-9f81-bdd30d319bc2/detail",
+  "teks": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+  "harapan": {
+    "radius_km": 1.5,
+    "pusat": "puncak",
+    "sektor_semua": [
+      {
+        "arah": "selatan - barat daya",
+        "km": 2.5
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "radius dari dua kawah (Kawah Dua dan Kawah Utama)"
+  }
+}

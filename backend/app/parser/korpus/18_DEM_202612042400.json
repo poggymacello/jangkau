@@ -1,0 +1,25 @@
+{
+  "id": "18_DEM_202612042400",
+  "gunung": "Dempo",
+  "kode": "DEM",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/9dd3ee5b-5b78-4830-9b63-186dcb4a8a52/detail",
+  "teks": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor barat laut - utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+  "harapan": {
+    "radius_km": 1,
+    "pusat": "pusat aktivitas",
+    "sektor_semua": [
+      {
+        "arah": "barat laut - utara",
+        "km": 2
+      }
+    ],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

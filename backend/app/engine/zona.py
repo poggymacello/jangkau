@@ -103,18 +103,36 @@ def _irisan_sektor(sektor: SektorParser) -> Polygon | None:
     return Polygon(titik)
 
 
+def _sektor_semua(hasil: HasilParser) -> list[SektorParser]:
+    """Semua sektor yakin dari parser. Hasil lama (hanya `sektor`) tetap didukung."""
+    semua = list(hasil.sektor_semua)
+    if hasil.sektor and all((s.arah, s.km) != (hasil.sektor.arah, hasil.sektor.km) for s in semua):
+        semua.insert(0, hasil.sektor)
+    return semua
+
+
 def geometri_lokal(hasil: HasilParser) -> tuple[BaseGeometry | None, list[str]]:
-    """Geometri di AEQD (meter) + catatan bagian yang tidak tergambar."""
+    """Geometri di AEQD (meter): gabungan radius + semua sektor yakin.
+
+    Alur sungai dan radius dari pusat lain TIDAK digambar (belum ada geometri
+    sungai/koordinat pusat lain); keduanya masuk catatan agar zona perlu_cek.
+    """
     bagian: list[BaseGeometry] = []
     catatan: list[str] = []
     if hasil.radius_km and hasil.radius_km > 0:
         bagian.append(_lingkaran(hasil.radius_km))
-    if hasil.sektor:
-        w = _irisan_sektor(hasil.sektor)
+    for s in _sektor_semua(hasil):
+        w = _irisan_sektor(s)
         if w is None:
-            catatan.append(f"arah sektor '{hasil.sektor.arah}' tidak jelas, tidak digambar")
+            catatan.append(f"arah sektor '{s.arah}' tidak jelas, tidak digambar")
         else:
             bagian.append(w)
+    if hasil.sungai:
+        catatan.append("alur sungai hanya ditampilkan sebagai teks, tidak digambar: "
+                       + ", ".join(s.nama for s in hasil.sungai))
+    if hasil.radius_lain:
+        catatan.append("radius dari pusat lain tidak digambar: "
+                       + ", ".join(f"{r.km:g} km dari {r.pusat}" for r in hasil.radius_lain))
     if not bagian:
         return None, catatan
     return unary_union(bagian), catatan

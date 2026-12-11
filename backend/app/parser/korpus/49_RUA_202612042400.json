@@ -1,0 +1,20 @@
+{
+  "id": "49_RUA_202612042400",
+  "gunung": "Ruang",
+  "kode": "RUA",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/9cadc2c6-be22-4f62-ba4d-13b0d4ca11ed/detail",
+  "teks": "1. Masyarakat di sekitar G. Ruang dan pengunjung/wisatawan agar tetap waspada dan tidak memasuki wilayah radius 500 m dari pusat kawah aktif G. Ruang. \r\n2. Masyarakat yang berada di luar radius 500 m dari G. Ruang diharap tenang, beraktivitas seperti biasa, tidak terpancing isu-isu tentang erupsi G. Ruang dan tetap mengikuti perkembangan aktivitas G. Ruang melalui aplikasi MAGMA Indonesia yang dapat diunduh di Google Playstore atau melalui website https://magma.esdm.go.id, Website PVMBG https://vsi.esdm.go.id, dan Website Badan Geologi https://geologi.esdm.go.id serta media sosial PVMBG (Facebook, X, dan Instagram @pvmbg_).\r\n3. Pemerintah Daerah, BPBD Provinsi dan Kabupaten agar senantiasa berkoordinasi dengan Pos Pengamatan Gunung Api Ruang, Desa Tulusan, Kecamatan Tagulandang, Kabupaten Sitaro, Sulawesi Utara atau Badan Geologi di Bandung.",
+  "harapan": {
+    "radius_km": 0.5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

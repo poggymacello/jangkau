@@ -1,0 +1,20 @@
+{
+  "id": "04_KRA_202609090000",
+  "gunung": "Anak Krakatau",
+  "kode": "KRA",
+  "jenis": "VAR",
+  "nomor": "202609090000",
+  "tanggal": "2026-09-09",
+  "sumber": "Respons API MAGMA v2 (VAR) tersimpan di fixtures/krakatau_sep2026/var.json",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/7ff16217-f864-43ed-abdf-b947cf9fd6dd/detail",
+  "teks": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": false,
+    "catatan_label": ""
+  }
+}

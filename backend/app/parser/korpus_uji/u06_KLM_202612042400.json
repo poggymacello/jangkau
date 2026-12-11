@@ -1,0 +1,20 @@
+{
+  "id": "u06_KLM_202612042400",
+  "gunung": "Kelimutu",
+  "kode": "KLM",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/95fca481-490f-4a9b-897a-1b1d31d2d482/detail",
+  "teks": "Masyarakat di sekitar G. Kelimutu dan pengunjung/wisatawan agar membatasi aktivitas di sekitar area kawah dengan tidak melewati pagar pembatas, tidak mendekati kawah danau, tidak mendekati tembusan gas dan tidak bermalam di dalam kawah untuk menghindari potensi bahaya gas beracun.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

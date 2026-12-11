@@ -1,0 +1,20 @@
+{
+  "id": "u18_GAL_202612042400",
+  "gunung": "Galunggung",
+  "kode": "GAL",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/e2ee8185-8da2-4dcd-96ae-f7aeaa40d110/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak  menuruni, mendekati dan bermalam di sekitar kawah G. Galunggung serta mewaspadai potensi longsor di kawasan G. Galunggung.\n\n2) Masyarakat dan pengunjung/wisatawan tidak  berenang dan mengkonsumsi air danau",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "27_TAR_202512212400",
+  "gunung": "Batutara",
+  "kode": "TAR",
+  "jenis": "VAR",
+  "nomor": "202512212400",
+  "tanggal": "2025-12-21",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/1d322aa0-1d51-4b5e-bde1-8eaf6fb39a15/detail",
+  "teks": "Masyarakat dan pengunjung/wisatawan agar tidak mengunjungi/memasuki Pulau Batutara.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "larangan memasuki pulau, tanpa jarak"
+  }
+}

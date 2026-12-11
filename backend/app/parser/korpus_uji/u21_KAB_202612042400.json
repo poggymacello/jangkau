@@ -1,0 +1,20 @@
+{
+  "id": "u21_KAB_202612042400",
+  "gunung": "Kaba",
+  "kode": "KAB",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/772952e2-af9e-4a84-9519-f45c3be43e49/detail",
+  "teks": "1) Masyarakat dan pengunjung/wisatawan tidak mendekati dan bermalam di danau kawah G. Kaba\n\n2) Masyarakat dan pengunjung/wisatawan tidak  berlama-lama di kawah-kawah G. Kaba serta di lokasi tembusan gas untuk mewaspadai potensi gas beracun.\n\n3). Masyarakat/wisatawan/pendaki di sekitar G. Kaba agar mewaspadai terjadinya semburan lumpur di kawah G. Kaba.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

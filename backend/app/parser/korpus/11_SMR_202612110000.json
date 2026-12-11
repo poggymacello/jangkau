@@ -1,0 +1,41 @@
+{
+  "id": "11_SMR_202612110000",
+  "gunung": "Semeru",
+  "kode": "SMR",
+  "jenis": "VAR",
+  "nomor": "202612110000",
+  "tanggal": "2026-12-11",
+  "sumber": "Respons API MAGMA v2 (VAR) tersimpan di fixtures/semeru_des2026/var.json",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/246ccfe6-7db6-4aa4-a2ea-17a9799cc644/detail",
+  "teks": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+  "harapan": {
+    "radius_km": 5,
+    "pusat": "kawah",
+    "sektor_semua": [],
+    "sungai": [
+      {
+        "nama": "Besuk Kobokan",
+        "jarak_km": 13,
+        "sempadan_m": 500
+      },
+      {
+        "nama": "Besuk Bang",
+        "jarak_km": null,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Besuk Kembar",
+        "jarak_km": null,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Besuk Sat",
+        "jarak_km": null,
+        "sempadan_m": null
+      }
+    ],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "sektor tenggara mengikuti alur Besuk Kobokan, bukan irisan; 17 km adalah jangkauan potensi, bukan batas larangan"
+  }
+}

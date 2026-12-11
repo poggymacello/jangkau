@@ -1,0 +1,20 @@
+{
+  "id": "u28_AGU_202612042400",
+  "gunung": "Agung",
+  "kode": "AGU",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/04bf5637-8047-4d1a-baf5-0349e37ad2d2/detail",
+  "teks": "1. Masyarakat di sekitar G. Agung dan pendaki/pengunjung/wisatawan direkomendasikan agar membatasi aktivitas disekitar kawah, tidak berada di sekitar kawah saat mendung/hujan, dilarang bermalam disekitar kawah dan dilarang turun ke kawah.\n\n2. Masyarakat dan penambang agar mewaspadai potensi lahar di sepanjang aliran sungai yang berhulu di puncak G. Agung.\n\n3. Masyarakat di sekitar G. Agung diharap tenang tidak terpancing isu-isu tentang erupsi G. Agung, dan agar senantiasa mengikuti semua arahan dari Pemerintah Daerah (BPBD Provinsi Bali dan BPBD Kabupaten Karangasem).\n\n4. Untuk informasi lebih lanjut dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung, Provinsi Jawa Barat, atau Pos Pengamatan G. Agung, Desa Rendang, Kec. Rendang, Kab. Karangasem.",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

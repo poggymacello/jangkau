@@ -1,0 +1,20 @@
+{
+  "id": "u27_KIE_202612042400",
+  "gunung": "Kie Besi",
+  "kode": "KIE",
+  "jenis": "VAR",
+  "nomor": "202612042400",
+  "tanggal": "2026-12-04",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/cdbdb510-5773-4db6-a206-b8bf5368ea3e/detail",
+  "teks": "Masyarakat di sekitar Gn Kie Besi dan pengunjung/pendaki agar tidak beraktifitas dalam area kawah aktif. Tidak mendekati lubang tembusan gas, serta membatasi aktifitas/tidak berlama-lama berada disekitar kawah Gn Kie Besi Makian",
+  "harapan": {
+    "radius_km": null,
+    "pusat": null,
+    "sektor_semua": [],
+    "sungai": [],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "tanpa angka jarak"
+  }
+}

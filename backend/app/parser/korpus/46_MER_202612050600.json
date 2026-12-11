@@ -1,0 +1,51 @@
+{
+  "id": "46_MER_202612050600",
+  "gunung": "Merapi",
+  "kode": "MER",
+  "jenis": "VAR",
+  "nomor": "202612050600",
+  "tanggal": "2026-12-05",
+  "sumber": "Contoh respons resmi di dokumentasi API MAGMA dari panitia (hanya teks rekomendasi yang disalin)",
+  "sumber_url": "https://magma.esdm.go.id/volcano/activity-report/6ee1c376-d443-45eb-b67b-7ecc3c18b06b/detail",
+  "teks": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali.",
+  "harapan": {
+    "radius_km": 3,
+    "pusat": "puncak",
+    "sektor_semua": [],
+    "sungai": [
+      {
+        "nama": "Boyong",
+        "jarak_km": 5,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Bedog",
+        "jarak_km": 7,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Krasak",
+        "jarak_km": 7,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Bebeng",
+        "jarak_km": 7,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Woro",
+        "jarak_km": 3,
+        "sempadan_m": null
+      },
+      {
+        "nama": "Gendol",
+        "jarak_km": 5,
+        "sempadan_m": null
+      }
+    ],
+    "radius_lain": [],
+    "perlu_cek": true,
+    "catatan_label": "daerah potensi bahaya mengikuti sungai"
+  }
+}
