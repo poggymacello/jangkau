@@ -59,6 +59,11 @@ jobs:
 
   gitleaks:
     runs-on: ubuntu-latest
+    # Pada event pull_request, gitleaks-action membaca daftar commit PR lewat API
+    # (GET /pulls/{n}/commits). Tanpa izin ini API menjawab 403 dan job gagal.
+    permissions:
+      contents: read
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
         with:
