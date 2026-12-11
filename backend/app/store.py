@@ -11,7 +11,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from app import config
-from app.models import Gunung, Kejadian, Konfirmasi, Paket, Zona
+from app.models import Gunung, Kejadian, Konfirmasi, KutipanResmi, Langganan, Paket, Zona
 
 DEFAULT_PATH = config.CACHE_DIR / "jangkau.db"
 
@@ -37,6 +37,12 @@ CREATE TABLE IF NOT EXISTS konfirmasi (
     id TEXT PRIMARY KEY, paket_id TEXT NOT NULL, token_hash TEXT NOT NULL, data TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS ix_konf_paket ON konfirmasi(paket_id);
 CREATE UNIQUE INDEX IF NOT EXISTS ix_konf_hash ON konfirmasi(token_hash);
+CREATE TABLE IF NOT EXISTS kutipan (
+    id TEXT PRIMARY KEY, kode_gunung TEXT NOT NULL, terbit_pada TEXT NOT NULL, data TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS ix_kutipan_kode ON kutipan(kode_gunung, terbit_pada);
+CREATE TABLE IF NOT EXISTS langganan (
+    id TEXT PRIMARY KEY, lokasi_id TEXT NOT NULL, data TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS ix_langganan_lokasi ON langganan(lokasi_id);
 CREATE TABLE IF NOT EXISTS meta (
     kunci TEXT PRIMARY KEY, nilai TEXT);
 """
@@ -208,6 +214,47 @@ def tandai_diterima(id: str, waktu: datetime) -> None:
         k = Konfirmasi.model_validate_json(r[0])
         k.diterima_pada = waktu
         _db().execute("UPDATE konfirmasi SET data = ? WHERE id = ?", (k.model_dump_json(), id))
+
+
+# ---------- kutipan resmi ----------
+
+def simpan_kutipan(k: KutipanResmi) -> None:
+    _tulis("INSERT OR REPLACE INTO kutipan(id, kode_gunung, terbit_pada, data) VALUES (?, ?, ?, ?)",
+           (k.id, k.kode_gunung, _utc(k.terbit_pada), k.model_dump_json()))
+
+
+def kutipan(id: str) -> KutipanResmi | None:
+    r = _ambil("SELECT data FROM kutipan WHERE id = ?", (id,))
+    return KutipanResmi.model_validate_json(r[0][0]) if r else None
+
+
+def daftar_kutipan(kode: str, limit: int = 5, termasuk_ditarik: bool = False) -> list[KutipanResmi]:
+    rows = _ambil("SELECT data FROM kutipan WHERE kode_gunung = ? ORDER BY terbit_pada DESC, rowid DESC",
+                  (kode,))
+    hasil = [KutipanResmi.model_validate_json(r[0]) for r in rows]
+    if not termasuk_ditarik:
+        hasil = [k for k in hasil if k.ditarik_pada is None]
+    return hasil[:limit]
+
+
+# ---------- langganan notifikasi ----------
+
+def simpan_langganan(lg: Langganan) -> None:
+    _tulis("INSERT OR REPLACE INTO langganan(id, lokasi_id, data) VALUES (?, ?, ?)",
+           (lg.id, lg.lokasi_id, lg.model_dump_json()))
+
+
+def langganan_lokasi(lokasi_id: str) -> list[Langganan]:
+    return [Langganan.model_validate_json(r[0])
+            for r in _ambil("SELECT data FROM langganan WHERE lokasi_id = ? ORDER BY rowid", (lokasi_id,))]
+
+
+def jumlah_langganan(lokasi_id: str) -> int:
+    return _ambil("SELECT COUNT(*) FROM langganan WHERE lokasi_id = ?", (lokasi_id,))[0][0]
+
+
+def hapus_langganan(id: str) -> bool:
+    return _tulis("DELETE FROM langganan WHERE id = ?", (id,)) == 1
 
 
 # ---------- kesehatan ----------

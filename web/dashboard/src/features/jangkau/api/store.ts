@@ -30,6 +30,7 @@ import type {
   RespKejadian,
   RespLokasi,
   RespPaket,
+  RingkasNotifikasi,
   StatusReplay,
 } from './types'
 
@@ -52,6 +53,8 @@ type Keadaan = {
   terpilih: string[]
   /** Tautan lembar dari kiriman terakhir. Hanya tampil sekali, tidak disimpan. */
   hasilKirim: HasilKirim[] | null
+  /** Ringkasan notifikasi (Web Push/ntfy) dari kiriman terakhir. */
+  notifKirim: RingkasNotifikasi | null
   galat: string | null
   memuat: boolean
   sibuk: boolean
@@ -162,6 +165,7 @@ export const useApi = create<Keadaan & Aksi>()((set, get) => {
     replay: null,
     terpilih: [],
     hasilKirim: null,
+    notifKirim: null,
     galat: null,
     memuat: true,
     sibuk: false,
@@ -228,14 +232,21 @@ export const useApi = create<Keadaan & Aksi>()((set, get) => {
       if (!ids.length) return
       set({ sibuk: true })
       try {
-        const r = await minta<{ data: HasilKirim[] }>(
+        const r = await minta<{
+          data: HasilKirim[]
+          notifikasi?: RingkasNotifikasi
+        }>(
           'POST',
           '/api/paket/kirim',
           {
             paket_ids: ids,
           }
         )
-        set({ hasilKirim: r.data, terpilih: [] })
+        set({
+          hasilKirim: r.data,
+          notifKirim: r.notifikasi ?? null,
+          terpilih: [],
+        })
         toast.success(`${r.data.length} tautan lembar dibuat`)
         set({ paket: await muatPaket() })
       } catch (e) {
@@ -274,7 +285,7 @@ export const useApi = create<Keadaan & Aksi>()((set, get) => {
       ids.forEach((id) => (pilih ? s.add(id) : s.delete(id)))
       set({ terpilih: [...s] })
     },
-    tutupHasil: () => set({ hasilKirim: null }),
+    tutupHasil: () => set({ hasilKirim: null, notifKirim: null }),
     setBukaMasuk: (bukaMasuk) => set({ bukaMasuk }),
   }
 })

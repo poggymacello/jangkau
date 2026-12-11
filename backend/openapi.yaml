@@ -320,6 +320,164 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/HTTPValidationError'
+  /api/gunung/{kode}/kutipan:
+    get:
+      tags:
+      - kutipan
+      summary: Daftar
+      operationId: daftar_api_gunung__kode__kutipan_get
+      parameters:
+      - name: kode
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9]{2,8}$
+          title: Kode
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/kutipan:
+    post:
+      tags:
+      - kutipan
+      summary: Tambah
+      operationId: tambah_api_kutipan_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PermintaanKutipan'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - HTTPBearer: []
+  /api/kutipan/{kutipan_id}/tarik:
+    post:
+      tags:
+      - kutipan
+      summary: Tarik
+      operationId: tarik_api_kutipan__kutipan_id__tarik_post
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: kutipan_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          title: Kutipan Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/notifikasi/kunci:
+    get:
+      tags:
+      - notifikasi
+      summary: Kunci
+      description: Kunci publik VAPID untuk PushManager.subscribe(). Kunci publik
+        memang boleh dibagikan.
+      operationId: kunci_api_notifikasi_kunci_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/lembar/{token}/langganan:
+    post:
+      tags:
+      - notifikasi
+      summary: Langganan
+      operationId: langganan_api_lembar__token__langganan_post
+      parameters:
+      - name: token
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_\-]{16,64}$
+          title: Token
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PermintaanLangganan'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/lembar/{token}/langganan/hapus:
+    post:
+      tags:
+      - notifikasi
+      summary: Hapus
+      operationId: hapus_api_lembar__token__langganan_hapus_post
+      parameters:
+      - name: token
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_\-]{16,64}$
+          title: Token
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PermintaanHapus'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
   /api/operator/masuk:
     post:
       tags:
@@ -422,16 +580,6 @@ paths:
           content:
             application/json:
               schema: {}
-  /api/status-gunung:
-    get:
-      summary: Status Gunung
-      operationId: status_gunung_api_status_gunung_get
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema: {}
 components:
   schemas:
     HTTPValidationError:
@@ -443,6 +591,35 @@ components:
           title: Detail
       type: object
       title: HTTPValidationError
+    KunciLangganan:
+      properties:
+        p256dh:
+          type: string
+          maxLength: 200
+          minLength: 40
+          pattern: ^[A-Za-z0-9_\-=]+$
+          title: P256Dh
+        auth:
+          type: string
+          maxLength: 64
+          minLength: 16
+          pattern: ^[A-Za-z0-9_\-=]+$
+          title: Auth
+      type: object
+      required:
+      - p256dh
+      - auth
+      title: KunciLangganan
+    PermintaanHapus:
+      properties:
+        endpoint:
+          type: string
+          maxLength: 1000
+          title: Endpoint
+      type: object
+      required:
+      - endpoint
+      title: PermintaanHapus
     PermintaanKirim:
       properties:
         paket_ids:
@@ -457,6 +634,52 @@ components:
       required:
       - paket_ids
       title: PermintaanKirim
+    PermintaanKutipan:
+      properties:
+        kode_gunung:
+          type: string
+          pattern: ^[A-Za-z0-9]{2,8}$
+          title: Kode Gunung
+        teks:
+          type: string
+          maxLength: 1500
+          minLength: 10
+          title: Teks
+        sumber_nama:
+          type: string
+          maxLength: 160
+          minLength: 3
+          title: Sumber Nama
+        sumber_url:
+          type: string
+          maxLength: 500
+          title: Sumber Url
+        terbit_pada:
+          type: string
+          format: date-time
+          title: Terbit Pada
+          description: Waktu rilis resmi (ISO 8601 dengan zona waktu)
+      type: object
+      required:
+      - kode_gunung
+      - teks
+      - sumber_nama
+      - sumber_url
+      - terbit_pada
+      title: PermintaanKutipan
+    PermintaanLangganan:
+      properties:
+        endpoint:
+          type: string
+          maxLength: 1000
+          title: Endpoint
+        keys:
+          $ref: '#/components/schemas/KunciLangganan'
+      type: object
+      required:
+      - endpoint
+      - keys
+      title: PermintaanLangganan
     PermintaanLangkah:
       properties:
         n:

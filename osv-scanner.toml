@@ -1,0 +1,27 @@
+# Pengecualian osv-scanner (diperiksa 11 Des 2026). Setiap entri wajib punya alasan dan tanggal habis.
+#
+# glob 11.1.0 dan minimatch 10.2.6 hanya ditarik oleh workbox-build (lewat vite-plugin-pwa),
+# keduanya devDependency yang dipakai saat build untuk membuat daftar pra-simpan service worker.
+# Tidak ada di bundel yang dikirim ke pengguna: `pnpm why glob minimatch --prod` kosong dan
+# `pnpm audit --prod` bersih. Versi perbaikan ada di major baru (glob 13/14, minimatch 11) yang
+# belum didukung workbox-build 7.4. Tinjau ulang saat workbox-build diperbarui.
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+effectiveUntil = 2027-03-01
+reason = "glob 11.1.0 hanya di workbox-build (devDependency, waktu build). Tidak ada di bundel produksi."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+effectiveUntil = 2027-03-01
+reason = "glob 11.1.0 hanya di workbox-build (devDependency, waktu build). Tidak ada di bundel produksi."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+effectiveUntil = 2027-03-01
+reason = "minimatch 10.2.6 hanya lewat glob di workbox-build (devDependency, waktu build). Pola glob berasal dari konfigurasi build kita sendiri, bukan input pengguna."
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+effectiveUntil = 2027-03-01
+reason = "minimatch 10.2.6 hanya lewat glob di workbox-build (devDependency, waktu build). Pola glob berasal dari konfigurasi build kita sendiri, bukan input pengguna."

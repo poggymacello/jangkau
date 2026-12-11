@@ -42,6 +42,7 @@ import {
 import { gunungAktif, kejadianLevelReplay, useApi } from '../store'
 import type { HasilKirim, PaketBaris } from '../types'
 import { lengkap } from '../waktu'
+import { KutipanGunung } from './kutipan'
 import { ReplayControls } from './replay'
 
 function PilihGunung() {
@@ -169,6 +170,7 @@ function HasilKirimBox({ hasil }: { hasil: HasilKirim[] }) {
   const tutup = useApi((s) => s.tutupHasil)
   const paket = useApi((s) => s.paket)
   const lokasi = useApi((s) => s.lokasi)
+  const notif = useApi((s) => s.notifKirim)
   const [tersalin, setTersalin] = useState<Record<string, boolean>>({})
   const nama = (id: string) =>
     paket?.data.find((x) => x.lokasi_id === id)?.lokasi?.nama ??
@@ -187,6 +189,14 @@ function HasilKirimBox({ hasil }: { hasil: HasilKirim[] }) {
         Tautan hanya tampil sekali. Salin sekarang lalu teruskan ke penanggung
         jawab lokasi.
       </p>
+      {notif && (notif.webpush || notif.ntfy) && (
+        <p className='mt-1 text-muted-foreground'>
+          {notif.webpush &&
+            `Notifikasi Web Push dikirim ke ${notif.perangkat_berlangganan} perangkat berlangganan.`}
+          {notif.webpush && notif.ntfy && ' '}
+          {notif.ntfy && 'Pemberitahuan ntfy dikirim ke topik tiap lokasi.'}
+        </p>
+      )}
       <ul className='mt-2 space-y-1.5'>
         {hasil.map((x) => {
           const url = new URL(x.tautan, window.location.origin).toString()
@@ -200,6 +210,15 @@ function HasilKirimBox({ hasil }: { hasil: HasilKirim[] }) {
                   {url}
                 </code>
               </span>
+              <a
+                href={`/info/${encodeURIComponent(x.lokasi_id)}`}
+                target='_blank'
+                rel='noopener noreferrer'
+                className='shrink-0 text-[11px] font-semibold underline-offset-4 hover:underline'
+                title='Halaman info publik + poster QR untuk lokasi ini'
+              >
+                QR info
+              </a>
               <Button
                 size='sm'
                 variant='outline'
@@ -344,13 +363,15 @@ function DaftarKirim() {
 }
 
 function TeksResmi() {
+  const kode = useApi((s) => s.kode)
+  const sesi = useSesiOperator()
   const zona = useApi((s) => s.zona)
   const kejadian = useApi((s) => s.kejadian?.data)
   const vona = kejadian?.find((x) => x.jenis === 'VONA') ?? null
   const kz = kejadian?.find((x) => x.id === zona?.properties.kejadian_id)
   const tautan = urlResmi(zona?.atribusi.url_resmi)
   const tautanVona = urlResmi(vona?.url_resmi)
-  if (!zona && !vona) return null
+  if (!zona && !vona && !kode) return null
   return (
     <footer className='max-h-[45%] shrink-0 overflow-y-auto border-t px-5 py-4'>
       {zona && (
@@ -428,6 +449,7 @@ function TeksResmi() {
           </p>
         </div>
       )}
+      {kode && <KutipanGunung kode={kode} operator={sesi !== null} />}
     </footer>
   )
 }

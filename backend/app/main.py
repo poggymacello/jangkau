@@ -6,15 +6,8 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api import router as api_router
-from app.gateway.client import client
 
 log = logging.getLogger(__name__)
-
-ATRIBUSI = {
-    "sumber": "MAGMA Indonesia, PVMBG",
-    "catatan": "Bukan kanal peringatan resmi PVMBG. Ikuti arahan resmi PVMBG dan BPBD setempat.",
-}
-
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
@@ -46,9 +39,16 @@ async def header_keamanan(request: Request, call_next):
     resp.headers.setdefault("X-Content-Type-Options", "nosniff")
     resp.headers.setdefault("Referrer-Policy", "no-referrer")  # token ada di URL lembar
     resp.headers.setdefault("X-Frame-Options", "DENY")
+    resp.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=()")
     p = request.url.path
-    if p.startswith(("/api/lembar", "/api/paket")):
+    if p.startswith("/api/"):
+        # API hanya mengembalikan JSON: tidak ada yang boleh dimuat atau di-frame dari jawabannya
+        resp.headers.setdefault("Content-Security-Policy", "default-src 'none'; frame-ancestors 'none'")
+    if p.startswith(("/api/lembar", "/api/paket", "/api/operator")):
         resp.headers["Cache-Control"] = "no-store"
+    # HSTS hanya bila sampai lewat HTTPS (langsung atau di belakang Caddy/proksi)
+    if request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https":
+        resp.headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
     return resp
 
 
@@ -65,9 +65,3 @@ def health():
     except Exception as e:  # noqa: BLE001 - store belum siap tidak boleh membuat health gagal
         log.warning("umur_data tidak tersedia: %s", e)
     return hasil
-
-
-@app.get("/api/status-gunung")
-def status_gunung():
-    data = client().get("/api/v2/volcano/list/status-date", ttl=300)
-    return {"data": data, **ATRIBUSI}
