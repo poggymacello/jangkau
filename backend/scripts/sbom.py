@@ -115,7 +115,12 @@ def main() -> None:
         "Semua komponen di bawah open source. Layanan luar yang dipakai saat berjalan: API MAGMA "
         "(milik PVMBG, lewat backend saja), OpenFreeMap (data OSM, ODbL) untuk peta dasar, dan "
         "layanan push peramban (protokol Web Push standar W3C/IETF; jalur alternatif open source: "
-        "ntfy). Tidak ada Google Maps, Mapbox GL v2+, atau SDK notifikasi proprietary.",
+        "ntfy). Tidak ada SDK Google Maps, Mapbox GL v2+, atau SDK notifikasi proprietary.",
+        "",
+        "Lapisan opsional yang bukan open source dan tidak dibutuhkan alur utama: citra Sentinel-2 "
+        "cloudless (EOX, CC BY-NC-SA), Esri World Imagery, dan tombol Foto jalan lewat Google Maps "
+        "Embed API (Street View) yang hanya muncul bila `VITE_GOOGLE_MAPS_KEY` diisi. Tanpa kunci "
+        "itu tidak ada permintaan ke Google. Rincian dan penggantinya ada di `web/dashboard/README.md`.",
         "",
         "## Perlu ditinjau",
         "",
