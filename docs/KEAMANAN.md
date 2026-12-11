@@ -10,7 +10,7 @@ Diperbarui 11 Des 2026. Dokumen ini memetakan setiap aturan keamanan lomba (Pera
 | Tes backend | `cd backend && pytest -q` | 118 lulus |
 | Kerentanan Python | `pip-audit -r backend/requirements.txt` | Tidak ada kerentanan diketahui |
 | Kerentanan npm (produksi) | `pnpm audit --prod --audit-level high` | Tidak ada kerentanan diketahui |
-| Kerentanan lintas ekosistem | `osv-scanner scan source --lockfile ...` (CI) | Dijalankan di setiap push dan PR, lihat tab Actions |
+| Kerentanan lintas ekosistem | `osv-scanner scan source --no-resolve --config osv-scanner.toml ...` (CI) | Python dipindai dari `pip freeze` instalasi produksi. Empat temuan npm khusus devDependency dikecualikan dengan alasan di `osv-scanner.toml` (lihat bagian 4) |
 | Rahasia di seluruh riwayat git | `gitleaks` (CI, `fetch-depth: 0`) | Lulus |
 | Build + lint dasbor | `pnpm build && pnpm lint` | Bersih |
 | Lisensi | `python -m scripts.sbom` | 46 paket Python + 156 paket npm produksi, tidak ada copyleft kuat. Lihat `docs/KOMPONEN.md` |
@@ -76,6 +76,8 @@ Semua pemeriksaan di atas berjalan otomatis di `.github/workflows/ci.yml` pada s
 | 11 Des 2026 | Respons API belum punya CSP, Permissions-Policy, HSTS | Ditambahkan, dengan tes |
 | 11 Des 2026 | Belum ada pengecekan otomatis bahwa rute baru membawa atribusi | Tes yang memaksa setiap rute GET dikelompokkan dan dicek |
 | 11 Des 2026 | gitleaks menandai `.env.example` baris 18 (commit a49188f): `NTFY_TOKEN=` kosong, tetapi aturan `generic-api-key` membaca baris berikutnya `NTFY_TOPIK_AWALAN=jangkau-` sebagai nilai | Diperiksa: positif palsu, tidak ada rahasia. Urutan baris diubah; sidik jari temuan lama dicatat di `.gitleaksignore` dengan alasannya |
+| 11 Des 2026 | osv-scanner melaporkan aiohttp/anyio/certifi/idna versi lama dari `requirements.txt` | Bukan versi terpasang: osv-scanner menebak sendiri versi dependensi turunan. CI kini memindai hasil `pip freeze` dari instalasi produksi dengan `--no-resolve` |
+| 11 Des 2026 | osv-scanner melaporkan glob 11.1.0 dan minimatch 10.2.6 di `pnpm-lock.yaml` | Hanya dipakai `workbox-build` (devDependency, waktu build), tidak ada di bundel produksi (`pnpm why --prod` kosong). Perbaikan hanya ada di major baru yang belum didukung workbox-build. Dikecualikan di `osv-scanner.toml` dengan alasan, berlaku sampai 1 Mar 2027 |
 
 ## 5. Risiko yang tersisa
 

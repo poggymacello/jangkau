@@ -77,14 +77,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
       - uses: actions/setup-go@v5
         with:
           go-version: stable
           cache: false
       - name: Pasang osv-scanner
         run: go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest
-      - name: Pindai lockfile
+      - name: Bekukan versi Python yang benar-benar terpasang di produksi
+        # requirements.txt hanya menyematkan dependensi langsung; tanpa ini osv-scanner menebak
+        # versi dependensi turunan sendiri (sering versi lama) alih-alih yang dipasang pip.
         run: |
-          "$(go env GOPATH)/bin/osv-scanner" scan source \
-            --lockfile backend/requirements.txt \
+          python -m venv /tmp/prod
+          /tmp/prod/bin/pip install -q -r backend/requirements.txt
+          mkdir -p /tmp/beku
+          /tmp/prod/bin/pip freeze > /tmp/beku/requirements.txt
+          cat /tmp/beku/requirements.txt
+      - name: Pindai
+        run: |
+          "$(go env GOPATH)/bin/osv-scanner" scan source --no-resolve \
+            --config osv-scanner.toml \
+            --lockfile /tmp/beku/requirements.txt \
             --lockfile web/dashboard/pnpm-lock.yaml
