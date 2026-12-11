@@ -101,3 +101,50 @@ self.addEventListener('sync', (event) => {
   if (e.tag === 'jangkau-kirim') e.waitUntil(flush())
 })
 
+
+// ---------- Web Push (PRD F12) ----------
+// Isi pesan dari backend Jangkau: { judul, isi, tautan: "/l/{token}" }. Tautan selalu relatif,
+// jadi klik notifikasi hanya membuka halaman di asal (origin) Jangkau sendiri.
+interface IsiPush {
+  judul?: string
+  isi?: string
+  tautan?: string
+}
+
+self.addEventListener('push', (event) => {
+  let isi: IsiPush
+  try {
+    isi = (event.data?.json() as IsiPush) ?? {}
+  } catch {
+    isi = { isi: event.data?.text() }
+  }
+  const tautan =
+    typeof isi.tautan === 'string' && /^\/l\/[A-Za-z0-9_-]{16,64}$/.test(isi.tautan)
+      ? isi.tautan
+      : '/'
+  event.waitUntil(
+    self.registration.showNotification(isi.judul ?? 'Jangkau: lembar baru', {
+      body:
+        (isi.isi ?? 'Ada lembar baru dari BPBD.') +
+        ' Sumber: MAGMA Indonesia, PVMBG. Bukan kanal peringatan resmi PVMBG.',
+      icon: '/images/icon-192.png',
+      badge: '/images/icon-192.png',
+      tag: tautan,
+      data: { tautan },
+    })
+  )
+})
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close()
+  const tautan = (event.notification.data as { tautan?: string } | null)?.tautan ?? '/'
+  const url = new URL(tautan, self.location.origin).toString()
+  event.waitUntil(
+    self.clients
+      .matchAll({ type: 'window', includeUncontrolled: true })
+      .then((daftar) => {
+        const ada = daftar.find((c) => c.url === url)
+        return ada ? ada.focus() : self.clients.openWindow(url)
+      })
+  )
+})

@@ -108,3 +108,29 @@ class Konfirmasi(BaseModel):
     dikirim_pada: datetime
     diterima_pada: Optional[datetime] = None
     kedaluwarsa: datetime
+
+
+class KutipanResmi(BaseModel):
+    """Kutipan resmi bertanggal (PRD F10), diisi operator dari rilis/laporan resmi.
+
+    Teks disalin VERBATIM, tidak ditulis ulang. Sumber dan tautan wajib.
+    """
+    id: str
+    kode_gunung: str
+    teks: str
+    sumber_nama: str          # mis. "Badan Geologi, siaran pers"
+    sumber_url: str           # https
+    terbit_pada: datetime     # waktu rilis resmi
+    dibuat_oleh: str          # nama operator
+    dibuat_pada: datetime
+    ditarik_pada: Optional[datetime] = None
+
+
+class Langganan(BaseModel):
+    """Langganan Web Push penanggung jawab lokasi. Tidak menyimpan data pribadi."""
+    id: str                   # sha256(endpoint)[:32]
+    lokasi_id: str
+    endpoint: str
+    p256dh: str
+    auth: str
+    dibuat_pada: datetime

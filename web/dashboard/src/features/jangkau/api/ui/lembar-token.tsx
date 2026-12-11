@@ -1,16 +1,28 @@
 /**
  * Lembar lokasi bertoken (/l/{token}) dari GET /api/lembar/{token}, dengan tampilan lembar Ari.
  * Tombol "Saya sudah menerima" memanggil POST /api/lembar/{token}/diterima.
+ *
+ * - Salinan terakhir disimpan di HP; tanpa sinyal, salinan itu tampil dengan label usang.
+ * - Kutipan resmi bertanggal (F10), notifikasi Web Push (F12), cetak / simpan PDF (F13).
  */
 import { useEffect, useState } from 'react'
-import { AlertTriangle, Check } from 'lucide-react'
+import { AlertTriangle, Bell, BellOff, Check, Printer } from 'lucide-react'
 import { Logo } from '@/assets/logo'
 import { Attribution } from '../../components/attribution'
 import { LevelTeks } from '../../components/status'
 import { ambil, enc, GalatApi, minta, pesanDari } from '../client'
+import { bacaLembar, simpanLembar } from '../lembar-offline'
 import { angkaLevel } from '../mappers'
+import {
+  aktifkanPush,
+  keadaanPush,
+  matikanPush,
+  pushDidukung,
+  type KeadaanPush,
+} from '../push'
 import type { RespLembar } from '../types'
 import { durasi, jam, lengkap, menitSejak } from '../waktu'
+import { KartuKutipan } from './kutipan'
 
 const PESAN_TOKEN: Record<number, string> = {
   404: 'Tautan tidak dikenal. Periksa kembali tautan yang Anda terima.',
@@ -18,10 +30,15 @@ const PESAN_TOKEN: Record<number, string> = {
   429: 'Terlalu banyak permintaan. Coba lagi sebentar.',
 }
 
-function Bingkai({ children }: { children: React.ReactNode }) {
+const pesanToken = (e: unknown) =>
+  e instanceof GalatApi && PESAN_TOKEN[e.status]
+    ? PESAN_TOKEN[e.status]
+    : pesanDari(e)
+
+export function Bingkai({ children }: { children: React.ReactNode }) {
   return (
-    <div className='flex min-h-svh justify-center bg-muted/60 sm:items-start sm:py-8 dark:bg-black/40'>
-      <main className='flex min-h-svh w-full max-w-[420px] flex-col overflow-hidden bg-background px-6 py-6 sm:min-h-0 sm:rounded-[2rem] sm:border sm:shadow-2xl'>
+    <div className='flex min-h-svh justify-center bg-muted/60 sm:items-start sm:py-8 dark:bg-black/40 print:block print:min-h-0 print:bg-white print:p-0'>
+      <main className='flex min-h-svh w-full max-w-[420px] flex-col overflow-hidden bg-background px-6 py-6 sm:min-h-0 sm:rounded-[2rem] sm:border sm:shadow-2xl print:max-w-none print:min-h-0 print:rounded-none print:border-0 print:shadow-none'>
         <span className='inline-flex w-fit items-center gap-1.5 rounded-full bg-muted py-1 ps-1 pe-3 text-xs font-bold'>
           <Logo className='size-5' /> Jangkau
         </span>
@@ -31,8 +48,65 @@ function Bingkai({ children }: { children: React.ReactNode }) {
   )
 }
 
+const LABEL_PUSH: Record<KeadaanPush, string> = {
+  'tidak-didukung': 'Peramban ini tidak mendukung notifikasi.',
+  'belum-dikonfigurasi': 'Notifikasi belum diaktifkan oleh BPBD.',
+  ditolak:
+    'Izin notifikasi ditolak. Ubah di pengaturan peramban bila ingin mengaktifkan.',
+  mati: '',
+  aktif: 'Notifikasi aktif. Lembar berikutnya untuk lokasi ini akan muncul di HP ini.',
+}
+
+function TombolNotifikasi({ token }: { token: string }) {
+  const [keadaan, setKeadaan] = useState<KeadaanPush | null>(null)
+  const [sibuk, setSibuk] = useState(false)
+  const [galat, setGalat] = useState<string | null>(null)
+
+  useEffect(() => {
+    let hidup = true
+    void keadaanPush().then((k) => hidup && setKeadaan(k))
+    return () => {
+      hidup = false
+    }
+  }, [])
+
+  if (!pushDidukung() || keadaan === null || keadaan === 'tidak-didukung')
+    return null
+  const aktif = keadaan === 'aktif'
+  const ubah = async () => {
+    setSibuk(true)
+    setGalat(null)
+    try {
+      setKeadaan(aktif ? await matikanPush(token) : await aktifkanPush(token))
+    } catch (e) {
+      setGalat(pesanToken(e))
+    } finally {
+      setSibuk(false)
+    }
+  }
+  return (
+    <div className='mt-4 print:hidden'>
+      <button
+        type='button'
+        disabled={sibuk || keadaan === 'ditolak'}
+        onClick={() => void ubah()}
+        className='inline-flex h-10 items-center gap-2 rounded-xl border px-3 text-sm font-semibold disabled:opacity-60'
+      >
+        {aktif ? <BellOff className='size-4' /> : <Bell className='size-4' />}
+        {aktif ? 'Matikan notifikasi' : 'Beri tahu saya bila ada lembar baru'}
+      </button>
+      {(LABEL_PUSH[keadaan] || galat) && (
+        <p className='mt-1.5 text-xs text-muted-foreground' role='status'>
+          {galat ?? LABEL_PUSH[keadaan]}
+        </p>
+      )}
+    </div>
+  )
+}
+
 export function LembarToken({ token }: { token: string }) {
   const [data, setData] = useState<RespLembar | null>(null)
+  const [dariSalinan, setDariSalinan] = useState<string | null>(null)
   const [galat, setGalat] = useState<string | null>(null)
   const [diterima, setDiterima] = useState<string | null>(null)
   const [sibuk, setSibuk] = useState(false)
@@ -43,15 +117,24 @@ export function LembarToken({ token }: { token: string }) {
       .then((r) => {
         if (!hidup) return
         setData(r)
+        setDariSalinan(null)
         if (r.diterima_pada) setDiterima(r.diterima_pada)
+        void simpanLembar(token, r)
       })
-      .catch((e) => {
+      .catch(async (e) => {
         if (!hidup) return
-        setGalat(
-          e instanceof GalatApi && PESAN_TOKEN[e.status]
-            ? PESAN_TOKEN[e.status]
-            : pesanDari(e)
-        )
+        // Tanpa sinyal (status 0): tampilkan salinan terakhir di HP bila ada.
+        if (e instanceof GalatApi && e.status === 0) {
+          const s = await bacaLembar(token)
+          if (!hidup) return
+          if (s) {
+            setData(s.data)
+            setDariSalinan(s.disimpan_pada)
+            if (s.data.diterima_pada) setDiterima(s.data.diterima_pada)
+            return
+          }
+        }
+        setGalat(pesanToken(e))
       })
     return () => {
       hidup = false
@@ -60,21 +143,27 @@ export function LembarToken({ token }: { token: string }) {
 
   const konfirmasi = async () => {
     setSibuk(true)
+    setGalat(null)
     try {
       const r = await minta<{ diterima_pada: string }>(
         'POST',
         `/api/lembar/${enc(token)}/diterima`
       )
       setDiterima(r.diterima_pada)
+      if (data)
+        void simpanLembar(token, {
+          ...data,
+          sudah_diterima: true,
+          diterima_pada: r.diterima_pada,
+        })
     } catch (e) {
       if (e instanceof GalatApi && e.status === 409)
         setDiterima(data?.diterima_pada ?? new Date().toISOString())
-      else
+      else if (e instanceof GalatApi && e.status === 0)
         setGalat(
-          e instanceof GalatApi && PESAN_TOKEN[e.status]
-            ? PESAN_TOKEN[e.status]
-            : pesanDari(e)
+          'Belum terkirim karena tidak ada sinyal. Tekan lagi saat ada sinyal.'
         )
+      else setGalat(pesanToken(e))
     } finally {
       setSibuk(false)
     }
@@ -99,9 +188,21 @@ export function LembarToken({ token }: { token: string }) {
     )
 
   const g = data.gunung
-  const menit = menitSejak(data.atribusi.diambil_pada)
+  const menit = menitSejak(dariSalinan ?? data.atribusi.diambil_pada)
   return (
     <Bingkai>
+      {dariSalinan && (
+        <div
+          role='status'
+          className='mt-4 flex gap-2 rounded-xl bg-silent/10 p-3 text-xs ring-1 ring-silent/30'
+        >
+          <AlertTriangle className='size-4 shrink-0 text-silent' />
+          <span>
+            Tidak ada sinyal. Ini salinan di HP dari {lengkap(dariSalinan)},
+            mungkin sudah usang.
+          </span>
+        </div>
+      )}
       <div className='mt-5 flex flex-wrap items-center gap-2'>
         <span className='text-sm font-bold'>{g.nama}</span>
         <LevelTeks
@@ -141,6 +242,8 @@ export function LembarToken({ token }: { token: string }) {
           )}
       </figure>
 
+      <KartuKutipan data={data.kutipan_resmi ?? []} className='mt-3' />
+
       {data.kejadian && (
         <p className='mt-3 text-xs text-muted-foreground tnum'>
           Pemicu: {data.kejadian.jenis} {lengkap(data.kejadian.waktu_terbit)}
@@ -152,9 +255,9 @@ export function LembarToken({ token }: { token: string }) {
         {diterima ? (
           <div
             role='status'
-            className='flex h-16 items-center justify-center gap-2.5 rounded-2xl bg-received text-base font-extrabold text-white'
+            className='flex h-16 items-center justify-center gap-2.5 rounded-2xl bg-received text-base font-extrabold text-white print:h-auto print:bg-transparent print:text-black'
           >
-            <span className='grid size-7 place-items-center rounded-full bg-white/25'>
+            <span className='grid size-7 place-items-center rounded-full bg-white/25 print:hidden'>
               <Check className='size-4' strokeWidth={3} />
             </span>
             Diterima {jam(diterima)} WIB
@@ -164,7 +267,7 @@ export function LembarToken({ token }: { token: string }) {
             type='button'
             disabled={sibuk}
             onClick={() => void konfirmasi()}
-            className='h-16 w-full rounded-2xl bg-primary text-base font-extrabold tracking-wide text-primary-foreground shadow-lg transition-transform active:scale-[0.98] disabled:opacity-60'
+            className='h-16 w-full rounded-2xl bg-primary text-base font-extrabold tracking-wide text-primary-foreground shadow-lg transition-transform active:scale-[0.98] disabled:opacity-60 print:hidden'
           >
             SAYA SUDAH MENERIMA
           </button>
@@ -179,6 +282,15 @@ export function LembarToken({ token }: { token: string }) {
         </p>
       </div>
 
+      <TombolNotifikasi token={token} />
+      <button
+        type='button'
+        onClick={() => window.print()}
+        className='mt-3 inline-flex h-10 w-fit items-center gap-2 rounded-xl border px-3 text-sm font-semibold print:hidden'
+      >
+        <Printer className='size-4' /> Cetak atau simpan PDF
+      </button>
+
       <Attribution
         className='mt-auto pt-8'
         terbit={data.atribusi.waktu_terbit}
@@ -186,8 +298,10 @@ export function LembarToken({ token }: { token: string }) {
           label:
             menit === null
               ? 'Dicek Jangkau: tidak diketahui'
-              : `Dicek Jangkau: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`,
-          stale: menit === null || menit > 15,
+              : dariSalinan
+                ? `Salinan di HP: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`
+                : `Dicek Jangkau: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`,
+          stale: dariSalinan !== null || menit === null || menit > 15,
         }}
       />
     </Bingkai>

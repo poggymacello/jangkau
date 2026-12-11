@@ -5,10 +5,11 @@ import logging
 from datetime import UTC, datetime
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, Path
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Path
 from pydantic import BaseModel, Field, StringConstraints
 
-from app import auth
+from app import auth, notify
+from app.api.kutipan import kutipan_gunung
 from app.api.umum import KET_DALAM, KET_LUAR, POLA_ID, POLA_TOKEN, atribusi, batasi, st
 from app.engine.irisan import cari_lokasi, di_dalam_zona, jarak_km
 from app.engine.paket import buat_token, hash_token, kedaluwarsa
@@ -48,7 +49,7 @@ class PermintaanKirim(BaseModel):
 
 
 @router.post("/paket/kirim")
-def kirim(body: PermintaanKirim, operator: auth.Operator):
+def kirim(body: PermintaanKirim, operator: auth.Operator, latar: BackgroundTasks):
     s = st()
     daftar = []
     for pid in dict.fromkeys(body.paket_ids):
@@ -62,17 +63,30 @@ def kirim(body: PermintaanKirim, operator: auth.Operator):
             raise HTTPException(409, f"Zona {z.id} perlu dicek dan disetujui operator dulu")
         daftar.append(p)
     hasil = []
+    pemberitahuan: list[notify.ItemPemberitahuan] = []
+    langganan = 0
     for p in daftar:
         token, k = buat_token(p.id)
         s.simpan_konfirmasi(k)
-        # token mentah hanya keluar di sini, tidak pernah disimpan
+        # token mentah hanya keluar di sini (dan di pesan Web Push terenkripsi), tidak pernah disimpan
         hasil.append({"paket_id": p.id, "lokasi_id": p.lokasi_id, "konfirmasi_id": k.id,
                       "tautan": f"/l/{token}", "kedaluwarsa": k.kedaluwarsa.isoformat()})
+        z = s.zona(p.zona_id)
+        g = s.gunung(z.kode_gunung) if z else None
+        lok = cari_lokasi(p.lokasi_id, g) if g else None
+        pemberitahuan.append(notify.ItemPemberitahuan(
+            lokasi_id=p.lokasi_id, lokasi_nama=lok.nama if lok else p.lokasi_id,
+            gunung_nama=g.nama if g else "Gunung api", tautan=f"/l/{token}"))
+        langganan += s.jumlah_langganan(p.lokasi_id)
+    if notify.webpush.aktif() or notify.ntfy.aktif():
+        latar.add_task(notify.beri_tahu, pemberitahuan)
     log.info("Operator %s mengirim %d paket", operator, len(hasil))
-    return {"data": hasil, "dikirim_oleh": operator}
+    return {"data": hasil, "dikirim_oleh": operator,
+            "notifikasi": {"webpush": notify.webpush.aktif(), "perangkat_berlangganan": langganan,
+                           "ntfy": notify.ntfy.aktif()}}
 
 
-def _konfirmasi_valid(token: str):
+def konfirmasi_valid(token: str):
     k = st().konfirmasi_by_hash(hash_token(token))
     if k is None:
         raise HTTPException(404, "Tautan tidak dikenal")
@@ -84,7 +98,7 @@ def _konfirmasi_valid(token: str):
 @router.get("/lembar/{token}", dependencies=[Depends(batasi)])
 def lembar(token: str = Path(pattern=POLA_TOKEN)):
     s = st()
-    k = _konfirmasi_valid(token)
+    k = konfirmasi_valid(token)
     p = s.paket(k.paket_id)
     if p is None:
         raise HTTPException(404, "Paket tidak ditemukan")
@@ -101,6 +115,7 @@ def lembar(token: str = Path(pattern=POLA_TOKEN)):
                       "level_teks": kej.level_teks, "teks_ringkas": kej.teks_ringkas}
                      if kej else None),
         "rekomendasi": {"label": z.label, "teks_asli": z.teks_asli},
+        "kutipan_resmi": kutipan_gunung(g.kode),
         "status_paket": p.status,
         **_posisi(lok, g),
         "sudah_diterima": k.diterima_pada is not None,
@@ -112,7 +127,7 @@ def lembar(token: str = Path(pattern=POLA_TOKEN)):
 
 @router.post("/lembar/{token}/diterima", dependencies=[Depends(batasi)])
 def diterima(token: str = Path(pattern=POLA_TOKEN)):
-    k = _konfirmasi_valid(token)
+    k = konfirmasi_valid(token)
     if k.diterima_pada is not None:
         raise HTTPException(409, "Tautan ini sudah dipakai")
     waktu = datetime.now(UTC)
@@ -132,6 +147,7 @@ def info(lokasi_id: str = Path(pattern=POLA_ID)):
             "lokasi": _lokasi_publik(lok),
             "gunung": _status_gunung(g),
             **_posisi(lok, g),
+            "kutipan_resmi": kutipan_gunung(g.kode),
             "kejadian_terakhir": [
                 {"jenis": x.jenis, "nomor": x.nomor, "waktu_terbit": x.waktu_terbit,
                  "level_teks": x.level_teks, "url_resmi": x.url_resmi} for x in kejadian],

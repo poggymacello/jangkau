@@ -8,11 +8,14 @@ Aplikasi untuk BPBD agar informasi resmi MAGMA Indonesia sampai ke orang yang ha
 1. Baca **[docs/CATATAN_TIM.md](docs/CATATAN_TIM.md)**: hasil cek API, aturan kerja tim, pembeda Jangkau.
 2. `cp .env.example .env`. Anggota selain pemegang kredensial: biarkan `JANGKAU_MODE=replay`.
 3. Akun operator (untuk setujui zona & kirim paket): `cd backend && python -m scripts.buat_operator <nama>` → tempel hasilnya ke `OPERATOR_AKUN` di `.env`. Tanpa akun, kedua aksi itu ditolak.
-4. Backend: `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload` → `GET /api/health`, `GET /api/status-gunung`.
+4. Backend: `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload` → `GET /api/health`, `GET /api/gunung`.
+5. Notifikasi (opsional): `cd backend && python -m scripts.buat_vapid` → tempel ke `.env` untuk Web Push. Untuk ntfy isi `NTFY_URL` (dan `NTFY_TOKEN` bila server memakai kontrol akses).
 
 ## Dokumen
 - [PRD.md](PRD.md): masalah, pengguna, batasan, fitur P0/P1/P2, arsitektur, jadwal.
 - [docs/MEGA_PROMPT.md](docs/MEGA_PROMPT.md): aturan keras, kontrak antar-modul, tugas per agen/orang.
+- [docs/KEAMANAN.md](docs/KEAMANAN.md): hasil audit, pemetaan aturan lomba ke kontrol dan tes, temuan dan perbaikan.
+- [docs/KOMPONEN.md](docs/KOMPONEN.md): daftar komponen dan lisensi (SBOM, dibuat `backend/scripts/sbom.py`).
 
 ## Struktur
 ```
@@ -20,11 +23,11 @@ backend/app/gateway   klien MAGMA: token (login ≤1×/jam), cache, poller, mode
 backend/app/parser    parser teks rekomendasi + korpus tes
 backend/app/engine    zona, irisan, diff, paket per lokasi
 backend/app/api       REST untuk dashboard & lembar
-backend/app/notify    token konfirmasi, Web Push, ntfy
+backend/app/notify    Web Push (VAPID) dan ntfy untuk penanggung jawab lokasi
 data/                 skrip pra-hitung data geo + SUMBER.md
 fixtures/             replay resmi (Lewotobi, Anak Krakatau, Dukono) + URL sumber
 web/dashboard         dashboard BPBD (Vite + TS + MapLibre)
-web/lembar            lembar lokasi PWA + halaman QR
+web/dashboard/src     juga lembar lokasi PWA /l/{token} + halaman info QR /info/{lokasi}
 docs/                 dokumentasi wajib lomba
 ```
 

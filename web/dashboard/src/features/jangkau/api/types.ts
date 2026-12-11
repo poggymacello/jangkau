@@ -190,6 +190,7 @@ export interface RespLembar {
     teks_ringkas: string | null
   } | null
   rekomendasi: { label: string; teks_asli: string }
+  kutipan_resmi: KutipanResmi[]
   status_paket: 'baru' | 'tetap' | 'keluar'
   jarak_km: number | null
   dalam_zona: boolean | null
@@ -199,4 +200,51 @@ export interface RespLembar {
   diterima_pada: string | null
   kedaluwarsa: string
   atribusi: Atribusi
+}
+
+/** Kutipan resmi bertanggal (verbatim, diisi operator dari rilis resmi). */
+export interface KutipanResmi {
+  id: string
+  kode_gunung: string
+  teks: string
+  sumber_nama: string
+  sumber_url: string
+  terbit_pada: string
+  dicatat_pada: string
+}
+
+export interface RespKutipan {
+  data: KutipanResmi[]
+  atribusi: Atribusi
+}
+
+/** GET /api/info/{lokasi_id}: halaman info publik ber-QR. */
+export interface RespInfo {
+  lokasi: { id: string; jenis: JenisLokasi; nama: string; sumber: string }
+  gunung: RespLembar['gunung']
+  jarak_km: number | null
+  dalam_zona: boolean | null
+  keterangan_zona: string | null
+  zona_aktif: { id: string; label: string; teks_asli: string } | null
+  kutipan_resmi: KutipanResmi[]
+  kejadian_terakhir: {
+    jenis: JenisKejadian
+    nomor: string
+    waktu_terbit: string
+    level_teks: string | null
+    url_resmi: string | null
+  }[]
+  atribusi: Atribusi
+}
+
+export interface RingkasNotifikasi {
+  webpush: boolean
+  perangkat_berlangganan: number
+  ntfy: boolean
+}
+
+export interface KunciNotifikasi {
+  webpush: boolean
+  vapid_public_key: string | null
+  ntfy: boolean
 }
