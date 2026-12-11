@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasbor BPBD · Prototipe Jangkau</title>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/components.css">
+<link rel="stylesheet" href="prototype.css">
+</head>
+<body class="jk-app" data-page="dasbor">
+<div class="pt-dash">
+
+  <div class="pt-demo" role="region" aria-label="Kontrol demo">
+    <strong>Prototipe, data rekaan.</strong>
+    <span class="pt-demo__group">Keadaan:
+      <button class="jk-chip" type="button" data-mode="normal" aria-pressed="true">Normal</button>
+      <button class="jk-chip" type="button" data-mode="stale" aria-pressed="false">Data basi</button>
+      <button class="jk-chip" type="button" data-mode="replay" aria-pressed="false">Replay</button>
+    </span>
+    <a href="./">Semua layar</a>
+  </div>
+
+  <div class="jk-banner jk-banner--replay" data-when="replay" hidden role="status">
+    <span class="jk-i jk-i--replay" aria-hidden="true"></span>
+    <div class="jk-banner__body"><span class="jk-banner__title">Replay, data historis</span>Anda melihat ulang kejadian 11 Des 2026. Tidak ada lembar yang bisa dikirim dari mode ini.</div>
+  </div>
+
+  <header class="jk-header" id="pt-header">
+    <span class="jk-level jk-level--xl jk-level--3"><span class="jk-level__num"><span class="jk-sr">Level </span>III</span><span class="jk-level__name">Siaga</span></span>
+    <div class="pt-header__name">
+      <h1 class="jk-header__title">Gunung Contoh</h1>
+      <span class="pt-header__sub">BPBD Kabupaten Contoh · 31 lokasi di dalam zona</span>
+    </div>
+    <span class="jk-vona jk-vona--orange">VONA Orange</span>
+    <strong class="jk-tag jk-tag--solid jk-tag--caps" data-when="stale" hidden><span class="jk-i jk-i--clock" aria-hidden="true"></span>Data mungkin basi</strong>
+    <div class="pt-header__tools">
+      <span class="jk-chips" role="group" aria-label="Tema">
+        <button class="jk-chip" type="button" data-theme-set="light" aria-pressed="true">Terang</button>
+        <button class="jk-chip" type="button" data-theme-set="dark" aria-pressed="false">Gelap</button>
+      </span>
+    </div>
+    <footer class="jk-attribution jk-header__meta">
+      <span class="jk-attribution__source">Sumber: MAGMA Indonesia, PVMBG</span>
+      <span>Terbit di MAGMA: <time datetime="2026-12-11T12:00+07:00">11 Des 2026 12:00 WIB</time></span>
+      <span class="jk-fresh" data-fresh>Dicek Jangkau: 2 menit lalu</span>
+      <span class="jk-attribution__disclaimer">Jangkau bukan kanal peringatan resmi PVMBG.</span>
+    </footer>
+  </header>
+
+  <div class="jk-banner jk-banner--stale" data-when="stale" hidden role="alert">
+    <span class="jk-i jk-i--clock" aria-hidden="true"></span>
+    <div class="jk-banner__body"><span class="jk-banner__title">Data mungkin basi</span>Jangkau belum berhasil mengecek MAGMA sejak 11:19 WIB (47 menit). Tombol kirim disembunyikan sampai data segar lagi.</div>
+  </div>
+  <div class="jk-banner jk-banner--attention" data-when="normal" data-newrec role="status">
+    <span class="jk-i jk-i--zone" aria-hidden="true"></span>
+    <div class="jk-banner__body"><span class="jk-banner__title">Rekomendasi baru: 5 lokasi baru masuk zona</span>Terbit di MAGMA 12:00 WIB. Radius berubah dari 2 km menjadi 3 km. Periksa daftar, lalu kirim lembar.</div>
+    <div class="jk-banner__action"><button class="jk-btn jk-btn--sm jk-btn--primary" type="button" data-send><span class="jk-i jk-i--send" aria-hidden="true"></span><span>Kirim lembar info ke lokasi terdampak</span></button></div>
+  </div>
+
+  <div class="pt-body">
+    <!-- Kiri: teks resmi dan status parser -->
+    <aside class="pt-col pt-col--left" aria-label="Teks resmi">
+      <figure class="jk-official">
+        <figcaption class="jk-official__label"><span class="jk-i jk-i--file" aria-hidden="true"></span>Teks rekomendasi asli · PVMBG</figcaption>
+        <blockquote class="jk-official__text" style="margin-left: 0; margin-right: 0">1. Masyarakat di sekitar Gunung Contoh maupun pengunjung, wisatawan, dan pendaki tidak melakukan aktivitas apa pun di dalam radius 3 km dari kawah puncak.
+2. Masyarakat yang tinggal di sepanjang aliran sungai yang berhulu di puncak agar mewaspadai potensi lahar, terutama saat hujan.</blockquote>
+        <p class="jk-official__meta">Terbit di MAGMA: 11 Des 2026 12:00 WIB. Teks rekaan untuk prototipe.</p>
+      </figure>
+
+      <section class="pt-parser" aria-label="Status pembacaan teks">
+        <span class="jk-label">Status parser</span>
+        <div class="pt-parser__item">
+          <div><span class="jk-tag jk-tag--info"><span class="jk-i jk-i--zone" aria-hidden="true"></span>Terurai: radius 3 km</span></div>
+          <p>Poin 1. Zona digambar otomatis sebagai lingkaran 3 km dari kawah.</p>
+        </div>
+        <div class="pt-parser__item">
+          <div><span class="jk-tag jk-tag--danger"><span class="jk-i jk-i--alert" aria-hidden="true"></span>Perlu dicek operator</span></div>
+          <p>Poin 2. Aliran sungai tidak bisa dijadikan zona otomatis. Peta hanya menampilkan teks aslinya.</p>
+          <div class="pt-row">
+            <button class="jk-btn jk-btn--sm" type="button">Konfirmasi</button>
+            <button class="jk-btn jk-btn--sm jk-btn--ghost" type="button">Edit</button>
+          </div>
+        </div>
+      </section>
+
+      <figure class="jk-official">
+        <figcaption class="jk-official__label"><span class="jk-i jk-i--arrow" aria-hidden="true"></span>Panel abu (VONA) · teks resmi</figcaption>
+        <div style="margin-top: var(--jk-space-2)"><span class="jk-vona jk-vona--orange">VONA Orange</span></div>
+        <blockquote class="jk-official__text" style="margin-left: 0; margin-right: 0">Abu vulkanik teramati bergerak ke arah timur laut. Tinggi kolom abu sekitar 1.500 m di atas puncak.</blockquote>
+        <p class="jk-official__meta">VONA terbit 11 Des 2026 11:42 WIB. Teks rekaan untuk prototipe.</p>
+      </figure>
+    </aside>
+
+    <!-- Tengah: peta -->
+    <section class="pt-col pt-col--map" aria-label="Peta">
+      <div data-map></div>
+      <div class="jk-mapkey pt-mapkey">
+        <span class="jk-label">Keterangan</span>
+        <div class="jk-mapkey__row"><span class="jk-mapkey__sym"><span class="jk-swatch jk-swatch--derived"></span></span>Zona turunan dari teks rekomendasi</div>
+        <div class="jk-mapkey__row"><span class="jk-mapkey__sym"><span class="jk-i jk-i--arrow" aria-hidden="true"></span></span>Arah abu (VONA)</div>
+        <div class="jk-mapkey__row"><span class="jk-mapkey__sym"><span class="jk-marker jk-marker--new jk-pulse"></span></span>Baru masuk zona</div>
+        <div class="jk-mapkey__row"><span class="jk-mapkey__sym"><span class="jk-marker"></span></span>Di dalam zona</div>
+        <div class="jk-mapkey__row"><span class="jk-mapkey__sym"><span class="jk-marker jk-marker--outside"></span></span>Di luar zona</div>
+      </div>
+    </section>
+
+    <!-- Kanan: tab -->
+    <section class="pt-col pt-col--right" aria-label="Lokasi dan konfirmasi">
+      <div class="jk-tabs" role="tablist">
+        <button class="jk-tab" role="tab" type="button" id="tab-terdampak" aria-controls="panel-terdampak" aria-selected="false" tabindex="-1">Terdampak<span class="jk-tab__count">31</span></button>
+        <button class="jk-tab" role="tab" type="button" id="tab-konfirmasi" aria-controls="panel-konfirmasi" aria-selected="true">Konfirmasi<span class="jk-tab__count" data-tab-count="konfirmasi">23/31</span></button>
+        <button class="jk-tab" role="tab" type="button" id="tab-linimasa" aria-controls="panel-linimasa" aria-selected="false" tabindex="-1">Linimasa</button>
+      </div>
+
+      <div class="pt-panel" role="tabpanel" id="panel-terdampak" aria-labelledby="tab-terdampak" hidden>
+        <div class="pt-panel__head">
+          <div class="jk-kpis">
+            <div class="jk-kpi jk-kpi--sm"><span class="jk-kpi__value">31</span><span class="jk-kpi__label">di dalam zona</span></div>
+            <div class="jk-kpi jk-kpi--sm jk-kpi--attention"><span class="jk-kpi__value">5</span><span class="jk-kpi__label">baru masuk</span></div>
+            <div class="jk-kpi jk-kpi--sm"><span class="jk-kpi__value">0</span><span class="jk-kpi__label">sudah di luar</span></div>
+          </div>
+          <div class="jk-field">
+            <label class="jk-field__label" for="pt-search">Cari lokasi</label>
+            <input class="jk-input" id="pt-search" type="search" placeholder="Nama, desa, atau jenis" data-search>
+          </div>
+        </div>
+        <ul class="jk-sites" data-list="terdampak"></ul>
+      </div>
+
+      <div class="pt-panel" role="tabpanel" id="panel-konfirmasi" aria-labelledby="tab-konfirmasi">
+        <div class="pt-panel__head">
+          <div class="jk-progress" data-progress style="--jk-value: 0.742">
+            <span class="jk-progress__label" data-progress-label><strong>23 dari 31</strong> lokasi sudah menerima</span>
+            <div class="jk-progress__bar" role="progressbar" aria-label="Lokasi yang sudah menerima" aria-valuemin="0" aria-valuemax="31" aria-valuenow="23"><div class="jk-progress__fill"></div></div>
+          </div>
+          <div class="jk-chips" role="group" aria-label="Saring status" data-filters>
+            <button class="jk-chip" type="button" data-filter="all" aria-pressed="true">Semua <span class="jk-chip__count" data-count="all">31</span></button>
+            <button class="jk-chip" type="button" data-filter="silent" aria-pressed="false"><span class="jk-dot jk-dot--danger" aria-hidden="true"></span>Tidak merespons <span class="jk-chip__count" data-count="silent">3</span></button>
+            <button class="jk-chip" type="button" data-filter="unsent" aria-pressed="false"><span class="jk-dot jk-dot--neutral" aria-hidden="true"></span>Belum dikirim <span class="jk-chip__count" data-count="unsent">5</span></button>
+            <button class="jk-chip" type="button" data-filter="waiting" aria-pressed="false"><span class="jk-dot jk-dot--info" aria-hidden="true"></span>Terkirim <span class="jk-chip__count" data-count="waiting">0</span></button>
+            <button class="jk-chip" type="button" data-filter="done" aria-pressed="false"><span class="jk-dot jk-dot--success" aria-hidden="true"></span>Sudah menerima <span class="jk-chip__count" data-count="done">23</span></button>
+          </div>
+        </div>
+        <ul class="jk-sites" data-list="konfirmasi"></ul>
+      </div>
+
+      <div class="pt-panel" role="tabpanel" id="panel-linimasa" aria-labelledby="tab-linimasa" hidden>
+        <ol class="jk-timeline" style="padding: 0 var(--jk-space-4)" data-timeline>
+          <li class="jk-timeline__item">
+            <time class="jk-timeline__time">12:00</time>
+            <div><div class="jk-timeline__title">Rekomendasi baru: radius 2 km menjadi 3 km</div>
+            <div class="jk-timeline__meta"><span class="jk-tag jk-tag--sm">status tidak berubah</span><span class="jk-tag jk-tag--info jk-tag--sm">Terurai: radius 3 km</span><span class="jk-tag jk-tag--danger jk-tag--sm">Perlu dicek operator (poin 2)</span></div></div>
+          </li>
+          <li class="jk-timeline__item">
+            <time class="jk-timeline__time">11:42</time>
+            <div><div class="jk-timeline__title">VONA: abu ke arah timur laut</div>
+            <div class="jk-timeline__meta"><span class="jk-vona jk-vona--orange">VONA Orange</span><span class="jk-tag jk-tag--sm">status tidak berubah</span></div></div>
+          </li>
+          <li class="jk-timeline__item jk-timeline__item--action">
+            <time class="jk-timeline__time">10:30</time>
+            <div><div class="jk-timeline__title">TK Pertiwi Sukamaju: dihubungi via telepon oleh operator Rina</div></div>
+          </li>
+          <li class="jk-timeline__item jk-timeline__item--action">
+            <time class="jk-timeline__time">10:14</time>
+            <div><div class="jk-timeline__title">SD Negeri 2 Sukamaju: diterima oleh Kepala Sekolah</div></div>
+          </li>
+          <li class="jk-timeline__item jk-timeline__item--action">
+            <time class="jk-timeline__time">09:40</time>
+            <div><div class="jk-timeline__title">Puskesmas Pembantu Cikole: dieskalasi ke Kepala Puskesmas Kecamatan</div></div>
+          </li>
+          <li class="jk-timeline__item jk-timeline__item--action">
+            <time class="jk-timeline__time">09:04</time>
+            <div><div class="jk-timeline__title">Lembar dikirim ke 26 lokasi oleh operator Rina</div></div>
+          </li>
+          <li class="jk-timeline__item">
+            <time class="jk-timeline__time">09:00</time>
+            <div><div class="jk-timeline__title">Level naik, rekomendasi radius 2 km</div>
+            <div class="jk-timeline__meta">
+              <span class="jk-level jk-level--sm jk-level--2"><span class="jk-level__num"><span class="jk-sr">Level </span>II</span><span class="jk-level__name">Waspada</span></span>
+              <span class="jk-i jk-i--arrow" role="img" aria-label="menjadi"></span>
+              <span class="jk-level jk-level--sm jk-level--3"><span class="jk-level__num"><span class="jk-sr">Level </span>III</span><span class="jk-level__name">Siaga</span></span>
+            </div></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </div>
+
+  <div class="pt-actions">
+    <button class="jk-btn jk-btn--primary" type="button" data-send><span class="jk-i jk-i--send" aria-hidden="true"></span><span>Kirim lembar info ke lokasi terdampak</span></button>
+    <a class="jk-btn" href="pdf.html"><span class="jk-i jk-i--file" aria-hidden="true"></span>Ekspor PDF 1 halaman</a>
+    <button class="jk-btn jk-btn--ghost" type="button" data-csv>Ekspor CSV</button>
+    <span class="pt-actions__note" data-unsent-note>5 lokasi belum dikirimi lembar</span>
+  </div>
+</div>
+<script src="prototype.js"></script>
+</body>
+</html>

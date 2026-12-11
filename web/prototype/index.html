@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototipe layar Jangkau</title>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/components.css">
+<link rel="stylesheet" href="prototype.css">
+</head>
+<body class="jk-app">
+<div class="jk-banner jk-banner--replay" role="note">
+  <span class="jk-i jk-i--info" aria-hidden="true"></span>
+  <div class="jk-banner__body"><span class="jk-banner__title">Prototipe dengan data rekaan</span>Gunung Contoh, semua lokasi, nama, jam, dan teks rekomendasi di sini dibuat untuk menunjukkan desain. Bukan data MAGMA dan bukan peringatan.</div>
+</div>
+
+<main class="pt-home">
+  <header style="display: grid; gap: var(--jk-space-3)">
+    <span class="jk-label">Jangkau · Tangkuban Tech · MAGMA API Hack 2026</span>
+    <h1>Prototipe layar</h1>
+    <p class="jk-muted">Info resmi MAGMA Indonesia sampai ke tiap lokasi terdampak, dan BPBD tahu siapa yang sudah menerima. Empat permukaan di bawah memakai satu <a href="../design-system/">design system</a>.</p>
+  </header>
+
+  <section class="pt-cards" aria-label="Layar">
+    <a class="pt-cardlink" href="dasbor.html"><strong>Dasbor BPBD</strong><span>Desktop. Teks resmi, peta zona turunan, daftar lokasi terdampak, pelacak konfirmasi, linimasa. Coba kirim lembar, tandai telepon, dan keadaan data basi atau replay.</span></a>
+    <a class="pt-cardlink" href="lembar.html"><strong>Lembar HP</strong><span>Untuk kepala desa, kepala sekolah, petugas pos. Satu layar, satu tombol besar "Saya sudah menerima", bisa offline.</span></a>
+    <a class="pt-cardlink" href="info.html"><strong>Halaman info QR</strong><span>Ditempel di pos pendakian, pelabuhan, balai desa. Statis, tanpa JavaScript, ringan untuk 2G.</span></a>
+    <a class="pt-cardlink" href="pdf.html"><strong>Lembar PDF</strong><span>Satu halaman A4 per gunung: peta bernomor, tabel lokasi, teks rekomendasi lengkap.</span></a>
+    <a class="pt-cardlink" href="../design-system/"><strong>Design system</strong><span>Token warna, tipografi, ikon, dan semua komponen, dengan tema terang dan gelap.</span></a>
+  </section>
+
+  <section aria-label="Lembar HP dalam empat keadaan">
+    <h2>Lembar HP dalam empat keadaan</h2>
+    <p class="jk-muted">Ukuran asli 390 px. Tombol di dalamnya bisa dicoba.</p>
+    <div class="pt-phones">
+      <div class="pt-phone"><iframe src="lembar.html?embed=1" title="Lembar HP, keadaan normal" loading="lazy"></iframe><span>Normal: di dalam zona</span></div>
+      <div class="pt-phone"><iframe src="lembar.html?embed=1&amp;state=offline" title="Lembar HP, keadaan offline" loading="lazy"></iframe><span>Offline: konfirmasi disimpan dulu</span></div>
+      <div class="pt-phone"><iframe src="lembar.html?embed=1&amp;state=diganti" title="Lembar HP, lembar sudah diganti" loading="lazy"></iframe><span>Lembar lama: tombol konfirmasi hilang</span></div>
+      <div class="pt-phone"><iframe src="lembar.html?embed=1&amp;state=luar" title="Lembar HP, lokasi di luar zona" loading="lazy"></iframe><span>Di luar zona: varian abu-abu</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="jk-attribution jk-attribution--bar">
+  <span class="jk-attribution__source">Sumber: MAGMA Indonesia, PVMBG</span>
+  <span>Terbit di MAGMA: contoh</span>
+  <span>Dicek Jangkau: contoh</span>
+  <span class="jk-attribution__disclaimer">Jangkau bukan kanal peringatan resmi PVMBG.</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,894 @@
+/*
+ * Jangkau komponen v0.1.0
+ * Hanya memakai variabel dari tokens.css. Prefix kelas: jk-
+ * Tanpa JavaScript, tanpa font atau ikon pihak ketiga. Aman untuk halaman QR (2G) dan PDF (WeasyPrint).
+ * Panduan pemakaian: README.md. Contoh hidup: index.html.
+ */
+
+/* ===================================================================== Dasar */
+
+.jk-app {
+  margin: 0;
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-text-md);
+  line-height: var(--jk-leading-body);
+  color: var(--jk-text);
+  background: var(--jk-bg);
+  -webkit-font-smoothing: antialiased;
+}
+.jk-app *,
+.jk-app *::before,
+.jk-app *::after { box-sizing: border-box; }
+/* Atribut hidden harus menang atas display milik komponen (banner, tombol, dll). */
+.jk-app [hidden] { display: none !important; }
+.jk-app :focus-visible {
+  outline: var(--jk-focus-width) solid var(--jk-focus);
+  outline-offset: var(--jk-focus-offset);
+}
+.jk-num,
+.jk-app time { font-variant-numeric: tabular-nums; }
+.jk-mono { font-family: var(--jk-font-mono); }
+.jk-muted { color: var(--jk-text-muted); }
+.jk-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.jk-label {
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: var(--jk-tracking-caps);
+  text-transform: uppercase;
+  color: var(--jk-text-muted);
+}
+
+/* ===================================================================== Ikon
+ * <span class="jk-i jk-i--check" aria-hidden="true"></span>
+ * Digambar sendiri (24x24, garis 2). Warna ikut currentColor.
+ */
+
+.jk-i {
+  display: inline-block;
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  background-color: currentColor;
+  -webkit-mask: var(--_i) center / contain no-repeat;
+  mask: var(--_i) center / contain no-repeat;
+}
+.jk-i--check    { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E"); }
+.jk-i--clock    { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E"); }
+.jk-i--send     { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 3 3 10.5l7 3 3 7z'/%3E%3Cpath d='m10 13.5 5-5'/%3E%3C/svg%3E"); }
+.jk-i--alert    { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7.5v5.5M12 16.5v.01'/%3E%3C/svg%3E"); }
+.jk-i--escalate { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20V5M6 11l6-6 6 6'/%3E%3C/svg%3E"); }
+.jk-i--phone    { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h3.5L10 8 8 9.5a11 11 0 0 0 6.5 6.5L16 14l4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z'/%3E%3C/svg%3E"); }
+.jk-i--offline  { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 12.5a10 10 0 0 1 4.2-2.5M19 12.5a10 10 0 0 0-3-2M2 8.8a15 15 0 0 1 4.5-2.9M22 8.8A15 15 0 0 0 11 5.1M12 20h.01'/%3E%3C/svg%3E"); }
+.jk-i--refresh  { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 1 1-2.4-5.7L20 8.5M20 4v4.5h-4.5'/%3E%3C/svg%3E"); }
+.jk-i--replay   { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5M3.5 4v4.5H8M12 8v4l3 2'/%3E%3C/svg%3E"); }
+.jk-i--info     { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5.5M12 7.5v.01'/%3E%3C/svg%3E"); }
+.jk-i--pin      { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E"); }
+.jk-i--arrow    { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E"); }
+.jk-i--x        { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E"); }
+.jk-i--zone     { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9' stroke-dasharray='3.5 3'/%3E%3Ccircle cx='12' cy='12' r='1.5'/%3E%3C/svg%3E"); }
+.jk-i--volcano  { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 20 9 7l2 2.5h2L15 7l7 13z'/%3E%3C/svg%3E"); }
+.jk-i--audio    { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.5v5h3.5L12 19V5L7.5 9.5z'/%3E%3Cpath d='M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11'/%3E%3C/svg%3E"); }
+.jk-i--file     { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h8l4 4v14H6z'/%3E%3Cpath d='M14 3v4h4M9 12h6M9 16h6'/%3E%3C/svg%3E"); }
+.jk-i--map      { --_i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z'/%3E%3Cpath d='M9 4v13.5M15 6.5V20'/%3E%3C/svg%3E"); }
+
+/* ===================================================================== Level MAGMA
+ * Selalu angka + teks resmi. Warna saja tidak pernah cukup.
+ * <span class="jk-level jk-level--3"><span class="jk-level__num"><span class="jk-sr">Level </span>III</span><span class="jk-level__name">Siaga</span></span>
+ */
+
+.jk-level {
+  --_bg: var(--jk-level-0-bg);
+  --_fg: var(--jk-level-0-fg);
+  --_edge: var(--jk-level-0-edge);
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--_edge);
+  border-radius: var(--jk-radius-pill);
+  background: var(--_bg);
+  color: var(--_fg);
+  font-size: var(--jk-text-sm);
+  font-weight: var(--jk-weight-bold);
+  line-height: var(--jk-leading-tight);
+  white-space: nowrap;
+}
+.jk-level__num {
+  padding: 0.3em 0.55em 0.3em 0.75em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+}
+.jk-level__name {
+  padding: 0.3em 0.85em 0.3em 0.6em;
+  border-left: 1px solid currentColor;
+}
+.jk-level--0 { border-style: dashed; }
+.jk-level--1 { --_bg: var(--jk-level-1-bg); --_fg: var(--jk-level-1-fg); --_edge: var(--jk-level-1-edge); }
+.jk-level--2 { --_bg: var(--jk-level-2-bg); --_fg: var(--jk-level-2-fg); --_edge: var(--jk-level-2-edge); }
+.jk-level--3 { --_bg: var(--jk-level-3-bg); --_fg: var(--jk-level-3-fg); --_edge: var(--jk-level-3-edge); }
+.jk-level--4 { --_bg: var(--jk-level-4-bg); --_fg: var(--jk-level-4-fg); --_edge: var(--jk-level-4-edge); }
+.jk-level--sm { font-size: var(--jk-text-xs); }
+.jk-level--lg { font-size: var(--jk-text-lg); }
+.jk-level--xl { font-size: var(--jk-text-2xl); }
+
+/* ===================================================================== Kode warna VONA (penerbangan)
+ * Skala terpisah dari level darat: bentuk kotak, huruf mono, selalu berlabel "VONA".
+ * <span class="jk-vona jk-vona--orange">VONA Orange</span>
+ */
+
+.jk-vona {
+  --_c: var(--jk-level-0-bg);
+  --_e: var(--jk-level-0-edge);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--jk-space-2);
+  padding: 3px var(--jk-space-2);
+  border: 1px solid var(--jk-border-strong);
+  border-radius: var(--jk-radius-sm);
+  background: var(--jk-surface);
+  color: var(--jk-text);
+  font-family: var(--jk-font-mono);
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.jk-vona::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--_c);
+  box-shadow: inset 0 0 0 1px var(--_e);
+}
+.jk-vona--green  { --_c: var(--jk-level-1-bg); --_e: var(--jk-level-1-edge); }
+.jk-vona--yellow { --_c: var(--jk-level-2-bg); --_e: var(--jk-level-2-edge); }
+.jk-vona--orange { --_c: var(--jk-level-3-bg); --_e: var(--jk-level-3-edge); }
+.jk-vona--red    { --_c: var(--jk-level-4-bg); --_e: var(--jk-level-4-edge); }
+
+/* ===================================================================== Tag
+ * Dasar untuk status konfirmasi, status zona, dan status parser. Pemetaannya di README.
+ * Nada: neutral (bawaan), info, success, danger, attention. Gaya: tint (bawaan), solid, outline, dashed.
+ */
+
+.jk-tag {
+  --_fg: var(--jk-neutral-fg);
+  --_bg: var(--jk-neutral-tint);
+  --_bd: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.2em 0.6em;
+  border: 1px solid var(--_bd);
+  border-radius: var(--jk-radius-sm);
+  background: var(--_bg);
+  color: var(--_fg);
+  font-size: var(--jk-text-sm);
+  font-weight: var(--jk-weight-semibold);
+  line-height: var(--jk-leading-snug);
+  white-space: nowrap;
+}
+.jk-tag--info      { --_fg: var(--jk-info-fg);      --_bg: var(--jk-info-tint); }
+.jk-tag--success   { --_fg: var(--jk-success-fg);   --_bg: var(--jk-success-tint); }
+.jk-tag--danger    { --_fg: var(--jk-danger-fg);    --_bg: var(--jk-danger-tint); }
+.jk-tag--attention { --_fg: var(--jk-attention-fg); --_bg: var(--jk-attention-tint); }
+
+.jk-tag--solid                   { --_fg: var(--jk-on-neutral-solid);   --_bg: var(--jk-neutral-solid); }
+.jk-tag--solid.jk-tag--info      { --_fg: var(--jk-on-info-solid);      --_bg: var(--jk-info-solid); }
+.jk-tag--solid.jk-tag--success   { --_fg: var(--jk-on-success-solid);   --_bg: var(--jk-success-solid); }
+.jk-tag--solid.jk-tag--danger    { --_fg: var(--jk-on-danger-solid);    --_bg: var(--jk-danger-solid); }
+.jk-tag--solid.jk-tag--attention { --_fg: var(--jk-on-attention-solid); --_bg: var(--jk-attention-solid); }
+
+.jk-tag--outline { --_bg: transparent; --_bd: var(--jk-border-strong); --_fg: var(--jk-text-muted); }
+.jk-tag--dashed  { --_bg: transparent; --_bd: var(--jk-border-strong); --_fg: var(--jk-text-muted); border-style: dashed; }
+.jk-tag--caps {
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: var(--jk-tracking-caps);
+  text-transform: uppercase;
+}
+.jk-tag--sm { font-size: var(--jk-text-xs); }
+.jk-tag--wrap { white-space: normal; }
+
+/* ===================================================================== Titik dan denyut
+ * Titik nada untuk chip filter dan legenda. Denyut hanya untuk lokasi BARU MASUK.
+ */
+
+.jk-dot {
+  display: inline-block;
+  flex: none;
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 50%;
+  background: currentColor;
+}
+.jk-dot--attention { color: var(--jk-attention-fg); }
+.jk-dot--danger    { color: var(--jk-danger-fg); }
+.jk-dot--success   { color: var(--jk-success-fg); }
+.jk-dot--info      { color: var(--jk-info-fg); }
+.jk-dot--neutral   { color: var(--jk-text-subtle); }
+
+.jk-pulse { position: relative; }
+.jk-pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  animation: jk-pulse var(--jk-dur-pulse) var(--jk-ease) infinite;
+}
+@keyframes jk-pulse {
+  from { transform: scale(1); opacity: 0.9; }
+  to   { transform: scale(2.6); opacity: 0; }
+}
+
+/* ===================================================================== Atribusi (wajib di setiap tampilan)
+ * Empat bagian, urutan tetap: sumber, waktu terbit, waktu dicek, penafian.
+ */
+
+.jk-attribution {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  row-gap: var(--jk-space-1);
+  font-size: var(--jk-text-xs);
+  line-height: var(--jk-leading-snug);
+  color: var(--jk-text-muted);
+}
+.jk-attribution > * + *::before {
+  content: "·";
+  margin: 0 0.6em;
+}
+.jk-attribution__source { color: var(--jk-text); font-weight: var(--jk-weight-semibold); }
+.jk-attribution__disclaimer { color: var(--jk-text); }
+.jk-attribution--bar {
+  padding: var(--jk-space-2) var(--jk-space-4);
+  border-top: 1px solid var(--jk-border);
+  background: var(--jk-surface);
+}
+.jk-attribution--stack { display: block; }
+.jk-attribution--stack > * { display: block; }
+.jk-attribution--stack > * + *::before { content: none; }
+.jk-attribution--lg { font-size: var(--jk-text-sm); }
+
+/* ===================================================================== Umur data */
+
+.jk-fresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  font-size: var(--jk-text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--jk-text-muted);
+}
+.jk-fresh--aging { color: var(--jk-text); font-weight: var(--jk-weight-semibold); }
+.jk-fresh--stale { color: var(--jk-danger-fg); font-weight: var(--jk-weight-bold); }
+
+/* ===================================================================== Banner
+ * Satu baris pesan di atas konten. Nada: info, attention, danger, success, stale, replay.
+ */
+
+.jk-banner {
+  --_fg: var(--jk-text);
+  --_bg: var(--jk-neutral-tint);
+  --_bar: var(--jk-border-strong);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--jk-space-3);
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border-left: 4px solid var(--_bar);
+  background: var(--_bg);
+  color: var(--_fg);
+  font-size: var(--jk-text-sm);
+  line-height: var(--jk-leading-snug);
+}
+.jk-banner { flex-wrap: wrap; }
+.jk-banner > .jk-i { margin-top: 0.1em; }
+.jk-banner__body { flex: 1 1 14rem; min-width: 0; }
+.jk-banner__title { display: block; font-weight: var(--jk-weight-bold); }
+.jk-banner__action { flex: none; align-self: center; }
+.jk-banner--info      { --_fg: var(--jk-info-fg);      --_bg: var(--jk-info-tint);      --_bar: var(--jk-info-fg); }
+.jk-banner--attention { --_fg: var(--jk-attention-fg); --_bg: var(--jk-attention-tint); --_bar: var(--jk-attention-fg); }
+.jk-banner--danger    { --_fg: var(--jk-danger-fg);    --_bg: var(--jk-danger-tint);    --_bar: var(--jk-danger-fg); }
+.jk-banner--success   { --_fg: var(--jk-success-fg);   --_bg: var(--jk-success-tint);   --_bar: var(--jk-success-fg); }
+.jk-banner--replay    { --_fg: var(--jk-replay-fg);    --_bg: var(--jk-replay-bg);      --_bar: var(--jk-replay-fg); }
+.jk-banner--stale     { --_fg: var(--jk-stale-fg);     --_bar: var(--jk-stale-fg); }
+.jk-banner--stale .jk-banner__title,
+.jk-banner--replay .jk-banner__title {
+  letter-spacing: var(--jk-tracking-caps);
+  text-transform: uppercase;
+}
+
+/* ===================================================================== Teks resmi MAGMA
+ * Teks rekomendasi apa adanya. Jangan diringkas, jangan diparafrasekan.
+ */
+
+.jk-official {
+  margin: 0;
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border-left: 3px solid var(--jk-text);
+  border-radius: 0 var(--jk-radius-md) var(--jk-radius-md) 0;
+  background: var(--jk-surface-sunken);
+}
+.jk-official__label {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: var(--jk-tracking-caps);
+  text-transform: uppercase;
+  color: var(--jk-text-muted);
+}
+.jk-official__text {
+  margin: var(--jk-space-2) 0;
+  font-size: var(--jk-text-md);
+  line-height: var(--jk-leading-loose);
+  white-space: pre-line;
+}
+.jk-official__meta {
+  margin: 0;
+  font-size: var(--jk-text-xs);
+  color: var(--jk-text-muted);
+}
+.jk-official--lg .jk-official__text { font-size: var(--jk-text-lg); }
+
+/* ===================================================================== Tombol */
+
+.jk-btn {
+  --_bg: var(--jk-surface);
+  --_fg: var(--jk-text);
+  --_bd: var(--jk-border-strong);
+  --_hover: var(--jk-surface-sunken);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--jk-space-2);
+  min-height: 40px;
+  padding: 0 var(--jk-space-4);
+  border: 1px solid var(--_bd);
+  border-radius: var(--jk-radius-md);
+  background: var(--_bg);
+  color: var(--_fg);
+  font: inherit;
+  font-size: var(--jk-text-sm);
+  font-weight: var(--jk-weight-semibold);
+  line-height: var(--jk-leading-tight);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--jk-dur-fast) var(--jk-ease);
+}
+.jk-btn:hover { background: var(--_hover); }
+.jk-btn--primary { --_bg: var(--jk-primary); --_fg: var(--jk-on-primary); --_bd: var(--jk-primary); --_hover: var(--jk-primary-hover); }
+.jk-btn--danger  { --_bg: var(--jk-danger-solid); --_fg: var(--jk-on-danger-solid); --_bd: var(--jk-danger-solid); --_hover: var(--jk-danger-solid); }
+.jk-btn--ghost   { --_bg: transparent; --_bd: transparent; --_hover: var(--jk-neutral-tint); }
+.jk-btn--sm { min-height: 32px; padding: 0 var(--jk-space-3); font-size: var(--jk-text-xs); }
+.jk-btn--lg { min-height: var(--jk-touch-min); padding: 0 var(--jk-space-6); font-size: var(--jk-text-md); }
+.jk-btn--block { display: flex; width: 100%; }
+.jk-btn:disabled,
+.jk-btn[aria-disabled="true"] {
+  border-color: var(--jk-border);
+  background: var(--jk-neutral-tint);
+  color: var(--jk-text-subtle);
+  cursor: not-allowed;
+}
+
+/* ===================================================================== Tombol "Diterima" (lembar lokasi)
+ * data-state: (kosong) siap | holding | done | queued
+ * Tahan untuk konfirmasi: isi --jk-hold dari 0 sampai 1 lewat JS selama tombol ditekan.
+ * Kalau rekomendasi sudah diganti, jangan tampilkan tombol ini; tampilkan banner info.
+ */
+
+.jk-ack {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--jk-space-3);
+  width: 100%;
+  min-height: var(--jk-ack-height);
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border: 0;
+  border-radius: var(--jk-radius-lg);
+  background: var(--jk-success-solid);
+  color: var(--jk-on-success-solid);
+  font: inherit;
+  font-size: var(--jk-text-lg);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.jk-ack::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(0, 0, 0, 0.24);
+  transform: scaleX(var(--jk-hold, 0));
+  transform-origin: left center;
+}
+.jk-ack[data-state="done"] {
+  background: var(--jk-success-tint);
+  color: var(--jk-success-fg);
+  box-shadow: inset 0 0 0 2px var(--jk-success-fg);
+  text-transform: none;
+  cursor: default;
+}
+.jk-ack[data-state="queued"] {
+  background: var(--jk-neutral-tint);
+  color: var(--jk-text);
+  box-shadow: inset 0 0 0 2px var(--jk-border-strong);
+  text-transform: none;
+  cursor: default;
+}
+.jk-ack[data-state="done"]::before,
+.jk-ack[data-state="queued"]::before { content: none; }
+.jk-ack__hint {
+  display: block;
+  margin-top: var(--jk-space-2);
+  text-align: center;
+  font-size: var(--jk-text-xs);
+  color: var(--jk-text-muted);
+}
+
+/* ===================================================================== Status lokasi di zona (lembar lokasi) */
+
+.jk-inzone {
+  display: flex;
+  align-items: center;
+  gap: var(--jk-space-3);
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border-radius: var(--jk-radius-md);
+  background: var(--jk-text);
+  color: var(--jk-text-inverse);
+}
+.jk-inzone__title {
+  display: block;
+  font-size: var(--jk-text-md);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.jk-inzone__detail { display: block; font-size: var(--jk-text-xs); }
+.jk-inzone > .jk-i { font-size: var(--jk-text-2xl); }
+.jk-inzone--out {
+  background: var(--jk-neutral-tint);
+  color: var(--jk-neutral-fg);
+}
+
+/* ===================================================================== Isian
+ * Dipakai untuk catatan "Tandai sudah dihubungi via telepon" (wajib isi) dan konfirmasi parser oleh operator.
+ */
+
+.jk-field { display: grid; gap: var(--jk-space-1); }
+.jk-field__label { font-size: var(--jk-text-sm); font-weight: var(--jk-weight-semibold); }
+.jk-field__help { font-size: var(--jk-text-xs); color: var(--jk-text-muted); }
+.jk-field__error { font-size: var(--jk-text-xs); font-weight: var(--jk-weight-semibold); color: var(--jk-danger-fg); }
+.jk-input {
+  width: 100%;
+  min-height: 40px;
+  padding: var(--jk-space-2) var(--jk-space-3);
+  border: 1px solid var(--jk-border-strong);
+  border-radius: var(--jk-radius-md);
+  background: var(--jk-surface);
+  color: var(--jk-text);
+  font: inherit;
+  font-size: var(--jk-text-md);
+  line-height: var(--jk-leading-snug);
+}
+textarea.jk-input { min-height: 80px; resize: vertical; }
+.jk-input::placeholder { color: var(--jk-text-subtle); }
+.jk-input[aria-invalid="true"] { border-color: var(--jk-danger-fg); box-shadow: inset 0 0 0 1px var(--jk-danger-fg); }
+
+/* ===================================================================== Toast (pesan singkat setelah aksi) */
+
+.jk-toast {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--jk-space-2);
+  padding: var(--jk-space-2) var(--jk-space-4);
+  border-radius: var(--jk-radius-md);
+  background: var(--jk-text);
+  color: var(--jk-text-inverse);
+  box-shadow: var(--jk-shadow-2);
+  font-size: var(--jk-text-sm);
+}
+.jk-toast--fixed {
+  position: fixed;
+  left: 50%;
+  bottom: var(--jk-space-6);
+  z-index: var(--jk-z-toast);
+  transform: translateX(-50%);
+}
+
+/* ===================================================================== Angka besar (KPI) */
+
+.jk-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--jk-space-4);
+}
+.jk-kpi { display: flex; flex-direction: column; gap: var(--jk-space-half); }
+.jk-kpi__value {
+  font-size: var(--jk-text-4xl);
+  font-weight: var(--jk-weight-bold);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.jk-kpi__label {
+  font-size: var(--jk-text-sm);
+  line-height: var(--jk-leading-snug);
+  color: var(--jk-text-muted);
+}
+.jk-kpi--attention .jk-kpi__value { color: var(--jk-attention-fg); }
+.jk-kpi--danger .jk-kpi__value    { color: var(--jk-danger-fg); }
+.jk-kpi--success .jk-kpi__value   { color: var(--jk-success-fg); }
+.jk-kpi--sm .jk-kpi__value        { font-size: var(--jk-text-3xl); }
+
+/* ===================================================================== Progres konfirmasi
+ * <div class="jk-progress" style="--jk-value: 0.74"> ... </div>
+ */
+
+.jk-progress { display: grid; gap: var(--jk-space-1); }
+.jk-progress__label { font-size: var(--jk-text-sm); font-variant-numeric: tabular-nums; }
+.jk-progress__bar {
+  height: 8px;
+  overflow: hidden;
+  border-radius: var(--jk-radius-pill);
+  background: var(--jk-neutral-tint);
+  box-shadow: inset 0 0 0 1px var(--jk-border);
+}
+.jk-progress__fill {
+  height: 100%;
+  width: calc(var(--jk-value, 0) * 100%);
+  border-radius: inherit;
+  background: var(--jk-success-solid);
+}
+
+/* ===================================================================== Chip filter (dengan jumlah) */
+
+.jk-chips { display: flex; flex-wrap: wrap; gap: var(--jk-space-2); }
+.jk-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 32px;
+  padding: 0 0.85em;
+  border: 1px solid var(--jk-border-strong);
+  border-radius: var(--jk-radius-pill);
+  background: var(--jk-surface);
+  color: var(--jk-text);
+  font: inherit;
+  font-size: var(--jk-text-sm);
+  font-weight: var(--jk-weight-semibold);
+  cursor: pointer;
+}
+.jk-chip__count { font-variant-numeric: tabular-nums; font-weight: var(--jk-weight-regular); }
+.jk-chip[aria-pressed="true"] {
+  border-color: var(--jk-text);
+  background: var(--jk-text);
+  color: var(--jk-text-inverse);
+}
+
+/* ===================================================================== Tab */
+
+.jk-tabs {
+  display: flex;
+  gap: var(--jk-space-1);
+  border-bottom: 1px solid var(--jk-border);
+}
+.jk-tab {
+  position: relative;
+  padding: var(--jk-space-2) var(--jk-space-3);
+  border: 0;
+  background: none;
+  color: var(--jk-text-muted);
+  font: inherit;
+  font-size: var(--jk-text-sm);
+  font-weight: var(--jk-weight-semibold);
+  cursor: pointer;
+}
+.jk-tab__count { margin-left: 0.35em; font-variant-numeric: tabular-nums; font-weight: var(--jk-weight-regular); }
+.jk-tab[aria-selected="true"] { color: var(--jk-text); }
+.jk-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: var(--jk-space-3);
+  right: var(--jk-space-3);
+  bottom: -1px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--jk-primary);
+}
+
+/* ===================================================================== Pilihan (radio besar)
+ * Untuk "Status lokasi (opsional)" di lembar HP. Tinggi minimal 48 px.
+ */
+
+.jk-choices { display: grid; gap: var(--jk-space-2); min-width: 0; margin: 0; padding: 0; border: 0; }
+.jk-choices > legend {
+  margin-bottom: var(--jk-space-2);
+  padding: 0;
+  font-size: var(--jk-text-sm);
+  font-weight: var(--jk-weight-semibold);
+}
+.jk-choice {
+  display: flex;
+  align-items: center;
+  gap: var(--jk-space-3);
+  min-height: var(--jk-touch-min);
+  padding: 0 var(--jk-space-3);
+  border: 1px solid var(--jk-border-strong);
+  border-radius: var(--jk-radius-md);
+  background: var(--jk-surface);
+  cursor: pointer;
+}
+.jk-choice > input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--jk-primary); }
+.jk-choice:has(> input:checked) {
+  border-color: var(--jk-text);
+  box-shadow: inset 0 0 0 1px var(--jk-text);
+  font-weight: var(--jk-weight-semibold);
+}
+
+/* ===================================================================== Tabel (PDF, ekspor, daftar padat) */
+
+.jk-table { width: 100%; border-collapse: collapse; font-size: var(--jk-text-sm); }
+.jk-table th {
+  padding: var(--jk-space-2) var(--jk-space-3);
+  border-bottom: 1px solid var(--jk-border-strong);
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: var(--jk-tracking-caps);
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--jk-text-muted);
+}
+.jk-table td {
+  padding: var(--jk-space-2) var(--jk-space-3);
+  border-bottom: 1px solid var(--jk-border);
+  vertical-align: top;
+}
+.jk-table .jk-num { text-align: right; }
+
+/* ===================================================================== Penanda bernomor (peta PDF dan tabel) */
+
+.jk-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: var(--jk-radius-pill);
+  background: var(--jk-site-inside);
+  color: var(--jk-site-inside-ring);
+  box-shadow: 0 0 0 2px var(--jk-site-inside-ring);
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+.jk-pin--new { background: var(--jk-site-new); }
+
+/* ===================================================================== Penanda lokasi (legenda dan daftar) */
+
+.jk-marker {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--jk-site-inside);
+  box-shadow: 0 0 0 2px var(--jk-site-inside-ring);
+}
+.jk-marker--new {
+  width: 14px;
+  height: 14px;
+  background: var(--jk-site-new);
+  color: var(--jk-site-new);
+}
+.jk-marker--outside {
+  background: transparent;
+  box-shadow: inset 0 0 0 2px var(--jk-site-outside);
+}
+
+/* ===================================================================== Baris lokasi terdampak */
+
+.jk-sites { margin: 0; padding: 0; list-style: none; }
+.jk-sites__group {
+  padding: var(--jk-space-2) var(--jk-space-4);
+  border-bottom: 1px solid var(--jk-border);
+  background: var(--jk-surface-sunken);
+  font-size: var(--jk-text-xs);
+  font-weight: var(--jk-weight-bold);
+  letter-spacing: var(--jk-tracking-caps);
+  text-transform: uppercase;
+  color: var(--jk-text-muted);
+}
+.jk-site {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: var(--jk-space-3);
+  row-gap: var(--jk-space-half);
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border-bottom: 1px solid var(--jk-border);
+}
+.jk-site__marker { grid-row: 1 / span 2; }
+.jk-site__name { font-weight: var(--jk-weight-semibold); line-height: var(--jk-leading-snug); }
+.jk-site__meta {
+  grid-column: 2;
+  font-size: var(--jk-text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--jk-text-muted);
+}
+.jk-site__badges {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--jk-space-1);
+}
+.jk-site__actions {
+  grid-column: 2 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--jk-space-2);
+  margin-top: var(--jk-space-2);
+}
+.jk-site--new { box-shadow: inset 3px 0 0 var(--jk-attention-fg); background: var(--jk-attention-tint); }
+
+/* ===================================================================== Linimasa
+ * Kejadian MAGMA (sumber) ditulis tebal; tindakan Jangkau (kirim, konfirmasi) ditulis biasa.
+ */
+
+.jk-timeline { margin: 0; padding: 0; list-style: none; }
+.jk-timeline__item {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  column-gap: var(--jk-space-3);
+  padding: var(--jk-space-3) 0;
+  border-bottom: 1px solid var(--jk-border);
+}
+.jk-timeline__time {
+  padding-top: 2px;
+  font-family: var(--jk-font-mono);
+  font-size: var(--jk-text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--jk-text-muted);
+}
+.jk-timeline__title { font-weight: var(--jk-weight-semibold); line-height: var(--jk-leading-snug); }
+.jk-timeline__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--jk-space-2);
+  margin-top: var(--jk-space-1);
+  font-size: var(--jk-text-xs);
+  color: var(--jk-text-muted);
+}
+.jk-timeline__item--action .jk-timeline__title {
+  font-weight: var(--jk-weight-regular);
+  color: var(--jk-text-muted);
+}
+
+/* ===================================================================== Legenda peta */
+
+.jk-mapkey {
+  display: grid;
+  gap: var(--jk-space-2);
+  padding: var(--jk-space-3);
+  border-radius: var(--jk-radius-md);
+  background: var(--jk-surface-raised);
+  box-shadow: var(--jk-shadow-2);
+  font-size: var(--jk-text-xs);
+}
+.jk-mapkey__row { display: flex; align-items: center; gap: var(--jk-space-2); }
+.jk-mapkey__sym {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 28px;
+}
+.jk-swatch { display: inline-block; flex: none; width: 28px; height: 16px; border-radius: 2px; }
+.jk-swatch--derived {
+  border: 2px dashed var(--jk-zone-derived-line);
+  background: repeating-linear-gradient(135deg, var(--jk-zone-derived-hatch) 0 1px, transparent 1px 5px);
+}
+.jk-swatch--confirmed {
+  border: 2px dotted var(--jk-zone-derived-line);
+  background: repeating-linear-gradient(135deg, var(--jk-zone-derived-hatch) 0 1px, transparent 1px 5px);
+}
+.jk-swatch--official {
+  border: 2px solid var(--jk-text-muted);
+  background: var(--jk-neutral-tint);
+}
+
+/* ===================================================================== Permukaan dan header */
+
+.jk-card {
+  border: 1px solid var(--jk-border);
+  border-radius: var(--jk-radius-lg);
+  background: var(--jk-surface);
+}
+.jk-card--raised { border-color: transparent; box-shadow: var(--jk-shadow-2); }
+.jk-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--jk-space-3);
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border-bottom: 1px solid var(--jk-border);
+}
+.jk-card__body { padding: var(--jk-space-4); }
+
+.jk-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--jk-space-2) var(--jk-space-4);
+  padding: var(--jk-space-3) var(--jk-space-4);
+  border-bottom: 1px solid var(--jk-border);
+  background: var(--jk-surface);
+}
+.jk-header__title {
+  margin: 0;
+  font-size: var(--jk-text-xl);
+  font-weight: var(--jk-weight-bold);
+  line-height: var(--jk-leading-tight);
+}
+.jk-header__meta { flex-basis: 100%; }
+
+/* Lembar lokasi: satu kolom, lebar HP. */
+.jk-sheet {
+  display: grid;
+  gap: var(--jk-space-4);
+  max-width: 480px;
+  margin: 0 auto;
+  padding: var(--jk-space-4);
+}
+
+/* ===================================================================== Status khusus
+ * Ditaruh paling akhir supaya menimpa latar komponen lain.
+ */
+
+/* Data basi: garis diagonal abu-abu. Pasang di header atau kontainer mana pun. */
+.jk-stale,
+.jk-banner--stale {
+  background: repeating-linear-gradient(135deg, var(--jk-stale-a) 0 12px, var(--jk-stale-b) 12px 24px);
+  color: var(--jk-stale-fg);
+}
+
+/* Lokasi atau rekomendasi yang sudah diganti: redup, tidak bisa ditindaklanjuti. */
+.jk-superseded { opacity: 0.6; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jk-pulse::after { animation: none; }
+  .jk-btn { transition: none; }
+}
+
+@media print {
+  .jk-app { background: #fff; }
+  .jk-pulse::after { animation: none; content: none; }
+  .jk-card--raised,
+  .jk-mapkey { box-shadow: none; border: 1px solid var(--jk-border); }
+}
