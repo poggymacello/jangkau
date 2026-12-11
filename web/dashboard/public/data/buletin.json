@@ -1,0 +1,30 @@
+{
+ "volcano": "Gunung Merapi",
+ "level": 3,
+ "items": [
+  {
+   "id": "rek-0900",
+   "kind": "rekomendasi",
+   "title": "Rekomendasi",
+   "publishedAt": 1796954400000,
+   "text": [
+    "Potensi bahaya saat ini berupa guguran lava dan awan panas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 5 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.",
+    "Masyarakat agar tidak melakukan kegiatan apa pun di daerah potensi bahaya.",
+    "Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi serta mewaspadai bahaya lahar terutama saat terjadi hujan di seputar Gunung Merapi."
+   ],
+   "simulated": true
+  },
+  {
+   "id": "rek-1200",
+   "kind": "rekomendasi",
+   "title": "Rekomendasi",
+   "publishedAt": 1796965200000,
+   "text": [
+    "Potensi bahaya saat ini berupa guguran lava dan awan panas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.",
+    "Masyarakat agar tidak melakukan kegiatan apa pun di daerah potensi bahaya.",
+    "Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi serta mewaspadai bahaya lahar terutama saat terjadi hujan di seputar Gunung Merapi."
+   ],
+   "simulated": true
+  }
+ ]
+}

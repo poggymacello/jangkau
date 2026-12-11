@@ -26,6 +26,8 @@ dist/
 data/raw/
 *.tif
 *.pbf
+# Kecuali glyph font peta offline (kecil, dibutuhkan saat build)
+!web/dashboard/public/peta/fonts/**/*.pbf
 *.sqlite-journal
 
 # OS / editor
