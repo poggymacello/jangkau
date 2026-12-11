@@ -1,0 +1,2165 @@
+{
+ "data": [
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612110000",
+    "tanggal": "2026-12-11",
+    "dibuat_oleh": "Liswanto, A.P.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612110000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Guguran dengan amplitudo 2.0-4.0 mm dan lama gempa 42.0-45.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 3.0-8.0 mm dan lama gempa 55.0-61.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 4.0 mm dan lama gempa 89.0 detik. ",
+      "25 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 56.0-174.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612110000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/246ccfe6-7db6-4aa4-a2ea-17a9799cc644/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-11 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/246ccfe6-7db6-4aa4-a2ea-17a9799cc644/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612110000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612102400",
+    "tanggal": "2026-12-10",
+    "dibuat_oleh": "Agastya Rajendra#Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Jarak luncur Awan panas guguran tidak teramati dikarenakan gunung tertutup kabut.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612101800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya, utara, barat laut, selatan dan tenggara. Suhu udara sekitar 21.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "73 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 35.0-168.0 detik. ",
+      "8 kali gempa Guguran dengan amplitudo 1.0-5.0 mm dan lama gempa 48.0-130.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 5.0 mm, S-P 6.0 detik dan lama gempa 26.0 detik. ",
+      "2 kali gempa Awan Panas Guguran dengan amplitudo 16.0-25.0 mm dan lama gempa 279.0-304.0 detik. ",
+      "6 kali gempa Tektonik Jauh dengan amplitudo 2.0-60.0 mm, S-P 12.0-29.0 detik dan lama gempa 35.0-311.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 5.0 mm dan lama gempa 98.0 detik. ",
+      "26 kali gempa Hembusan dengan amplitudo 1.0-9.0 mm dan lama gempa 38.0-122.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612102400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/311f0533-673d-4b73-85fe-16fc7913ea2f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-10 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/311f0533-673d-4b73-85fe-16fc7913ea2f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612101800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612100600",
+    "tanggal": "2026-12-10",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.#Lutfil Hakim",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612100600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah utara dan barat laut. Suhu udara sekitar 22.0-27.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "20 kali gempa Letusan/Erupsi dengan amplitudo 15.0-25.0 mm, dan lama gempa 35.0-162.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 5.0 mm dan lama gempa 48.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 15.0-20.0 mm, S-P 15.0-19.0 detik dan lama gempa 38.0-63.0 detik. ",
+      "4 kali gempa Hembusan dengan amplitudo 2.0-7.0 mm dan lama gempa 38.0-49.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612100600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/5cb31266-b6b2-478e-ba30-950467fadf28/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-10 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/5cb31266-b6b2-478e-ba30-950467fadf28/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612100600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612101800",
+    "tanggal": "2026-12-10",
+    "dibuat_oleh": "Agastya Rajendra#Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "Jarak luncur Awan panas guguran tidak teramati dikarenakan gunung tertutup kabut.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612101800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah tenggara dan barat daya. Suhu udara sekitar 21.0-25.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Guguran dengan amplitudo 2.0-4.0 mm dan lama gempa 73.0-106.0 detik. ",
+      "15 kali gempa Letusan/Erupsi dengan amplitudo 12.0-25.0 mm, dan lama gempa 81.0-157.0 detik. ",
+      "6 kali gempa Hembusan dengan amplitudo 2.0-9.0 mm dan lama gempa 64.0-122.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 5.0 mm, S-P 6.0 detik dan lama gempa 26.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 25.0 mm dan lama gempa 304.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 5.0 mm dan lama gempa 98.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612101800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/daa1bc29-bc0f-4566-8715-76055ef537f1/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-10 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/daa1bc29-bc0f-4566-8715-76055ef537f1/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612101800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612101200",
+    "tanggal": "2026-12-10",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612101200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 25.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "7 kali gempa Hembusan dengan amplitudo 3.0-9.0 mm dan lama gempa 48.0-51.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 10.0 mm, S-P 12.0 detik dan lama gempa 35.0 detik. ",
+      "16 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 87.0-115.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612101200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e99c374c-e974-4b9a-bf19-703b4cc8003a/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-10 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e99c374c-e974-4b9a-bf19-703b4cc8003a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612101200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612100000",
+    "tanggal": "2026-12-10",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612100000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 21.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "9 kali gempa Hembusan dengan amplitudo 1.0-6.0 mm dan lama gempa 51.0-69.0 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 2.0-60.0 mm, S-P 12.0-29.0 detik dan lama gempa 35.0-311.0 detik. ",
+      "5 kali gempa Guguran dengan amplitudo 1.0-4.0 mm dan lama gempa 51.0-130.0 detik. ",
+      "22 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 89.0-168.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 16.0 mm dan lama gempa 279.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612100000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/f853bfe7-486e-4d64-a566-fab3d335286a/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-10 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/f853bfe7-486e-4d64-a566-fab3d335286a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612100000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612090000",
+    "tanggal": "2026-12-09",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 100-600 meter dari puncak. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612090000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat daya dan barat laut. Suhu udara sekitar 21.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "7 kali gempa Guguran dengan amplitudo 1.0-4.0 mm dan lama gempa 33.0-135.0 detik. ",
+      "11 kali gempa Hembusan dengan amplitudo 1.0-9.0 mm dan lama gempa 56.0-80.0 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 1.0-57.0 mm, S-P 15.0-17.0 detik dan lama gempa 39.0-81.0 detik. ",
+      "17 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 94.0-255.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612090000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/042a7abc-a8e7-49c7-9b44-92a3d7c3df59/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-09 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/042a7abc-a8e7-49c7-9b44-92a3d7c3df59/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612090000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612090600",
+    "tanggal": "2026-12-09",
+    "dibuat_oleh": "Lutfil Hakim#Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 100-400 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612090600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Hembusan dengan amplitudo 6.0 mm dan lama gempa 20.0 detik. ",
+      "15 kali gempa Letusan/Erupsi dengan amplitudo 10.0-28.0 mm, dan lama gempa 42.0-99.0 detik. ",
+      "2 kali gempa Guguran dengan amplitudo 4.0-5.0 mm dan lama gempa 29.0-107.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612090600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/0dff6fc4-97c6-43ed-a459-1225b5b18652/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-09 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/0dff6fc4-97c6-43ed-a459-1225b5b18652/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612090600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612092400",
+    "tanggal": "2026-12-09",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 100-600 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612091800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya, barat laut, barat dan selatan. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "64 kali gempa Letusan/Erupsi dengan amplitudo 10.0-28.0 mm, dan lama gempa 42.0-255.0 detik. ",
+      "14 kali gempa Guguran dengan amplitudo 1.0-5.0 mm dan lama gempa 29.0-135.0 detik. ",
+      "6 kali gempa Tektonik Jauh dengan amplitudo 1.0-57.0 mm, S-P 15.0-18.0 detik dan lama gempa 39.0-91.0 detik. ",
+      "18 kali gempa Hembusan dengan amplitudo 1.0-9.0 mm dan lama gempa 20.0-80.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612092400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3fbf9a3e-0bba-49c3-80d6-a867d5c5c91a/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-09 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/3fbf9a3e-0bba-49c3-80d6-a867d5c5c91a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612091800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612091800",
+    "tanggal": "2026-12-09",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612091800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Tektonik Jauh dengan amplitudo 17.0-37.0 mm, S-P 15.0-18.0 detik dan lama gempa 66.0-91.0 detik. ",
+      "15 kali gempa Letusan/Erupsi dengan amplitudo 11.0-24.0 mm, dan lama gempa 95.0-140.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 3.0-9.0 mm dan lama gempa 40.0-51.0 detik. ",
+      "4 kali gempa Guguran dengan amplitudo 3.0-5.0 mm dan lama gempa 45.0-77.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612091800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/a47ef2bf-9609-40a3-908b-27dd297f93e8/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-09 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/a47ef2bf-9609-40a3-908b-27dd297f93e8/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612091800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612091200",
+    "tanggal": "2026-12-09",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.#Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612091200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat. Suhu udara sekitar 24.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Guguran dengan amplitudo 3.0 mm dan lama gempa 32.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 3.0-4.0 mm dan lama gempa 35.0-57.0 detik. ",
+      "17 kali gempa Letusan/Erupsi dengan amplitudo 10.0-24.0 mm, dan lama gempa 48.0-121.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612091200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c5f3761e-07fc-408b-b134-930a7cd9f105/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-09 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c5f3761e-07fc-408b-b134-930a7cd9f105/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612091200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612081200",
+    "tanggal": "2026-12-08",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612081200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat daya. Suhu udara sekitar 24.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "18 kali gempa Letusan/Erupsi dengan amplitudo 15.0-22.0 mm, dan lama gempa 72.0-169.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 3.0 mm dan lama gempa 1692.0 detik. ",
+      "5 kali gempa Hembusan dengan amplitudo 3.0-8.0 mm dan lama gempa 37.0-52.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 4.0 mm dan lama gempa 58.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612081200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/2e829f37-3d79-4420-931d-30c23a1d2e58/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-08 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/2e829f37-3d79-4420-931d-30c23a1d2e58/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612081200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612082400",
+    "tanggal": "2026-12-08",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612081800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah selatan, barat daya dan barat laut. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Tektonik Jauh dengan amplitudo 20.0-59.0 mm, S-P 15.0-46.0 detik dan lama gempa 26.0-273.0 detik. ",
+      "4 kali gempa Guguran dengan amplitudo 4.0-25.0 mm dan lama gempa 41.0-97.0 detik. ",
+      "71 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 64.0-234.0 detik. ",
+      "2 kali Harmonik dengan amplitudo 3.0-10.0 mm dan lama gempa 128.0-1692.0 detik. ",
+      "10 kali gempa Hembusan dengan amplitudo 3.0-9.0 mm dan lama gempa 37.0-73.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 21.0 mm, S-P 1.61 detik dan lama gempa 17.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612082400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/822ccb2b-d3fd-4641-b195-f575f5aae237/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-08 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/822ccb2b-d3fd-4641-b195-f575f5aae237/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612081800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612081800",
+    "tanggal": "2026-12-08",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612081800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "14 kali gempa Letusan/Erupsi dengan amplitudo 10.0-23.0 mm, dan lama gempa 76.0-191.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 8.0 mm dan lama gempa 40.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 10.0 mm dan lama gempa 128.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612081800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/adce9556-2794-4582-926d-a01b7186267a/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-08 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/adce9556-2794-4582-926d-a01b7186267a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612081800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612080000",
+    "tanggal": "2026-12-08",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612080000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Guguran dengan amplitudo 4.0 mm dan lama gempa 41.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 20.0-25.0 mm, S-P 15.0-23.0 detik dan lama gempa 26.0-29.0 detik. ",
+      "18 kali gempa Letusan/Erupsi dengan amplitudo 11.0-24.0 mm, dan lama gempa 66.0-162.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 21.0 mm, S-P 1.61 detik dan lama gempa 17.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612080000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c07e06be-06f7-440c-8078-10119546e409/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-08 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c07e06be-06f7-440c-8078-10119546e409/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612080000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612080600",
+    "tanggal": "2026-12-08",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612080600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat laut. Suhu udara sekitar 23.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali gempa Hembusan dengan amplitudo 4.0-9.0 mm dan lama gempa 55.0-73.0 detik. ",
+      "21 kali gempa Letusan/Erupsi dengan amplitudo 13.0-25.0 mm, dan lama gempa 64.0-234.0 detik. ",
+      "2 kali gempa Guguran dengan amplitudo 8.0-25.0 mm dan lama gempa 65.0-97.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 59.0 mm, S-P 46.0 detik dan lama gempa 273.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612080600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/dc3ed071-969a-4a81-82ee-4fe923788aa1/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-08 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/dc3ed071-969a-4a81-82ee-4fe923788aa1/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612080600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612071800",
+    "tanggal": "2026-12-07",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612071800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "20 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 71.0-214.0 detik. ",
+      "6 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 40.0-87.0 detik. ",
+      "3 kali gempa Guguran dengan amplitudo 4.0 mm dan lama gempa 67.0-128.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612071800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/313e2036-b37d-45a6-ac85-eb6f76ad2a0c/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-07 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/313e2036-b37d-45a6-ac85-eb6f76ad2a0c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612071800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612070600",
+    "tanggal": "2026-12-07",
+    "dibuat_oleh": "Liswanto, A.P.",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612070600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "15 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 92.0-123.0 detik. ",
+      "6 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 37.0-44.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612070600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/5b716502-4674-441a-9da1-3b9c26f08232/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-07 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/5b716502-4674-441a-9da1-3b9c26f08232/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612070600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612072400",
+    "tanggal": "2026-12-07",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612071800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya dan selatan. Suhu udara sekitar 21.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "5 kali gempa Guguran dengan amplitudo 4.0-10.0 mm dan lama gempa 25.0-128.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 10.0 mm, S-P 111.0 detik dan lama gempa 301.0 detik. ",
+      "14 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 36.0-87.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 1.0-2.0 mm dan lama gempa 434.0-1303.0 detik. ",
+      "76 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 49.0-214.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612072400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/7ed9f04e-69a3-42e1-9123-0061c2c1fa42/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-07 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/7ed9f04e-69a3-42e1-9123-0061c2c1fa42/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612071800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612071200",
+    "tanggal": "2026-12-07",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612071200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 23.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Guguran dengan amplitudo 10.0 mm dan lama gempa 25.0 detik. ",
+      "19 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 49.0-213.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 3.0-5.0 mm dan lama gempa 36.0-49.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612071200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d9be74cb-457c-4916-9d32-b3603c74d1f5/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-07 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/d9be74cb-457c-4916-9d32-b3603c74d1f5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612071200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612070000",
+    "tanggal": "2026-12-07",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612070000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 21.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "22 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 94.0-153.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 1.0-2.0 mm dan lama gempa 434.0-1303.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 5.0 mm dan lama gempa 116.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 10.0 mm, S-P 111.0 detik dan lama gempa 301.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612070000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/fb86ea3b-772e-4457-89dc-9ddf6f93604c/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-07 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/fb86ea3b-772e-4457-89dc-9ddf6f93604c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612070000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612061800",
+    "tanggal": "2026-12-06",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612061800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah barat daya. Suhu udara sekitar 21.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "26 kali gempa Letusan/Erupsi dengan amplitudo 12.0-25.0 mm, dan lama gempa 88.0-167.0 detik. ",
+      "4 kali gempa Hembusan dengan amplitudo 3.0-7.0 mm dan lama gempa 51.0-70.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 1.0-4.0 mm dan lama gempa 93.0-283.0 detik. ",
+      "5 kali gempa Tektonik Jauh dengan amplitudo 2.0-16.0 mm, S-P 14.0-17.0 detik dan lama gempa 30.0-62.0 detik. ",
+      "4 kali gempa Guguran dengan amplitudo 3.0-7.0 mm dan lama gempa 59.0-80.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 3.0 mm, S-P 4.0 detik dan lama gempa 13.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612061800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/7bad2140-ca59-4340-afb8-9a159205d5cb/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-06 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/7bad2140-ca59-4340-afb8-9a159205d5cb/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612061800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612060000",
+    "tanggal": "2026-12-06",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612060000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan. Suhu udara sekitar 20.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Guguran dengan amplitudo 3.0-4.0 mm dan lama gempa 106.0-129.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 40.0 mm, S-P 18.0 detik dan lama gempa 74.0 detik. ",
+      "9 kali gempa Hembusan dengan amplitudo 2.0-6.0 mm dan lama gempa 56.0-97.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 3.0 mm dan lama gempa 1081.0 detik. ",
+      "18 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 76.0-172.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612060000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/92ba7a52-2b65-4bd7-83a4-44c7c6ea4e60/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-06 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/92ba7a52-2b65-4bd7-83a4-44c7c6ea4e60/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612060000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612062400",
+    "tanggal": "2026-12-06",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612060000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah selatan, barat daya dan barat laut. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "7 kali gempa Tektonik Jauh dengan amplitudo 2.0-50.0 mm, S-P 14.0-61.0 detik dan lama gempa 30.0-280.0 detik. ",
+      "4 kali Harmonik dengan amplitudo 1.0-4.0 mm dan lama gempa 93.0-1081.0 detik. ",
+      "12 kali gempa Guguran dengan amplitudo 3.0-10.0 mm dan lama gempa 45.0-129.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 3.0 mm, S-P 4.0 detik dan lama gempa 13.0 detik. ",
+      "97 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 52.0-172.0 detik. ",
+      "16 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 37.0-97.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612062400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c051b9a9-eb26-4d71-91a6-18b4322dccd2/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-06 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c051b9a9-eb26-4d71-91a6-18b4322dccd2/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612060000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612061200",
+    "tanggal": "2026-12-06",
+    "dibuat_oleh": "Agastya Rajendra#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612061200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah ke arah barat laut. Suhu udara sekitar 23.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 50.0 mm, S-P 61.0 detik dan lama gempa 280.0 detik. ",
+      "29 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 52.0-121.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 7.0-8.0 mm dan lama gempa 37.0-45.0 detik. ",
+      "3 kali gempa Guguran dengan amplitudo 3.0-10.0 mm dan lama gempa 45.0-104.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612061200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d9b7c8f7-51b0-43b1-84cc-7d9ec2401063/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-06 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/d9b7c8f7-51b0-43b1-84cc-7d9ec2401063/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612061200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612060600",
+    "tanggal": "2026-12-06",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612060600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "24 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 57.0-128.0 detik. ",
+      "3 kali gempa Guguran dengan amplitudo 5.0-10.0 mm dan lama gempa 77.0-129.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 5.0 mm dan lama gempa 64.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612060600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/ee8fd1c2-ae48-45b7-a8af-a71adf56d4ac/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-06 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/ee8fd1c2-ae48-45b7-a8af-a71adf56d4ac/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612060600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612050600",
+    "tanggal": "2026-12-05",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612050600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "22 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 94.0-147.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 3.0-9.0 mm dan lama gempa 42.0-46.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612050600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/37c2c340-51f8-4006-afad-7ac0e433cd33/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-05 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/37c2c340-51f8-4006-afad-7ac0e433cd33/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612050600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612050000",
+    "tanggal": "2026-12-05",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612050000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah tenggara dan selatan. Suhu udara sekitar 22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali Harmonik dengan amplitudo 2.0-22.0 mm dan lama gempa 238.0-624.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 8.0-20.0 mm, S-P 16.0-82.0 detik dan lama gempa 54.0-174.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 8.0 mm dan lama gempa 60.0 detik. ",
+      "3 kali gempa Guguran dengan amplitudo 4.0-6.0 mm dan lama gempa 73.0-169.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 22.0 mm dan lama gempa 309.0 detik. ",
+      "19 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 76.0-152.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612050000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/72fd48b2-0f60-421a-920f-bf55116309c7/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-05 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/72fd48b2-0f60-421a-920f-bf55116309c7/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612050000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612051200",
+    "tanggal": "2026-12-05",
+    "dibuat_oleh": "Agastya Rajendra#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612051200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah ke arah utara, tenggara, barat daya dan barat laut. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Guguran dengan amplitudo 7.0 mm dan lama gempa 58.0 detik. ",
+      "5 kali gempa Hembusan dengan amplitudo 4.0-8.0 mm dan lama gempa 44.0-63.0 detik. ",
+      "22 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 67.0-164.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 6.0 mm, S-P 18.0 detik dan lama gempa 46.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612051200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/ceb33b12-5f04-4418-aa51-32e4e21eaa5f/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-05 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/ceb33b12-5f04-4418-aa51-32e4e21eaa5f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612051200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612052400",
+    "tanggal": "2026-12-05",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612051800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah tenggara, selatan, barat daya, utara dan barat laut. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 22.0 mm dan lama gempa 309.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 7.0 mm, S-P 3.0 detik dan lama gempa 20.0 detik. ",
+      "6 kali gempa Guguran dengan amplitudo 1.0-7.0 mm dan lama gempa 43.0-169.0 detik. ",
+      "6 kali Harmonik dengan amplitudo 1.0-22.0 mm dan lama gempa 136.0-624.0 detik. ",
+      "5 kali gempa Tektonik Jauh dengan amplitudo 6.0-20.0 mm, S-P 14.0-82.0 detik dan lama gempa 32.0-174.0 detik. ",
+      "82 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 67.0-206.0 detik. ",
+      "12 kali gempa Hembusan dengan amplitudo 2.0-9.0 mm dan lama gempa 42.0-87.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612052400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e0d2ffab-d760-48ea-928f-3d34333009a9/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-05 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e0d2ffab-d760-48ea-928f-3d34333009a9/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612051800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612051800",
+    "tanggal": "2026-12-05",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612051800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah tenggara dan barat daya. Suhu udara sekitar 20.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Tektonik Jauh dengan amplitudo 7.0 mm, S-P 14.0 detik dan lama gempa 32.0-41.0 detik. ",
+      "19 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 79.0-206.0 detik. ",
+      "4 kali Harmonik dengan amplitudo 1.0-4.0 mm dan lama gempa 136.0-467.0 detik. ",
+      "2 kali gempa Guguran dengan amplitudo 1.0-4.0 mm dan lama gempa 43.0-118.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 7.0 mm, S-P 3.0 detik dan lama gempa 20.0 detik. ",
+      "4 kali gempa Hembusan dengan amplitudo 2.0-6.0 mm dan lama gempa 43.0-87.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612051800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e0f67c01-9fe8-4d59-83e2-986ac7422413/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-05 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e0f67c01-9fe8-4d59-83e2-986ac7422413/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612051800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612040000",
+    "tanggal": "2026-12-04",
+    "dibuat_oleh": "Sigit Rian Alfian",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah nihil. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612040000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat. Suhu udara sekitar 20.0-21.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "20 kali gempa Letusan/Erupsi dengan amplitudo 10.0-24.0 mm, dan lama gempa 83.0-153.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 7.0 mm dan lama gempa 85.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 6.0 mm, S-P 35.0 detik dan lama gempa 75.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 2.0-6.0 mm dan lama gempa 39.0-79.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612040000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/2e733403-bc6f-4b2b-b8a9-041974e3d2b8/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-04 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/2e733403-bc6f-4b2b-b8a9-041974e3d2b8/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612040000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612042400",
+    "tanggal": "2026-12-04",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612041800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat, barat laut, timur laut, selatan dan barat daya. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "80 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 57.0-168.0 detik. ",
+      "2 kali Harmonik dengan amplitudo 5.0-7.0 mm dan lama gempa 101.0-113.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 22.0 mm dan lama gempa 191.0 detik. ",
+      "6 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 39.0-112.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 6.0-13.0 mm, S-P 15.0-35.0 detik dan lama gempa 47.0-75.0 detik. ",
+      "6 kali gempa Guguran dengan amplitudo 1.0-15.0 mm dan lama gempa 7.0-121.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612042400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/6a63a034-9f57-41f0-93a0-bbfa99e86a8b/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/6a63a034-9f57-41f0-93a0-bbfa99e86a8b/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612041800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612041800",
+    "tanggal": "2026-12-04",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612041800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Guguran dengan amplitudo 1.0 mm dan lama gempa 7.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 7.0 mm dan lama gempa 113.0 detik. ",
+      "22 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 71.0-168.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 13.0 mm, S-P 15.0 detik dan lama gempa 47.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612041800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/85a8ca7c-a825-46f5-8783-37a4989e4819/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-04 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/85a8ca7c-a825-46f5-8783-37a4989e4819/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612041800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612040600",
+    "tanggal": "2026-12-04",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612040600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 21.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 22.0 mm dan lama gempa 191.0 detik. ",
+      "19 kali gempa Letusan/Erupsi dengan amplitudo 11.0-22.0 mm, dan lama gempa 57.0-143.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 4.0 mm dan lama gempa 107.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 8.0 mm dan lama gempa 66.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612040600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/a408feaa-78bb-4ed4-bb66-ca515eeedda9/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-04 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/a408feaa-78bb-4ed4-bb66-ca515eeedda9/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612040600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612041200",
+    "tanggal": "2026-12-04",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612041200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur laut dan barat laut. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Guguran dengan amplitudo 4.0-15.0 mm dan lama gempa 65.0-121.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 5.0 mm dan lama gempa 101.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 4.0-7.0 mm dan lama gempa 63.0-112.0 detik. ",
+      "19 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 63.0-103.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612041200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/dfa02b40-f604-4e92-b71b-da8820d5d753/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-04 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/dfa02b40-f604-4e92-b71b-da8820d5d753/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612041200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612032400",
+    "tanggal": "2026-12-03",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612031800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat, barat laut dan barat daya. Suhu udara sekitar 19.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali Harmonik dengan amplitudo 5.0-9.0 mm dan lama gempa 188.0-340.0 detik. ",
+      "4 kali gempa Guguran dengan amplitudo 2.0-5.0 mm dan lama gempa 66.0-116.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 23.0 mm dan lama gempa 237.0 detik. ",
+      "10 kali gempa Tektonik Jauh dengan amplitudo 4.0-60.0 mm, S-P 12.0-30.0 detik dan lama gempa 39.0-106.0 detik. ",
+      "84 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 68.0-181.0 detik. ",
+      "12 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 38.0-70.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612032400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3a1eb3f6-e1ae-43ca-8062-fd0ce7b4596f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-03 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/3a1eb3f6-e1ae-43ca-8062-fd0ce7b4596f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612031800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612030000",
+    "tanggal": "2026-12-03",
+    "dibuat_oleh": "Sigit Rian Alfian",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612030000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat. Suhu udara sekitar 19.0-21.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 38.0-64.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 4.0-5.0 mm, S-P 24.0-25.0 detik dan lama gempa 59.0-73.0 detik. ",
+      "22 kali gempa Letusan/Erupsi dengan amplitudo 11.0-23.0 mm, dan lama gempa 74.0-171.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612030000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/4dd67e96-b55e-473f-bd28-a0918ddd13f5/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-03 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/4dd67e96-b55e-473f-bd28-a0918ddd13f5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612030000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612031200",
+    "tanggal": "2026-12-03",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612031200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali gempa Tektonik Jauh dengan amplitudo 4.0-60.0 mm, S-P 12.0-21.0 detik dan lama gempa 39.0-94.0 detik. ",
+      "2 kali Harmonik dengan amplitudo 5.0-9.0 mm dan lama gempa 188.0-340.0 detik. ",
+      "6 kali gempa Hembusan dengan amplitudo 3.0-7.0 mm dan lama gempa 44.0-63.0 detik. ",
+      "20 kali gempa Letusan/Erupsi dengan amplitudo 14.0-25.0 mm, dan lama gempa 68.0-181.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612031200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/693c28c9-ec1f-40f7-9b78-ded2bcdcdc2d/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-03 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/693c28c9-ec1f-40f7-9b78-ded2bcdcdc2d/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612031200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612030600",
+    "tanggal": "2026-12-03",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612030600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 21.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Hembusan dengan amplitudo 6.0-8.0 mm dan lama gempa 46.0-70.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 5.0 mm dan lama gempa 68.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 40.0 mm, S-P 19.0 detik dan lama gempa 66.0-106.0 detik. ",
+      "21 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 84.0-172.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612030600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/8c24cd25-3f82-4bd0-b36c-df279b6d9e2f/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-03 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/8c24cd25-3f82-4bd0-b36c-df279b6d9e2f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612030600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612031800",
+    "tanggal": "2026-12-03",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612031800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "21 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 71.0-116.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 23.0 mm dan lama gempa 237.0 detik. ",
+      "3 kali gempa Guguran dengan amplitudo 2.0-5.0 mm dan lama gempa 66.0-116.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 24.0-32.0 mm, S-P 28.0-30.0 detik dan lama gempa 83.0-87.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612031800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/b09ac3ec-73d5-430a-9621-3f6241c552f5/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-03 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/b09ac3ec-73d5-430a-9621-3f6241c552f5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612031800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612021200",
+    "tanggal": "2026-12-02",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612021200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara dan timur laut. Suhu udara sekitar 23.0-30.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali Harmonik dengan amplitudo 3.0-5.0 mm dan lama gempa 139.0-246.0 detik. ",
+      "26 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 52.0-183.0 detik. ",
+      "4 kali gempa Hembusan dengan amplitudo 5.0-8.0 mm dan lama gempa 53.0-91.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612021200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/2bf8a925-f8ad-45ec-bf02-4e0c08d921a8/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-02 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/2bf8a925-f8ad-45ec-bf02-4e0c08d921a8/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612021200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612020600",
+    "tanggal": "2026-12-02",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612020600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat. Suhu udara sekitar 21.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 3.0 mm dan lama gempa 113.0 detik. ",
+      "20 kali gempa Letusan/Erupsi dengan amplitudo 11.0-22.0 mm, dan lama gempa 53.0-200.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 7.0 mm dan lama gempa 67.0 detik. ",
+      "4 kali gempa Hembusan dengan amplitudo 4.0-7.0 mm dan lama gempa 51.0-67.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 40.0 mm, S-P 14.0 detik dan lama gempa 45.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612020600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/2d0bc97a-e5ac-4073-8f17-b05396924f83/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-02 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/2d0bc97a-e5ac-4073-8f17-b05396924f83/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612020600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612022400",
+    "tanggal": "2026-12-02",
+    "dibuat_oleh": "Liswanto, A.P.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": " NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612022400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah utara. Suhu udara sekitar 22.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "16 kali gempa Hembusan dengan amplitudo 2.0-8.0 mm dan lama gempa 41.0-91.0 detik. ",
+      "4 kali gempa Guguran dengan amplitudo 2.0-8.0 mm dan lama gempa 47.0-67.0 detik. ",
+      "88 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 52.0-200.0 detik. ",
+      "4 kali gempa Tektonik Jauh dengan amplitudo 4.0-40.0 mm, S-P 14.0-57.0 detik dan lama gempa 40.0-107.0 detik. ",
+      "8 kali Harmonik dengan amplitudo 1.0-8.0 mm dan lama gempa 113.0-930.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612022400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/48e8fa9d-e4fe-4d95-912c-5b7308255d01/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-02 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/48e8fa9d-e4fe-4d95-912c-5b7308255d01/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612022400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612021800",
+    "tanggal": "2026-12-02",
+    "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612021800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah utara. Suhu udara sekitar 22.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 13.0 mm, S-P 15.0 detik dan lama gempa 40.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 4.0 mm dan lama gempa 41.0 detik. ",
+      "21 kali gempa Letusan/Erupsi dengan amplitudo 11.0-24.0 mm, dan lama gempa 60.0-164.0 detik. ",
+      "3 kali gempa Guguran dengan amplitudo 2.0-8.0 mm dan lama gempa 47.0-67.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612021800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/b4060d6c-3f17-4424-832c-114694ded138/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-02 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/b4060d6c-3f17-4424-832c-114694ded138/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612021800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612020000",
+    "tanggal": "2026-12-02",
+    "dibuat_oleh": "Sigit Rian Alfian",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612020000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara. Suhu udara sekitar 19.0-21.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 6.0 mm, S-P 57.0 detik dan lama gempa 106.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 1.0-8.0 mm dan lama gempa 249.0-930.0 detik. ",
+      "21 kali gempa Letusan/Erupsi dengan amplitudo 14.0-25.0 mm, dan lama gempa 73.0-188.0 detik. ",
+      "7 kali gempa Hembusan dengan amplitudo 2.0-6.0 mm dan lama gempa 44.0-86.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 32.0 mm, S-P 2.91 detik dan lama gempa 13.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612020000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/bee961c2-5fbf-44c6-95a2-ffe9e959e63f/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-02 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/bee961c2-5fbf-44c6-95a2-ffe9e959e63f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612020000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612011800",
+    "tanggal": "2026-12-01",
+    "dibuat_oleh": "Agastya Rajendra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612011800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah tenggara. Suhu udara sekitar 21.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "16 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 101.0-166.0 detik. ",
+      "5 kali gempa Tektonik Jauh dengan amplitudo 6.0-18.0 mm, S-P 12.0-19.0 detik dan lama gempa 40.0-57.0 detik. ",
+      "5 kali gempa Guguran dengan amplitudo 1.0-7.0 mm dan lama gempa 28.0-134.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 2.0 mm dan lama gempa 116.0 detik. ",
+      "4 kali gempa Hembusan dengan amplitudo 1.0-5.0 mm dan lama gempa 48.0-72.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612011800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/1794e289-d239-45f1-8a17-5ad38608072b/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-01 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/1794e289-d239-45f1-8a17-5ad38608072b/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612011800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612011200",
+    "tanggal": "2026-12-01",
+    "dibuat_oleh": "Sigit Rian Alfian",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612011200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat laut. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "14 kali gempa Letusan/Erupsi dengan amplitudo 10.0-23.0 mm, dan lama gempa 53.0-117.0 detik. ",
+      "1 kali gempa Awan Panas Guguran dengan amplitudo 23.0 mm dan lama gempa 260.0 detik. ",
+      "6 kali gempa Hembusan dengan amplitudo 3.0-7.0 mm dan lama gempa 47.0-65.0 detik. ",
+      "2 kali gempa Guguran dengan amplitudo 3.0-6.0 mm dan lama gempa 38.0-67.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612011200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/43c6de1e-6d44-47e6-a46c-1b4182123356/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-01 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/43c6de1e-6d44-47e6-a46c-1b4182123356/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612011200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612010000",
+    "tanggal": "2026-12-01",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612010000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat. Suhu udara sekitar 20.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "18 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 78.0-169.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 25.0 mm, S-P 15.0 detik dan lama gempa 50.0 detik. ",
+      "1 kali gempa Guguran dengan amplitudo 7.0 mm dan lama gempa 182.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 4.0 mm dan lama gempa 1093.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 5.0-7.0 mm dan lama gempa 84.0-91.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612010000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/96ce8785-dca1-4589-a682-e49ca08ba8f0/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-01 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/96ce8785-dca1-4589-a682-e49ca08ba8f0/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612010000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612012400",
+    "tanggal": "2026-12-01",
+    "dibuat_oleh": "Liswanto, A.P.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612012400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "59 kali gempa Letusan/Erupsi dengan amplitudo 10.0-25.0 mm, dan lama gempa 53.0-169.0 detik. ",
+      "6 kali gempa Tektonik Jauh dengan amplitudo 6.0-25.0 mm, S-P 12.0-19.0 detik dan lama gempa 40.0-57.0 detik. ",
+      "11 kali gempa Guguran dengan amplitudo 1.0-7.0 mm dan lama gempa 28.0-182.0 detik. ",
+      "17 kali gempa Hembusan dengan amplitudo 1.0-8.0 mm dan lama gempa 47.0-111.0 detik. ",
+      "2 kali Harmonik dengan amplitudo 2.0-4.0 mm dan lama gempa 116.0-1093.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612012400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/b492057e-e120-4e05-b340-cbf939de5eca/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-01 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/b492057e-e120-4e05-b340-cbf939de5eca/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612012400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "SMR",
+    "nama": "Semeru",
+    "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.108,
+     "longitude": 112.92
+    },
+    "elevation": 3676.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612010600",
+    "tanggal": "2026-12-01",
+    "dibuat_oleh": "Yadi Yuliandi, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612010600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Guguran dengan amplitudo 4.0-6.0 mm dan lama gempa 57.0-99.0 detik. ",
+      "11 kali gempa Letusan/Erupsi dengan amplitudo 10.0-22.0 mm, dan lama gempa 85.0-139.0 detik. ",
+      "5 kali gempa Hembusan dengan amplitudo 5.0-8.0 mm dan lama gempa 54.0-111.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/SMR/202612010600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/cdfc0e66-4371-4559-9d66-b7c3d85b33fb/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-01 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/cdfc0e66-4371-4559-9d66-b7c3d85b33fb/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612010600.png"
+   }
+  }
+ ],
+ "total": 51,
+ "halaman_diambil": 4
+}

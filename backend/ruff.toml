@@ -1,0 +1,10 @@
+# Aturan ruff dikunci agar hasil CI tidak berubah saat versi ruff naik.
+target-version = "py311"
+line-length = 120
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
+
+[lint.per-file-ignores]
+# skrip CLI boleh mengatur sys.path sebelum impor
+"scripts/*" = ["E402"]

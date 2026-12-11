@@ -1,0 +1,1339 @@
+{
+ "data": [
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202606012400",
+    "tanggal": "2026-06-01",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 900-1000 meter dari puncak. ",
+     "lainnya": "Suara gemuruh terdengar lemah - sedang dari pos pemantauan.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202606012400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah timur. Suhu udara sekitar 26.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-3.0 mm, dominan 2.0 mm. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 21.0 mm, S-P 12.39 detik dan lama gempa 49.86 detik. ",
+      "15 kali gempa Letusan/Erupsi dengan amplitudo 8.0-34.0 mm, dan lama gempa 37.85-52.05 detik. ",
+      "10 kali gempa Low Frequency dengan amplitudo 3.0-5.0 mm dan lama gempa 25.85-32.44 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202606012400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3e9c7429-3206-4946-94b9-7b53bfa7bfe5/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-06-01 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/3e9c7429-3206-4946-94b9-7b53bfa7bfe5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202606012400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605312400",
+    "tanggal": "2026-05-31",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 1300 meter dari puncak. ",
+     "lainnya": "Nois hujan terekam di puncak dan suara gemuruh sering terdengar lemah  sampai sedang di pos pemantauan.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605312400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga hujan, angin lemah hingga sedang ke arah timur. Suhu udara sekitar 25.0-30.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "13 kali gempa Low Frequency dengan amplitudo 3.0-4.0 mm dan lama gempa 23.4-30.26 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-3.0 mm, dominan 2.0 mm. ",
+      "14 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 36.52-54.61 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605312400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/4935c51e-d3c0-43fd-a2dc-94c0c57bc312/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-31 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/4935c51e-d3c0-43fd-a2dc-94c0c57bc312/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605312400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605302400",
+    "tanggal": "2026-05-30",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tipis, sedang hingga tebal tinggi sekitar 200-500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605302400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah timur laut, timur dan tenggara. Suhu udara sekitar 25.0-31.0&deg;C. Kelembaban 68.0-91.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-4.0 mm, dominan 2.0 mm. ",
+      "44 kali gempa Low Frequency dengan amplitudo 3.0-5.0 mm dan lama gempa 19.36-34.26 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 34.0 mm, S-P 11.88 detik dan lama gempa 78.37 detik. ",
+      "3 kali gempa Tektonik Lokal dengan amplitudo 4.0-8.0 mm, S-P 4.5-7.91 detik dan lama gempa 26.65-29.67 detik. ",
+      "38 kali gempa Letusan/Erupsi dengan amplitudo 5.0-18.0 mm, dan lama gempa 17.33-73.34 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605302400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/5cb14d1c-6714-4c7c-a6ff-9458db30ce43/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-30 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/5cb14d1c-6714-4c7c-a6ff-9458db30ce43/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605302400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605292400",
+    "tanggal": "2026-05-29",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 200-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605292400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah timur laut, timur dan tenggara. Suhu udara sekitar 24.0-30.0&deg;C. Kelembaban 68.0-91.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-5.0 mm, dominan 3.0 mm. ",
+      "25 kali gempa Letusan/Erupsi dengan amplitudo 5.0-14.0 mm, dan lama gempa 19.36-53.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 4.0 mm, S-P 1.24 detik dan lama gempa 7.65 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 11.0 mm, S-P 5.71 detik dan lama gempa 26.1 detik. ",
+      "73 kali gempa Low Frequency dengan amplitudo 3.0-6.0 mm dan lama gempa 10.57-42.36 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605292400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/8b510670-7743-44cc-8841-d400f9256795/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-29 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/8b510670-7743-44cc-8841-d400f9256795/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605292400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605282400",
+    "tanggal": "2026-05-28",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 200-400 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605282400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Tektonik Jauh dengan amplitudo 12.0-20.0 mm, S-P 15.74-36.53 detik dan lama gempa 67.36-106.84 detik. ",
+      "16 kali gempa Low Frequency dengan amplitudo 4.0-6.0 mm dan lama gempa 25.77-46.71 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-6.0 mm, dominan 2.0 mm. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 7.0 mm, S-P 1.46 detik dan lama gempa 11.9 detik. ",
+      "10 kali gempa Letusan/Erupsi dengan amplitudo 6.0-7.0 mm, dan lama gempa 51.4-71.09 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605282400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e14a50b0-b432-4cde-9717-c0b050945c19/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-28 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/e14a50b0-b432-4cde-9717-c0b050945c19/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605282400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605272400",
+    "tanggal": "2026-05-27",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 100-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605272400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-14.0 mm, dominan 4.0 mm. ",
+      "1 kali gempa Low Frequency dengan amplitudo 8.0 mm dan lama gempa 27.16 detik. ",
+      "113 kali gempa Letusan/Erupsi dengan amplitudo 7.0-34.0 mm, dan lama gempa 34.78-238.4 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605272400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/85cb17ef-0881-4205-964e-b5ba92cecf38/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-27 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/85cb17ef-0881-4205-964e-b5ba92cecf38/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605272400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605262400",
+    "tanggal": "2026-05-26",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 200-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605262400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga hujan, angin lemah hingga sedang ke arah timur. Suhu udara sekitar 25.0-31.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 4.0 mm. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 6.0 mm, S-P 2.92 detik dan lama gempa 13.12 detik. ",
+      "5 kali gempa Letusan/Erupsi dengan amplitudo 5.0-25.0 mm, dan lama gempa 29.53-43.09 detik. ",
+      "3 kali gempa Low Frequency dengan amplitudo 5.0-6.0 mm dan lama gempa 12.83-29.16 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 7.0-34.0 mm, S-P 14.95-16.98 detik dan lama gempa 59.85-129.33 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605262400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/40892bd4-60ef-4a38-9d2a-d28851cc1b0f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-26 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/40892bd4-60ef-4a38-9d2a-d28851cc1b0f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605262400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605252400",
+    "tanggal": "2026-05-25",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih, kelabu dan hitam dengan intensitas sedang hingga tebal tinggi sekitar 250-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605252400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah timur. Suhu udara sekitar 25.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 25.0 mm, S-P tidak teramati dan lama gempa 82.67 detik. ",
+      "111 kali gempa Letusan/Erupsi dengan amplitudo 6.0-20.0 mm, dan lama gempa 31.86-57.01 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 20.0 mm, S-P 3.87 detik dan lama gempa 14.36 detik. ",
+      "5 kali gempa Low Frequency dengan amplitudo 4.0-6.0 mm dan lama gempa 25.01-30.4 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605252400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/36d4a983-5926-4756-b12e-49b22f4a392c/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-25 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/36d4a983-5926-4756-b12e-49b22f4a392c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605252400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605242400",
+    "tanggal": "2026-05-24",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 50-400 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605242400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah timur laut dan timur. Suhu udara sekitar 25.0-32.0&deg;C. Kelembaban 76.0-92.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "109 kali gempa Letusan/Erupsi dengan amplitudo 6.0-14.0 mm, dan lama gempa 50.5-186.49 detik. ",
+      "2 kali gempa Low Frequency dengan amplitudo 6.0 mm dan lama gempa 26.03-26.65 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 20.0 mm, S-P 1.2 detik dan lama gempa 5.02 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 4.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605242400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/0cbe50f0-c3b7-4dcd-8924-fe7221bca1b5/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-24 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/0cbe50f0-c3b7-4dcd-8924-fe7221bca1b5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605242400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605232400",
+    "tanggal": "2026-05-23",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis, sedang hingga tebal tinggi sekitar 50-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605232400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah timur laut dan timur. Suhu udara sekitar 25.0-31.0&deg;C. Kelembaban 73.0-92.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 12.0 mm, S-P 0.58 detik dan lama gempa 9.73 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 5.0-9.0 mm, S-P 14.29-19.89 detik dan lama gempa 43.86-58.86 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 34.0 mm, dan lama gempa 75.18 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-10.0 mm, dominan 4.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605232400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/f79b52a4-2bdc-47fc-ac59-f220ad684655/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-23 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/f79b52a4-2bdc-47fc-ac59-f220ad684655/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605232400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605222400",
+    "tanggal": "2026-05-22",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 200-600 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605222400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "106 kali gempa Letusan/Erupsi dengan amplitudo 7.0-34.0 mm, dan lama gempa 48.47-241.2 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 20.0 mm, S-P 26.94 detik dan lama gempa 114.95 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-6.0 mm, dominan 2.0 mm. ",
+      "1 kali gempa Hembusan dengan amplitudo 10.0 mm dan lama gempa 49.42 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605222400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/ee2d54c5-8a52-4f8f-87ae-823a82d05718/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-22 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/ee2d54c5-8a52-4f8f-87ae-823a82d05718/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605222400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605212400",
+    "tanggal": "2026-05-21",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 400-1600 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605212400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-6.0 mm, dominan 2.0 mm. ",
+      "7 kali gempa Hembusan dengan amplitudo 8.0-15.0 mm dan lama gempa 36.83-48.18 detik. ",
+      "163 kali gempa Letusan/Erupsi dengan amplitudo 6.0-24.0 mm, dan lama gempa 42.9-388.92 detik. ",
+      "4 kali gempa Low Frequency dengan amplitudo 4.0-6.0 mm dan lama gempa 26.21-39.98 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605212400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/368b4233-d8bf-4ef9-803e-b500244e5491/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-21 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/368b4233-d8bf-4ef9-803e-b500244e5491/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605212400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605202400",
+    "tanggal": "2026-05-20",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 400-600 meter dari puncak. ",
+     "lainnya": "Nois hujan terekam di puncak.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605202400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah utara dan timur laut. Suhu udara sekitar 26.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 4.0 mm. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 16.0 mm, S-P 2.19 detik dan lama gempa 27.34 detik. ",
+      "9 kali gempa Low Frequency dengan amplitudo 3.0-5.0 mm dan lama gempa 24.69-32.59 detik. ",
+      "150 kali gempa Letusan/Erupsi dengan amplitudo 6.0-18.0 mm, dan lama gempa 36.74-69.77 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605202400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/2f5c3d2a-6654-4299-9993-b1f7e6fd6d91/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-20 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/2f5c3d2a-6654-4299-9993-b1f7e6fd6d91/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605202400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605192400",
+    "tanggal": "2026-05-19",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 400-600 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605192400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah utara dan barat laut. Suhu udara sekitar 25.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "190 kali gempa Letusan/Erupsi dengan amplitudo 9.0-25.0 mm, dan lama gempa 31.17-111.69 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 5.0-10.0 mm, S-P 16.55 detik dan lama gempa 44.91-55.92 detik. ",
+      "12 kali gempa Low Frequency dengan amplitudo 3.0-7.0 mm dan lama gempa 25.19-31.79 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-10.0 mm, dominan 4.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605192400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/13d11a24-b718-4b92-8ad8-0beb737280d4/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-19 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/13d11a24-b718-4b92-8ad8-0beb737280d4/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605192400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605182400",
+    "tanggal": "2026-05-18",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 400-3800 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605182400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. Kelembaban 69.0-93.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 6.0 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 5.0 mm, S-P 9.19 detik dan lama gempa 33.32 detik. ",
+      "35 kali gempa Low Frequency dengan amplitudo 4.0-11.0 mm dan lama gempa 17.57-25.92 detik. ",
+      "182 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 23.91-266.99 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605182400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/309dc49f-40e4-44f7-a96d-765194412672/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-18 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/309dc49f-40e4-44f7-a96d-765194412672/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605182400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605172400",
+    "tanggal": "2026-05-17",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 600-5000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605172400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. Kelembaban 69.0-92.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "32 kali gempa Low Frequency dengan amplitudo 3.0-10.0 mm dan lama gempa 10.68-25.93 detik. ",
+      "82 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 19.83-764.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 12.0 mm, S-P 12.03 detik dan lama gempa 38.13 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 5.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605172400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/10a320cc-9f1c-4468-9ad4-32374df6cf4f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-17 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/10a320cc-9f1c-4468-9ad4-32374df6cf4f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605172400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605162400",
+    "tanggal": "2026-05-16",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605162400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat daya. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "60 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 32.14-293.03 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 6.0-10.0 mm, S-P 15.89-24.75 detik dan lama gempa 61.06-81.78 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 14.0 mm, S-P 1.17 detik dan lama gempa 26.72 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 5.0 mm dan lama gempa 30.93 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 2.0-14.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605162400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c04d3e7a-1345-4fe8-9809-c1f952edc8dd/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-16 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/c04d3e7a-1345-4fe8-9809-c1f952edc8dd/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605162400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605152400",
+    "tanggal": "2026-05-15",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 2700-3400 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605152400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat daya. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 8.0 mm, S-P 19.03 detik dan lama gempa 77.64 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 12.0 mm, S-P 1.49 detik dan lama gempa 22.24 detik. ",
+      "74 kali gempa Letusan/Erupsi dengan amplitudo 8.0-34.0 mm, dan lama gempa 36.01-330.9 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-14.0 mm, dominan 4.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605152400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/568d1719-acee-4621-bd98-cb99f52c67a6/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-15 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/568d1719-acee-4621-bd98-cb99f52c67a6/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605152400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605142400",
+    "tanggal": "2026-05-14",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 400-600 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605142400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat laut. Suhu udara sekitar 25.0-31.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "38 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 42.5-73.49 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-15.0 mm, dominan 8.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605142400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/476a7460-da6d-401b-b21b-7068aeca7b68/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-14 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/476a7460-da6d-401b-b21b-7068aeca7b68/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605142400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605132400",
+    "tanggal": "2026-05-13",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih, kelabu dan hitam dengan intensitas sedang hingga tebal tinggi sekitar 400-500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605132400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 25.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "24 kali gempa Letusan/Erupsi dengan amplitudo 7.0-34.0 mm, dan lama gempa 41.74-86.32 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-10.0 mm, dominan 8.0 mm. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 34.0 mm, S-P 35.43 detik dan lama gempa 97.4 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605132400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3d2b0a2d-3037-4fc8-819f-152d9857c42f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-13 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/3d2b0a2d-3037-4fc8-819f-152d9857c42f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605132400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605122400",
+    "tanggal": "2026-05-12",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 400-4300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605122400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. Kelembaban 71.0-93.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Lokal dengan amplitudo 4.0 mm, S-P 5.69 detik dan lama gempa 25.95 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 25.0 mm, S-P 3.17 detik dan lama gempa 8.57 detik. ",
+      "27 kali gempa Letusan/Erupsi dengan amplitudo 8.0-34.0 mm, dan lama gempa 16.33-60.95 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605122400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/f6d904c9-e7a2-44f4-952a-3916ca01565e/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-12 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/f6d904c9-e7a2-44f4-952a-3916ca01565e/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605122400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605112400",
+    "tanggal": "2026-05-11",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 1000-2700 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605112400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. Kelembaban 68.0-92.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "30 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 16.66-84.5 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 5.0 mm, S-P 3.65 detik dan lama gempa 24.35 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 6.0 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 5.0 mm, S-P 9.84 detik dan lama gempa 28.03 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605112400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/536bec4f-7e8f-4533-a615-13e33db8d6e0/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-11 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/536bec4f-7e8f-4533-a615-13e33db8d6e0/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605112400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605102400",
+    "tanggal": "2026-05-10",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 600-1500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605102400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur dan tenggara. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Tektonik Jauh dengan amplitudo 6.0-7.0 mm, S-P 33.65-39.83 detik dan lama gempa 100.16-143.06 detik. ",
+      "63 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 32.54-229.2 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-4.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605102400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/ae2327a1-0ccf-475a-9d6a-0d0f40690a52/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-10 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/ae2327a1-0ccf-475a-9d6a-0d0f40690a52/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605102400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605092400",
+    "tanggal": "2026-05-09",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 900-3000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605092400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat laut. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-4.0 mm, dominan 2.0 mm. ",
+      "92 kali gempa Letusan/Erupsi dengan amplitudo 6.0-34.0 mm, dan lama gempa 30.06-344.53 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 24.0 mm, S-P 25.48 detik dan lama gempa 77.54 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605092400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/1594aba0-f17d-49e0-9edd-7b0f1ec806a1/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-09 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/1594aba0-f17d-49e0-9edd-7b0f1ec806a1/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605092400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605082400",
+    "tanggal": "2026-05-08",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 10000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605082400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah utara dan barat laut. Suhu udara sekitar 25.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Tektonik Jauh dengan amplitudo 6.0-20.0 mm, S-P 20.65 detik dan lama gempa 57.16-101.4 detik. ",
+      "126 kali gempa Letusan/Erupsi dengan amplitudo 3.0-34.0 mm, dan lama gempa 29.6-967.56 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-3.0 mm, dominan 1.0 mm. ",
+      "4 kali Harmonik dengan amplitudo 15.0-22.0 mm dan lama gempa 87.34-177.89 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605082400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/0b17f41e-6f38-44cf-b2d1-17888e7a399f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-08 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/0b17f41e-6f38-44cf-b2d1-17888e7a399f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605082400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605072400",
+    "tanggal": "2026-05-07",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 200-600 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605072400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah selatan. Suhu udara sekitar 26.0-33.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "42 kali gempa Letusan/Erupsi dengan amplitudo 6.0-20.0 mm, dan lama gempa 35.58-64.39 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 6.0 mm, S-P tidak teramati dan lama gempa 72.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-3.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605072400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/bf6ad746-569b-4af6-a5df-0fd8780bf1d0/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-07 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/bf6ad746-569b-4af6-a5df-0fd8780bf1d0/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605072400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605062400",
+    "tanggal": "2026-05-06",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 500-1500 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605062400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. Kelembaban 68.0-90.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 6.0 mm. ",
+      "82 kali gempa Letusan/Erupsi dengan amplitudo 7.0-20.0 mm, dan lama gempa 14.92-117.96 detik. ",
+      "5 kali gempa Tektonik Jauh dengan amplitudo 10.0-34.0 mm, S-P 10.02-25.1 detik dan lama gempa 36.2-86.95 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605062400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d174b468-9726-4478-8c5b-c27af5a10818/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-06 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/d174b468-9726-4478-8c5b-c27af5a10818/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605062400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605052400",
+    "tanggal": "2026-05-05",
+    "dibuat_oleh": "Hanhan Handayani",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 500-700 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605052400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 25.0-32.0&deg;C. Kelembaban 65.0-88.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "15 kali gempa Letusan/Erupsi dengan amplitudo 7.0-11.0 mm, dan lama gempa 15.97-156.3 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-10.0 mm, dominan 5.0 mm. ",
+      "4 kali gempa Tektonik Jauh dengan amplitudo 4.0-34.0 mm, S-P 11.92-19.49 detik dan lama gempa 38.97-83.45 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605052400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/7bdf932c-362f-42a7-8a23-85f07ac3882a/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-05 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/7bdf932c-362f-42a7-8a23-85f07ac3882a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605052400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605042400",
+    "tanggal": "2026-05-04",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 500-1500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605042400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur laut. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "87 kali gempa Letusan/Erupsi dengan amplitudo 6.0-27.0 mm, dan lama gempa 31.12-204.59 detik. ",
+      "6 kali gempa Tektonik Jauh dengan amplitudo 6.0-34.0 mm, S-P 15.89-30.75 detik dan lama gempa 70.51-98.99 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-6.0 mm, dominan 2.0 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 10.0 mm, S-P 7.69 detik dan lama gempa 46.27 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605042400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e160ff7d-1119-443e-9b1f-b24c544b9c44/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/e160ff7d-1119-443e-9b1f-b24c544b9c44/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605042400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605032400",
+    "tanggal": "2026-05-03",
+    "dibuat_oleh": "Sarjan Roboke",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 500-2000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605032400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur laut. Suhu udara sekitar 25.0-28.0&deg;C. Kelembaban 74.0-75.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 2.0 mm. ",
+      "233 kali gempa Letusan/Erupsi dengan amplitudo 7.0-34.0 mm, dan lama gempa 34.63-160.99 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 20.0 mm, S-P 18.89 detik dan lama gempa 76.66 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605032400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/eda315c6-11d2-440d-baa4-ed49ca7de645/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-03 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/eda315c6-11d2-440d-baa4-ed49ca7de645/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605032400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605022400",
+    "tanggal": "2026-05-02",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 500-900 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605022400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 25.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-10.0 mm, dominan 5.0 mm. ",
+      "72 kali gempa Letusan/Erupsi dengan amplitudo 6.0-30.0 mm, dan lama gempa 40.53-66.36 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605022400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/f6f650b9-c3bb-45bd-877b-e298870bbd70/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-02 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/f6f650b9-c3bb-45bd-877b-e298870bbd70/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605022400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "DUK",
+    "nama": "Dukono",
+    "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": 1.693,
+     "longitude": 127.894
+    },
+    "elevation": 1087.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202605012400",
+    "tanggal": "2026-05-01",
+    "dibuat_oleh": "Bambang Sugiono",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas sedang hingga tebal tinggi sekitar 400-500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605012400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah barat laut. Suhu udara sekitar 25.0-31.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "73 kali gempa Letusan/Erupsi dengan amplitudo 6.0-22.0 mm, dan lama gempa 38.64-67.72 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 3.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/DUK/202605012400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/4908b34b-d7e0-4ff3-9294-9725cdf4f90f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-05-01 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/4908b34b-d7e0-4ff3-9294-9725cdf4f90f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202605012400.png"
+   }
+  }
+ ],
+ "total": 32,
+ "halaman_diambil": 3
+}

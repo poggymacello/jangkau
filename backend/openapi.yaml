@@ -1,0 +1,342 @@
+openapi: 3.1.0
+info:
+  title: Jangkau API
+  version: 0.1.0
+paths:
+  /api/gunung:
+    get:
+      tags:
+      - gunung
+      summary: Daftar Gunung
+      operationId: daftar_gunung_api_gunung_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/gunung/{kode}/kejadian:
+    get:
+      tags:
+      - gunung
+      summary: Kejadian Gunung
+      operationId: kejadian_gunung_api_gunung__kode__kejadian_get
+      parameters:
+      - name: kode
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9]{2,8}$
+          title: Kode
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          maximum: 200
+          minimum: 1
+          default: 50
+          title: Limit
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/zona/{zona_id}:
+    get:
+      tags:
+      - zona
+      summary: Ambil Zona
+      operationId: ambil_zona_api_zona__zona_id__get
+      parameters:
+      - name: zona_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          title: Zona Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/zona/{zona_id}/lokasi:
+    get:
+      tags:
+      - zona
+      summary: Lokasi Zona
+      operationId: lokasi_zona_api_zona__zona_id__lokasi_get
+      parameters:
+      - name: zona_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          title: Zona Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/zona/{zona_id}/diff:
+    get:
+      tags:
+      - zona
+      summary: Diff
+      operationId: diff_api_zona__zona_id__diff_get
+      parameters:
+      - name: zona_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          title: Zona Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/zona/{zona_id}/setujui:
+    post:
+      tags:
+      - zona
+      summary: Setujui
+      operationId: setujui_api_zona__zona_id__setujui_post
+      parameters:
+      - name: zona_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          title: Zona Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Persetujuan'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/paket/kirim:
+    post:
+      tags:
+      - lembar
+      summary: Kirim
+      operationId: kirim_api_paket_kirim_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PermintaanKirim'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/lembar/{token}:
+    get:
+      tags:
+      - lembar
+      summary: Lembar
+      operationId: lembar_api_lembar__token__get
+      parameters:
+      - name: token
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_\-]{16,64}$
+          title: Token
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/lembar/{token}/diterima:
+    post:
+      tags:
+      - lembar
+      summary: Diterima
+      operationId: diterima_api_lembar__token__diterima_post
+      parameters:
+      - name: token
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_\-]{16,64}$
+          title: Token
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/info/{lokasi_id}:
+    get:
+      tags:
+      - lembar
+      summary: Info
+      operationId: info_api_info__lokasi_id__get
+      parameters:
+      - name: lokasi_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          title: Lokasi Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/health:
+    get:
+      summary: Health
+      operationId: health_api_health_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/status-gunung:
+    get:
+      summary: Status Gunung
+      operationId: status_gunung_api_status_gunung_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+components:
+  schemas:
+    HTTPValidationError:
+      properties:
+        detail:
+          items:
+            $ref: '#/components/schemas/ValidationError'
+          type: array
+          title: Detail
+      type: object
+      title: HTTPValidationError
+    PermintaanKirim:
+      properties:
+        paket_ids:
+          items:
+            type: string
+            pattern: ^[A-Za-z0-9_.:\-]{1,120}$
+          type: array
+          maxItems: 500
+          minItems: 1
+          title: Paket Ids
+      type: object
+      required:
+      - paket_ids
+      title: PermintaanKirim
+    Persetujuan:
+      properties:
+        oleh:
+          type: string
+          maxLength: 80
+          minLength: 2
+          pattern: ^[\w .,'()/\-]+$
+          title: Oleh
+      type: object
+      required:
+      - oleh
+      title: Persetujuan
+    ValidationError:
+      properties:
+        loc:
+          items:
+            anyOf:
+            - type: string
+            - type: integer
+          type: array
+          title: Location
+        msg:
+          type: string
+          title: Message
+        type:
+          type: string
+          title: Error Type
+      type: object
+      required:
+      - loc
+      - msg
+      - type
+      title: ValidationError

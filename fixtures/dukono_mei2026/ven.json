@@ -1,0 +1,1826 @@
+{
+ "data": [
+  {
+   "id": "b0910f97-3e72-42b8-b4da-9277c756fa86",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-31",
+   "local_time": "06:33",
+   "local_datetime": "2026-05-31 06:33:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-30T21:33:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260531043943.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 31 Mei 2026, pukul 06:33 WIT dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 2387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 41.68 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 41.68 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/b0910f97-3e72-42b8-b4da-9277c756fa86/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 31 Mei 2026, pukul 06:33 WIT dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 2387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 41.68 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260531043943.png"
+   }
+  },
+  {
+   "id": "d8666d10-a37c-4619-8d50-44c3001b89d6",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-30",
+   "local_time": "17:18",
+   "local_datetime": "2026-05-30 17:18:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-30T08:18:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260530152724.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 30 Mei 2026, pukul 17:18 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 43.23 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 10.0 mm dan durasi 43.23 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d8666d10-a37c-4619-8d50-44c3001b89d6/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 30 Mei 2026, pukul 17:18 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 43.23 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260530152724.png"
+   }
+  },
+  {
+   "id": "66e28bf9-ff26-4c26-b056-5ce238efe9eb",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-30",
+   "local_time": "06:23",
+   "local_datetime": "2026-05-30 06:23:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-29T21:23:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260530042904.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 30 Mei 2026, pukul 06:23 WIT dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 1787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 47.95 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 18.0 mm dan durasi 47.95 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/66e28bf9-ff26-4c26-b056-5ce238efe9eb/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 30 Mei 2026, pukul 06:23 WIT dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 1787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 47.95 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260530042904.png"
+   }
+  },
+  {
+   "id": "cd8c107f-3f1d-4231-8060-5fb157501d68",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-30",
+   "local_time": "00:09",
+   "local_datetime": "2026-05-30 00:09:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-29T15:09:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260529221512.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 30 Mei 2026, pukul 00:09 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 32.08 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 18.0 mm dan durasi 32.08 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/cd8c107f-3f1d-4231-8060-5fb157501d68/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 30 Mei 2026, pukul 00:09 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 32.08 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260529221512.png"
+   }
+  },
+  {
+   "id": "4ea6d7c0-7882-4764-b0b2-98a17402ed26",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-27",
+   "local_time": "06:20",
+   "local_datetime": "2026-05-27 06:20:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-26T21:20:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260527042548.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 27 Mei 2026, pukul 06:20 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 50.81 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 16.0 mm dan durasi 50.81 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4ea6d7c0-7882-4764-b0b2-98a17402ed26/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 27 Mei 2026, pukul 06:20 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 50.81 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260527042548.png"
+   }
+  },
+  {
+   "id": "9a7ae973-a30e-48b3-81cd-c2a554897121",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-25",
+   "local_time": "12:27",
+   "local_datetime": "2026-05-25 12:27:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-25T03:27:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260525103112.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 25 Mei 2026, pukul 12:27 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga hitam dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 52.71 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 52.71 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9a7ae973-a30e-48b3-81cd-c2a554897121/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 25 Mei 2026, pukul 12:27 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga hitam dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 52.71 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260525103112.png"
+   }
+  },
+  {
+   "id": "0ba066d8-429d-4010-908e-fc1d88cca37a",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-25",
+   "local_time": "06:50",
+   "local_datetime": "2026-05-25 06:50:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-24T21:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260525045355.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 25 Mei 2026, pukul 06:50 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 9.0 mm dan durasi sementara +/- 41.85 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 9.0 mm dan durasi 41.85 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/0ba066d8-429d-4010-908e-fc1d88cca37a/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 25 Mei 2026, pukul 06:50 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 9.0 mm dan durasi sementara +/- 41.85 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260525045355.png"
+   }
+  },
+  {
+   "id": "d9cd0a2a-0980-45ea-968f-05cccd9dd45c",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-24",
+   "local_time": "16:53",
+   "local_datetime": "2026-05-24 16:53:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-24T07:53:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260524150736.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 24 Mei 2026, pukul 16:53 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 70.86 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 12.0 mm dan durasi 70.86 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d9cd0a2a-0980-45ea-968f-05cccd9dd45c/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 24 Mei 2026, pukul 16:53 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 70.86 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260524150736.png"
+   }
+  },
+  {
+   "id": "54d14f45-e208-4ad3-ac82-32c06edf7719",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-22",
+   "local_time": "06:09",
+   "local_datetime": "2026-05-22 06:09:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-21T21:09:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260522041600.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 22 Mei 2026, pukul 06:09 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 69.55 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 13.0 mm dan durasi 69.55 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/54d14f45-e208-4ad3-ac82-32c06edf7719/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 22 Mei 2026, pukul 06:09 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 69.55 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260522041600.png"
+   }
+  },
+  {
+   "id": "cb484e83-5549-4f80-b488-c950502d16d4",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-21",
+   "local_time": "18:21",
+   "local_datetime": "2026-05-21 18:21:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-21T09:21:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260521162820.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 21 Mei 2026, pukul 18:21 WIT dengan tinggi kolom abu teramati ± 1600 m di atas puncak (± 2687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 95.5 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 95.5 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/cb484e83-5549-4f80-b488-c950502d16d4/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 21 Mei 2026, pukul 18:21 WIT dengan tinggi kolom abu teramati ± 1600 m di atas puncak (± 2687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 95.5 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260521162820.png"
+   }
+  },
+  {
+   "id": "1a83914a-4a95-49c8-98cd-3eb8879d2219",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-21",
+   "local_time": "08:31",
+   "local_datetime": "2026-05-21 08:31:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-20T23:31:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260521063817.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 21 Mei 2026, pukul 08:31 WIT dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 2187.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 86.75 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 12.0 mm dan durasi 86.75 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1a83914a-4a95-49c8-98cd-3eb8879d2219/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 21 Mei 2026, pukul 08:31 WIT dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 2187.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 86.75 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260521063817.png"
+   }
+  },
+  {
+   "id": "7921e3b0-ace1-4ef2-aba5-0a2f2bacba12",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-21",
+   "local_time": "05:50",
+   "local_datetime": "2026-05-21 05:50:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-20T20:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260521035620.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 21 Mei 2026, pukul 05:50 WIT dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 2287.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 57.8 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 18.0 mm dan durasi 57.8 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/7921e3b0-ace1-4ef2-aba5-0a2f2bacba12/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 21 Mei 2026, pukul 05:50 WIT dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 2287.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 57.8 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260521035620.png"
+   }
+  },
+  {
+   "id": "1d78d94b-0069-4835-9367-1da7df085b71",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-20",
+   "local_time": "17:14",
+   "local_datetime": "2026-05-20 17:14:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-20T08:14:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260520152256.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 20 Mei 2026, pukul 17:14 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 47.31 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 13.0 mm dan durasi 47.31 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1d78d94b-0069-4835-9367-1da7df085b71/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 20 Mei 2026, pukul 17:14 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 47.31 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260520152256.png"
+   }
+  },
+  {
+   "id": "ccd6943d-b4a7-4f61-b795-766185be73ce",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-20",
+   "local_time": "09:50",
+   "local_datetime": "2026-05-20 09:50:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-20T00:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260520075616.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 20 Mei 2026, pukul 09:50 WIT dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 2187.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 73.71 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 15.0 mm dan durasi 73.71 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ccd6943d-b4a7-4f61-b795-766185be73ce/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 20 Mei 2026, pukul 09:50 WIT dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 2187.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 73.71 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260520075616.png"
+   }
+  },
+  {
+   "id": "3f919d57-4c6f-4b4b-be0b-31d0cf3a149e",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-20",
+   "local_time": "07:01",
+   "local_datetime": "2026-05-20 07:01:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-19T22:01:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260520050736.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 20 Mei 2026, pukul 07:01 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 92.44 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 13.0 mm dan durasi 92.44 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/3f919d57-4c6f-4b4b-be0b-31d0cf3a149e/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 20 Mei 2026, pukul 07:01 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 92.44 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260520050736.png"
+   }
+  },
+  {
+   "id": "d12db636-e8cb-451a-8250-167d4e9b2c34",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-19",
+   "local_time": "17:21",
+   "local_datetime": "2026-05-19 17:21:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-19T08:21:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519152836.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 17:21 WIT dengan tinggi kolom abu teramati ± 1800 m di atas puncak (± 2887.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 49.28 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 18.0 mm dan durasi 49.28 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d12db636-e8cb-451a-8250-167d4e9b2c34/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 17:21 WIT dengan tinggi kolom abu teramati ± 1800 m di atas puncak (± 2887.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 49.28 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519152836.png"
+   }
+  },
+  {
+   "id": "5120c4db-76a5-4c62-8fce-55248fbe2acf",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-19",
+   "local_time": "14:46",
+   "local_datetime": "2026-05-19 14:46:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-19T05:46:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519125222.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 14:46 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 53.15 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 16.0 mm dan durasi 53.15 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5120c4db-76a5-4c62-8fce-55248fbe2acf/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 14:46 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 53.15 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519125222.png"
+   }
+  },
+  {
+   "id": "877275a1-3e13-412d-b883-c820cb49ec75",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-19",
+   "local_time": "07:25",
+   "local_datetime": "2026-05-19 07:25:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-18T22:25:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519053416.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 07:25 WIT dengan tinggi kolom abu teramati ± 3000 m di atas puncak (± 4087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 111.69 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 111.69 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/877275a1-3e13-412d-b883-c820cb49ec75/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 07:25 WIT dengan tinggi kolom abu teramati ± 3000 m di atas puncak (± 4087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 111.69 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519053416.png"
+   }
+  },
+  {
+   "id": "ba059c8f-3c45-4852-a53b-10c386881837",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-19",
+   "local_time": "06:21",
+   "local_datetime": "2026-05-19 06:21:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-18T21:21:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519043113.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 06:21 WIT dengan tinggi kolom abu teramati ± 1700 m di atas puncak (± 2787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 106.51 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 13.0 mm dan durasi 106.51 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ba059c8f-3c45-4852-a53b-10c386881837/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 19 Mei 2026, pukul 06:21 WIT dengan tinggi kolom abu teramati ± 1700 m di atas puncak (± 2787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 13.0 mm dan durasi sementara +/- 106.51 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260519043113.png"
+   }
+  },
+  {
+   "id": "4e6bac3f-b1f1-4560-ac4a-975ff7645580",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-18",
+   "local_time": "18:52",
+   "local_datetime": "2026-05-18 18:52:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-18T09:52:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518165856.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 18:52 WIT dengan tinggi kolom abu teramati ± 3800 m di atas puncak (± 4887.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 266.99 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 266.99 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4e6bac3f-b1f1-4560-ac4a-975ff7645580/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 18:52 WIT dengan tinggi kolom abu teramati ± 3800 m di atas puncak (± 4887.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 266.99 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518165856.png"
+   }
+  },
+  {
+   "id": "4e98b844-42d6-478c-b7fc-36e2df34cf88",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-18",
+   "local_time": "16:50",
+   "local_datetime": "2026-05-18 16:50:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-18T07:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518145814.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 16:50 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 11.0 mm dan durasi sementara +/- 184.64 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 11.0 mm dan durasi 184.64 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4e98b844-42d6-478c-b7fc-36e2df34cf88/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 16:50 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 11.0 mm dan durasi sementara +/- 184.64 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518145814.png"
+   }
+  },
+  {
+   "id": "2d24d43b-af78-4578-811d-efeaccd321af",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-18",
+   "local_time": "09:58",
+   "local_datetime": "2026-05-18 09:58:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-18T00:58:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518081447.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 09:58 WIT dengan tinggi kolom abu teramati ± 1600 m di atas puncak (± 2687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 92.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 92.0 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2d24d43b-af78-4578-811d-efeaccd321af/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 09:58 WIT dengan tinggi kolom abu teramati ± 1600 m di atas puncak (± 2687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 92.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518081447.png"
+   }
+  },
+  {
+   "id": "5f09927f-06c0-476b-b52b-d1c5dbc27bd1",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-18",
+   "local_time": "07:51",
+   "local_datetime": "2026-05-18 07:51:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-17T22:51:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518060012.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 07:51 WIT dengan tinggi kolom abu teramati ± 1700 m di atas puncak (± 2787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 415.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 415.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5f09927f-06c0-476b-b52b-d1c5dbc27bd1/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 07:51 WIT dengan tinggi kolom abu teramati ± 1700 m di atas puncak (± 2787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 415.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518060012.png"
+   }
+  },
+  {
+   "id": "7acc4158-76fb-47a9-8896-67903ebb4806",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-18",
+   "local_time": "07:27",
+   "local_datetime": "2026-05-18 07:27:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-17T22:27:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518053324.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 07:27 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 107.46 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 107.46 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/7acc4158-76fb-47a9-8896-67903ebb4806/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 18 Mei 2026, pukul 07:27 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 107.46 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260518053324.png"
+   }
+  },
+  {
+   "id": "1a639c2c-6aea-4b35-8c0c-8a5cfa0250e6",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-17",
+   "local_time": "19:02",
+   "local_datetime": "2026-05-17 19:02:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-17T10:02:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517170826.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 19:02 WIT dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 1887.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 237.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 237.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1a639c2c-6aea-4b35-8c0c-8a5cfa0250e6/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 19:02 WIT dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 1887.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 237.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517170826.png"
+   }
+  },
+  {
+   "id": "d42e6713-8f85-4856-982a-03edec47eb75",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-17",
+   "local_time": "18:38",
+   "local_datetime": "2026-05-17 18:38:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-17T09:38:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517165054.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 18:38 WIT dengan tinggi kolom abu teramati ± 5000 m di atas puncak (± 6087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya, barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 764.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 764.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d42e6713-8f85-4856-982a-03edec47eb75/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 18:38 WIT dengan tinggi kolom abu teramati ± 5000 m di atas puncak (± 6087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya, barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 764.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517165054.png"
+   }
+  },
+  {
+   "id": "407ccb19-b90c-4081-a858-4b18646d4574",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-17",
+   "local_time": "18:19",
+   "local_datetime": "2026-05-17 18:19:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-17T09:19:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517162430.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 18:19 WIT dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 2287.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 21.0 mm dan durasi sementara +/- 58.54 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 21.0 mm dan durasi 58.54 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/407ccb19-b90c-4081-a858-4b18646d4574/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 18:19 WIT dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 2287.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 21.0 mm dan durasi sementara +/- 58.54 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517162430.png"
+   }
+  },
+  {
+   "id": "066e2fc0-f3ad-4d23-9e8d-7fdb2a19fb92",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-17",
+   "local_time": "09:20",
+   "local_datetime": "2026-05-17 09:20:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-17T00:20:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517072454.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 09:20 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1687.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 17.0 mm dan durasi sementara +/- 55.84 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 17.0 mm dan durasi 55.84 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/066e2fc0-f3ad-4d23-9e8d-7fdb2a19fb92/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 09:20 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1687.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 17.0 mm dan durasi sementara +/- 55.84 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517072454.png"
+   }
+  },
+  {
+   "id": "12a39b28-ff50-4c60-a3b9-2c63dcdad63f",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-17",
+   "local_time": "06:49",
+   "local_datetime": "2026-05-17 06:49:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-16T21:49:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517045943.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 06:49 WIT dengan tinggi kolom abu teramati ± 3200 m di atas puncak (± 4287.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 27.0 mm dan durasi sementara +/- 79.17 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 27.0 mm dan durasi 79.17 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/12a39b28-ff50-4c60-a3b9-2c63dcdad63f/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 17 Mei 2026, pukul 06:49 WIT dengan tinggi kolom abu teramati ± 3200 m di atas puncak (± 4287.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 27.0 mm dan durasi sementara +/- 79.17 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260517045943.png"
+   }
+  },
+  {
+   "id": "2313e651-699a-4484-87a9-2033a7c50b84",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-16",
+   "local_time": "10:36",
+   "local_datetime": "2026-05-16 10:36:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-16T01:36:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260516083903.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 16 Mei 2026, pukul 10:36 WIT. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 38.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 38.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2313e651-699a-4484-87a9-2033a7c50b84/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 16 Mei 2026, pukul 10:36 WIT. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 38.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260516083903.png"
+   }
+  },
+  {
+   "id": "d1bef932-0e6a-42ea-b579-aac16f292ce8",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-15",
+   "local_time": "18:28",
+   "local_datetime": "2026-05-15 18:28:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-15T09:28:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260515170250.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 15 Mei 2026, pukul 18:28 WIT dengan tinggi kolom abu teramati ± 2700 m di atas puncak (± 3787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 328.78 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 328.78 detik."
+   },
+   "pelapor": "Sarjan Roboke",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d1bef932-0e6a-42ea-b579-aac16f292ce8/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 15 Mei 2026, pukul 18:28 WIT dengan tinggi kolom abu teramati ± 2700 m di atas puncak (± 3787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 328.78 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260515170250.png"
+   }
+  },
+  {
+   "id": "4604c9a4-96c3-45c6-8bea-44cc9ec733e8",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-15",
+   "local_time": "08:00",
+   "local_datetime": "2026-05-15 08:00:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-14T23:00:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260515061345.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 15 Mei 2026, pukul 08:00 WIT dengan tinggi kolom abu teramati ± 3400 m di atas puncak (± 4487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 90.23 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 90.23 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4604c9a4-96c3-45c6-8bea-44cc9ec733e8/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 15 Mei 2026, pukul 08:00 WIT dengan tinggi kolom abu teramati ± 3400 m di atas puncak (± 4487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 90.23 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260515061345.png"
+   }
+  },
+  {
+   "id": "cb3edb06-215d-4fdd-96c0-641b0788e5e0",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-14",
+   "local_time": "07:12",
+   "local_datetime": "2026-05-14 07:12:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-13T22:12:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260514051959.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 14 Mei 2026, pukul 07:12 WIT dengan tinggi kolom abu teramati ± 3500 m di atas puncak (± 4587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 73.49 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 73.49 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/cb3edb06-215d-4fdd-96c0-641b0788e5e0/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 14 Mei 2026, pukul 07:12 WIT dengan tinggi kolom abu teramati ± 3500 m di atas puncak (± 4587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 73.49 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260514051959.png"
+   }
+  },
+  {
+   "id": "0802689c-690b-43e5-93c0-c8ca97ecc41e",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-14",
+   "local_time": "06:48",
+   "local_datetime": "2026-05-14 06:48:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-13T21:48:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260514045427.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 14 Mei 2026, pukul 06:48 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 47.83 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 47.83 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/0802689c-690b-43e5-93c0-c8ca97ecc41e/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Kamis, 14 Mei 2026, pukul 06:48 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1687.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 47.83 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260514045427.png"
+   }
+  },
+  {
+   "id": "d811c3f5-7c5c-4404-83cf-efcc54750401",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-13",
+   "local_time": "23:57",
+   "local_datetime": "2026-05-13 23:57:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-13T14:57:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260513100404.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 13 Mei 2026, pukul 23:57 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 161.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 161.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d811c3f5-7c5c-4404-83cf-efcc54750401/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 13 Mei 2026, pukul 23:57 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 161.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260513100404.png"
+   }
+  },
+  {
+   "id": "cc484f55-6986-4258-bf43-bb6c64ca3fad",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-13",
+   "local_time": "12:48",
+   "local_datetime": "2026-05-13 12:48:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-13T03:48:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260513105636.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 13 Mei 2026, pukul 12:48 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 48.12 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 12.0 mm dan durasi 48.12 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/cc484f55-6986-4258-bf43-bb6c64ca3fad/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 13 Mei 2026, pukul 12:48 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 48.12 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260513105636.png"
+   }
+  },
+  {
+   "id": "794d7981-6609-4cf8-8386-e01bd65db010",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-13",
+   "local_time": "07:55",
+   "local_datetime": "2026-05-13 07:55:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-12T22:55:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260513061001.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 13 Mei 2026, pukul 07:55 WIT dengan tinggi kolom abu teramati ± 2200 m di atas puncak (± 3287.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 72.9 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 15.0 mm dan durasi 72.9 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/794d7981-6609-4cf8-8386-e01bd65db010/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 13 Mei 2026, pukul 07:55 WIT dengan tinggi kolom abu teramati ± 2200 m di atas puncak (± 3287.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 72.9 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260513061001.png"
+   }
+  },
+  {
+   "id": "2c74e77b-f7a9-41d9-a840-8e1d36158109",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-12",
+   "local_time": "14:45",
+   "local_datetime": "2026-05-12 14:45:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-12T05:45:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512130510.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 14:45 WIT dengan tinggi kolom abu teramati ± 4300 m di atas puncak (± 5387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 53.8 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 53.8 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2c74e77b-f7a9-41d9-a840-8e1d36158109/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 14:45 WIT dengan tinggi kolom abu teramati ± 4300 m di atas puncak (± 5387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 53.8 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512130510.png"
+   }
+  },
+  {
+   "id": "e24041d8-926e-40ac-aff9-41bcaa58e0f4",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-12",
+   "local_time": "09:52",
+   "local_datetime": "2026-05-12 09:52:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-12T00:52:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512075443.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 09:52 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 241.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 241.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e24041d8-926e-40ac-aff9-41bcaa58e0f4/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 09:52 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 241.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512075443.png"
+   }
+  },
+  {
+   "id": "117bf960-dcb3-4461-a39a-a0e33ac1690f",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-12",
+   "local_time": "07:55",
+   "local_datetime": "2026-05-12 07:55:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-11T22:55:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512055810.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 07:55 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 46.15 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 15.0 mm dan durasi 46.15 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/117bf960-dcb3-4461-a39a-a0e33ac1690f/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 07:55 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 46.15 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512055810.png"
+   }
+  },
+  {
+   "id": "19aba8dc-f48e-4215-b780-30ff476126f4",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-12",
+   "local_time": "07:26",
+   "local_datetime": "2026-05-12 07:26:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-11T22:26:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512053044.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 07:26 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1487.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 35.87 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 10.0 mm dan durasi 35.87 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/19aba8dc-f48e-4215-b780-30ff476126f4/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 12 Mei 2026, pukul 07:26 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1487.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 35.87 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260512053044.png"
+   }
+  },
+  {
+   "id": "5f6c2c60-c915-4922-82a1-1be50d30d7e4",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-11",
+   "local_time": "19:42",
+   "local_datetime": "2026-05-11 19:42:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-11T10:42:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 19:42 WIT. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 31.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 31.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5f6c2c60-c915-4922-82a1-1be50d30d7e4/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 19:42 WIT. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 31.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "ac0b2248-5c38-4910-826e-9184f4b0838f",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-11",
+   "local_time": "17:08",
+   "local_datetime": "2026-05-11 17:08:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-11T08:08:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260511152228.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 17:08 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 65.98 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 65.98 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ac0b2248-5c38-4910-826e-9184f4b0838f/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 17:08 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 65.98 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260511152228.png"
+   }
+  },
+  {
+   "id": "5e39b7d7-9cce-42c3-86f6-d276aa09016d",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-11",
+   "local_time": "08:14",
+   "local_datetime": "2026-05-11 08:14:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-10T23:14:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260511061655.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 08:14 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 50.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 50.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5e39b7d7-9cce-42c3-86f6-d276aa09016d/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 08:14 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 50.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260511061655.png"
+   }
+  },
+  {
+   "id": "5323c001-6f20-4f8a-955e-a1c9efe67ac9",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-11",
+   "local_time": "06:30",
+   "local_datetime": "2026-05-11 06:30:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-10T21:30:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260511043831.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 06:30 WIT dengan tinggi kolom abu teramati ± 2700 m di atas puncak (± 3787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 78.08 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 78.08 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5323c001-6f20-4f8a-955e-a1c9efe67ac9/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 11 Mei 2026, pukul 06:30 WIT dengan tinggi kolom abu teramati ± 2700 m di atas puncak (± 3787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 78.08 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260511043831.png"
+   }
+  },
+  {
+   "id": "d8531049-1860-4f3f-a434-62dfe616e062",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "17:37",
+   "local_datetime": "2026-05-10 17:37:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-10T08:37:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510154123.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 17:37 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur, tenggara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 63.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 63.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d8531049-1860-4f3f-a434-62dfe616e062/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 17:37 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur, tenggara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 63.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510154123.png"
+   }
+  },
+  {
+   "id": "d16db78f-8933-432f-97c3-fed0c706d3b3",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "15:13",
+   "local_datetime": "2026-05-10 15:13:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-10T06:13:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 15:13 WIT. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 60.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 60.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d16db78f-8933-432f-97c3-fed0c706d3b3/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 15:13 WIT. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 60.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "a39be9b6-4657-4eb0-a50b-140712e0f83c",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "12:13",
+   "local_datetime": "2026-05-10 12:13:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-10T03:13:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510101655.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 12:13 WIT dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 1887.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur, tenggara, selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 28.0 mm dan durasi sementara +/- 97.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 28.0 mm dan durasi 97.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/a39be9b6-4657-4eb0-a50b-140712e0f83c/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 12:13 WIT dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 1887.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur, tenggara, selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 28.0 mm dan durasi sementara +/- 97.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510101655.png"
+   }
+  },
+  {
+   "id": "f58d6b8a-8715-492b-b2dd-0ca7de089d2d",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "08:51",
+   "local_datetime": "2026-05-10 08:51:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T23:51:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510065302.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 08:51 WIT dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 2387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur, tenggara dan selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 62.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 62.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/f58d6b8a-8715-492b-b2dd-0ca7de089d2d/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 08:51 WIT dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 2387.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur, tenggara dan selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 62.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510065302.png"
+   }
+  },
+  {
+   "id": "9a2ab8da-0fe8-43a9-827e-a7b4c98fc2d1",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "08:06",
+   "local_datetime": "2026-05-10 08:06:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T23:06:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510060722.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 08:06 WIT dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 2187.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 35.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 35.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9a2ab8da-0fe8-43a9-827e-a7b4c98fc2d1/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 08:06 WIT dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 2187.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 35.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510060722.png"
+   }
+  },
+  {
+   "id": "c70cc4f9-4471-44ec-a547-1523ef014613",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "07:05",
+   "local_datetime": "2026-05-10 07:05:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T22:05:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510051315.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 07:05 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 55.7 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 55.7 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/c70cc4f9-4471-44ec-a547-1523ef014613/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 07:05 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 55.7 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510051315.png"
+   }
+  },
+  {
+   "id": "79760c3a-d6b2-49e1-9aff-5acf328781f3",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-10",
+   "local_time": "06:08",
+   "local_datetime": "2026-05-10 06:08:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T21:08:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510041407.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 06:08 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 58.76 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 58.76 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/79760c3a-d6b2-49e1-9aff-5acf328781f3/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 10 Mei 2026, pukul 06:08 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 58.76 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260510041407.png"
+   }
+  },
+  {
+   "id": "7bfd54af-b323-4e81-be0c-ff9d0e157341",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-09",
+   "local_time": "16:49",
+   "local_datetime": "2026-05-09 16:49:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T07:49:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509145435.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 16:49 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut, timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 63.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 63.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/7bfd54af-b323-4e81-be0c-ff9d0e157341/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 16:49 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut, timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 63.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509145435.png"
+   }
+  },
+  {
+   "id": "2b198515-d87f-412d-8bc5-ed8a30c56208",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-09",
+   "local_time": "11:07",
+   "local_datetime": "2026-05-09 11:07:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T02:07:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509091452.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 11:07 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut, timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 119.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 119.0 detik."
+   },
+   "pelapor": "M. Saum Amin",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2b198515-d87f-412d-8bc5-ed8a30c56208/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 11:07 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut, timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 119.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509091452.png"
+   }
+  },
+  {
+   "id": "fe26c515-676a-45ca-ac7b-91758b775dcf",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-09",
+   "local_time": "09:12",
+   "local_datetime": "2026-05-09 09:12:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-09T00:12:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509072331.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 09:12 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 46.66 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 46.66 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/fe26c515-676a-45ca-ac7b-91758b775dcf/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 09:12 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 46.66 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509072331.png"
+   }
+  },
+  {
+   "id": "ab103756-535a-492e-8094-de0827cf6a83",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-09",
+   "local_time": "07:32",
+   "local_datetime": "2026-05-09 07:32:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-08T22:32:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509054459.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 07:32 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 35.87 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 35.87 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ab103756-535a-492e-8094-de0827cf6a83/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 07:32 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 35.87 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509054459.png"
+   }
+  },
+  {
+   "id": "2a35dc9c-da39-48a6-8c83-277028fa0fcc",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-09",
+   "local_time": "06:10",
+   "local_datetime": "2026-05-09 06:10:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-08T21:10:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509042044.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 06:10 WIT dengan tinggi kolom abu teramati ± 3000 m di atas puncak (± 4087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 70.72 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 70.72 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2a35dc9c-da39-48a6-8c83-277028fa0fcc/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 06:10 WIT dengan tinggi kolom abu teramati ± 3000 m di atas puncak (± 4087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 70.72 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509042044.png"
+   }
+  },
+  {
+   "id": "4d6d8806-c8da-4584-a117-dfba628303b4",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-09",
+   "local_time": "05:38",
+   "local_datetime": "2026-05-09 05:38:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-08T20:38:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509035002.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 05:38 WIT dengan tinggi kolom abu teramati ± 1700 m di atas puncak (± 2787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 72.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 72.0 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4d6d8806-c8da-4584-a117-dfba628303b4/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 09 Mei 2026, pukul 05:38 WIT dengan tinggi kolom abu teramati ± 1700 m di atas puncak (± 2787.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 72.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260509035002.png"
+   }
+  },
+  {
+   "id": "c2f0fa25-59db-4415-900b-d228c671e4f3",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-08",
+   "local_time": "07:41",
+   "local_datetime": "2026-05-08 07:41:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-07T22:41:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260508061028.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 08 Mei 2026, pukul 07:41 WIT dengan tinggi kolom abu teramati ± 10000 m di atas puncak (± 11087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga hitam dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 967.56 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 34.0 mm dan durasi 967.56 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/c2f0fa25-59db-4415-900b-d228c671e4f3/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 08 Mei 2026, pukul 07:41 WIT dengan tinggi kolom abu teramati ± 10000 m di atas puncak (± 11087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga hitam dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 34.0 mm dan durasi sementara +/- 967.56 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260508061028.png"
+   }
+  },
+  {
+   "id": "e77c9e86-7ea8-4858-bc02-5a41be98bc5c",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-06",
+   "local_time": "17:18",
+   "local_datetime": "2026-05-06 17:18:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-06T08:18:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260506152216.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 06 Mei 2026, pukul 17:18 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 14.0 mm dan durasi sementara +/- 38.78 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 14.0 mm dan durasi 38.78 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e77c9e86-7ea8-4858-bc02-5a41be98bc5c/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 06 Mei 2026, pukul 17:18 WIT dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 2587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 14.0 mm dan durasi sementara +/- 38.78 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260506152216.png"
+   }
+  },
+  {
+   "id": "98aad2cb-be45-4b60-ac52-0a71cace27c8",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-06",
+   "local_time": "17:02",
+   "local_datetime": "2026-05-06 17:02:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-06T08:02:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260506151429.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 06 Mei 2026, pukul 17:02 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 117.96 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 12.0 mm dan durasi 117.96 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/98aad2cb-be45-4b60-ac52-0a71cace27c8/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 06 Mei 2026, pukul 17:02 WIT dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2087.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 117.96 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260506151429.png"
+   }
+  },
+  {
+   "id": "d126ee12-da66-48e4-aeb6-5d25143ae166",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-06",
+   "local_time": "11:36",
+   "local_datetime": "2026-05-06 11:36:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-06T02:36:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260506094230.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 06 Mei 2026, pukul 11:36 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 87.92 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 10.0 mm dan durasi 87.92 detik."
+   },
+   "pelapor": "Hanhan Handayani",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d126ee12-da66-48e4-aeb6-5d25143ae166/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Rabu, 06 Mei 2026, pukul 11:36 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 87.92 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260506094230.png"
+   }
+  },
+  {
+   "id": "4e73d352-a9a9-46e0-bd48-1b1070645373",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-05",
+   "local_time": "10:45",
+   "local_datetime": "2026-05-05 10:45:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-05T01:45:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260505084918.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 05 Mei 2026, pukul 10:45 WIT dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 1787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 65.69 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 10.0 mm dan durasi 65.69 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4e73d352-a9a9-46e0-bd48-1b1070645373/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Selasa, 05 Mei 2026, pukul 10:45 WIT dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 1787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 65.69 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260505084918.png"
+   }
+  },
+  {
+   "id": "7735bcf9-2f1f-4bf0-94e6-97d898404942",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-04",
+   "local_time": "07:46",
+   "local_datetime": "2026-05-04 07:46:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-03T22:46:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260504055053.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 04 Mei 2026, pukul 07:46 WIT dengan tinggi kolom abu teramati ± 1400 m di atas puncak (± 2487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 58.18 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 10.0 mm dan durasi 58.18 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/7735bcf9-2f1f-4bf0-94e6-97d898404942/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 04 Mei 2026, pukul 07:46 WIT dengan tinggi kolom abu teramati ± 1400 m di atas puncak (± 2487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 58.18 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260504055053.png"
+   }
+  },
+  {
+   "id": "76c75ea6-71d1-4b33-aeba-67b4457c57dc",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-04",
+   "local_time": "06:24",
+   "local_datetime": "2026-05-04 06:24:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-03T21:24:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260504042715.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 04 Mei 2026, pukul 06:24 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 43.45 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 12.0 mm dan durasi 43.45 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/76c75ea6-71d1-4b33-aeba-67b4457c57dc/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Senin, 04 Mei 2026, pukul 06:24 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 12.0 mm dan durasi sementara +/- 43.45 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260504042715.png"
+   }
+  },
+  {
+   "id": "97f3e2be-0672-4315-bbc0-eb41b7c4f323",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-03",
+   "local_time": "16:43",
+   "local_datetime": "2026-05-03 16:43:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-03T07:43:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260503144742.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 03 Mei 2026, pukul 16:43 WIT dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 1787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 48.04 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 15.0 mm dan durasi 48.04 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/97f3e2be-0672-4315-bbc0-eb41b7c4f323/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 03 Mei 2026, pukul 16:43 WIT dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 1787.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 48.04 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260503144742.png"
+   }
+  },
+  {
+   "id": "51dcbf4a-fefd-4381-9c00-1799ba82cca2",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-03",
+   "local_time": "05:49",
+   "local_datetime": "2026-05-03 05:49:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-02T20:49:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260503040043.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 03 Mei 2026, pukul 05:49 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 55.26 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 55.26 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/51dcbf4a-fefd-4381-9c00-1799ba82cca2/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Minggu, 03 Mei 2026, pukul 05:49 WIT dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 3087.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 55.26 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260503040043.png"
+   }
+  },
+  {
+   "id": "1928f2de-e715-48cd-9740-4340af340dee",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-02",
+   "local_time": "16:14",
+   "local_datetime": "2026-05-02 16:14:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-02T07:14:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260502141941.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 02 Mei 2026, pukul 16:14 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 55.7 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 16.0 mm dan durasi 55.7 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1928f2de-e715-48cd-9740-4340af340dee/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 02 Mei 2026, pukul 16:14 WIT dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 1987.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 55.7 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260502141941.png"
+   }
+  },
+  {
+   "id": "53e1f48b-7d61-48ee-a243-e801c7af72d7",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-02",
+   "local_time": "06:18",
+   "local_datetime": "2026-05-02 06:18:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-01T21:18:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260502043211.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 02 Mei 2026, pukul 06:18 WIT dengan tinggi kolom abu teramati ± 2400 m di atas puncak (± 3487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 63.13 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 63.13 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/53e1f48b-7d61-48ee-a243-e801c7af72d7/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Sabtu, 02 Mei 2026, pukul 06:18 WIT dengan tinggi kolom abu teramati ± 2400 m di atas puncak (± 3487.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 63.13 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260502043211.png"
+   }
+  },
+  {
+   "id": "3d935513-aa58-466e-aba6-9cf9171ea539",
+   "code_ga": "DUK",
+   "nama_gunung_api": "Dukono",
+   "latitude": 1.693,
+   "longitude": 127.894,
+   "elevation": 1087.0,
+   "local_date": "2026-05-01",
+   "local_time": "16:49",
+   "local_datetime": "2026-05-01 16:49:00",
+   "time_zone": "WIT",
+   "iso_datetime": "2026-05-01T07:49:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260501145651.png",
+   "tingkat_aktivitas": "Level II (Waspada)",
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 01 Mei 2026, pukul 16:49 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 49.87 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 15.0 mm dan durasi 49.87 detik."
+   },
+   "pelapor": "Bambang Sugiono",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/3d935513-aa58-466e-aba6-9cf9171ea539/detail",
+    "description": "Telah terjadi erupsi G. Dukono,Maluku Utara pada hari Jumat, 01 Mei 2026, pukul 16:49 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1587.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 15.0 mm dan durasi sementara +/- 49.87 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DUK20260501145651.png"
+   }
+  }
+ ],
+ "total": 70,
+ "halaman_diambil": 5
+}

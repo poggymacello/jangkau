@@ -1,0 +1,68 @@
+{
+ "data": [
+  {
+   "uuid": "ceb62900-292b-44cb-9325-a9ead09907b2",
+   "noticenumber": "2026KRA027",
+   "issued": "2026-09-08 11:34:00",
+   "issued_utc": "2026-09-08T04:34:00Z",
+   "code_id": "KRA",
+   "smithsonian_id": 262000,
+   "volcano": "Anak Krakatau",
+   "cu_code": "ORANGE",
+   "prev_code": "RED",
+   "location": "S 06 deg 06 min 07 sec E 105 deg 25 min 23 sec",
+   "vas": "Eruption at 0434 UTC (1134 local).",
+   "vch_summit": 0.0,
+   "vch_asl": 0,
+   "vch_other": "",
+   "remarks": null,
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "KRA",
+    "name": "Anak Krakatau",
+    "latitude": -6.102,
+    "longitude": 105.423,
+    "elevation": 157.0
+   },
+   "description": "Eruption at 0434 UTC (1134 local). Ash-cloud is not observed. ",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/ceb62900-292b-44cb-9325-a9ead09907b2/detail",
+    "description": "Eruption at 0434 UTC (1134 local). Ash-cloud is not observed. "
+   }
+  },
+  {
+   "uuid": "2810968b-dbab-4e8f-8926-97fa814439b8",
+   "noticenumber": "2026KRA026",
+   "issued": "2026-09-05 09:00:00",
+   "issued_utc": "2026-09-05T02:00:00Z",
+   "code_id": "KRA",
+   "smithsonian_id": 262000,
+   "volcano": "Anak Krakatau",
+   "cu_code": "RED",
+   "prev_code": "ORANGE",
+   "location": "S 06 deg 06 min 07 sec E 105 deg 25 min 23 sec",
+   "vas": "Eruption at 0200 UTC (0900 local).",
+   "vch_summit": 0.0,
+   "vch_asl": 0,
+   "vch_other": "",
+   "remarks": "Eruption accompanied by booming sounds and air shockwaves originating from Anak Krakatau",
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "KRA",
+    "name": "Anak Krakatau",
+    "latitude": -6.102,
+    "longitude": 105.423,
+    "elevation": 157.0
+   },
+   "description": "Eruption at 0200 UTC (0900 local). Ash-cloud is not observed. ",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/2810968b-dbab-4e8f-8926-97fa814439b8/detail",
+    "description": "Eruption at 0200 UTC (0900 local). Ash-cloud is not observed. "
+   }
+  }
+ ],
+ "total": 2,
+ "halaman_diambil": 1
+}

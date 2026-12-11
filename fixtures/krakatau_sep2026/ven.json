@@ -1,0 +1,474 @@
+{
+ "data": [
+  {
+   "id": "93e52303-c731-49cd-83dc-d8fa981242be",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-08",
+   "local_time": "17:56",
+   "local_datetime": "2026-09-08 17:56:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-08T10:56:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 17:56 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 54.0 mm dan durasi sementara +/- 31.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 54.0 mm dan durasi 31.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/93e52303-c731-49cd-83dc-d8fa981242be/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 17:56 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 54.0 mm dan durasi sementara +/- 31.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "e5a8aa3d-42d5-4842-aae4-fc6ba5809b1c",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-08",
+   "local_time": "11:34",
+   "local_datetime": "2026-09-08 11:34:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-08T04:34:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 11:34 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 17.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 17.0 detik."
+   },
+   "pelapor": "Deny Mardiono, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e5a8aa3d-42d5-4842-aae4-fc6ba5809b1c/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 11:34 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 17.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "ba52d85b-1263-405b-82a1-5e731801500b",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-08",
+   "local_time": "07:49",
+   "local_datetime": "2026-09-08 07:49:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-08T00:49:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 07:49 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 48.0 mm dan durasi sementara +/- 19.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 48.0 mm dan durasi 19.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ba52d85b-1263-405b-82a1-5e731801500b/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 07:49 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 48.0 mm dan durasi sementara +/- 19.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "db6ec382-e9ad-46b3-986f-241995471218",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-08",
+   "local_time": "05:34",
+   "local_datetime": "2026-09-08 05:34:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-07T22:34:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 05:34 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 44.0 mm dan durasi sementara +/- 10.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 44.0 mm dan durasi 10.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/db6ec382-e9ad-46b3-986f-241995471218/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 05:34 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 44.0 mm dan durasi sementara +/- 10.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "be22ee45-a972-4ab4-94ab-bbb2ba6c9b73",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-08",
+   "local_time": "05:08",
+   "local_datetime": "2026-09-08 05:08:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-07T22:08:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 05:08 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 47.0 mm dan durasi sementara +/- 15.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 47.0 mm dan durasi 15.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/be22ee45-a972-4ab4-94ab-bbb2ba6c9b73/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Selasa, 08 September 2026, pukul 05:08 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 47.0 mm dan durasi sementara +/- 15.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "7d4188c7-d460-48fb-8135-e9b1fe224d67",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-06",
+   "local_time": "20:23",
+   "local_datetime": "2026-09-06 20:23:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-06T13:23:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Minggu, 06 September 2026, pukul 20:23 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 58.0 mm dan durasi sementara +/- 44.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 58.0 mm dan durasi 44.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/7d4188c7-d460-48fb-8135-e9b1fe224d67/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Minggu, 06 September 2026, pukul 20:23 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 58.0 mm dan durasi sementara +/- 44.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "485735b6-0908-4adb-ba1c-7bfb2922e0f6",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-06",
+   "local_time": "07:10",
+   "local_datetime": "2026-09-06 07:10:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-06T00:10:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Minggu, 06 September 2026, pukul 07:10 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 16.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 16.0 detik."
+   },
+   "pelapor": "Rioboniek Situmorang",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/485735b6-0908-4adb-ba1c-7bfb2922e0f6/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Minggu, 06 September 2026, pukul 07:10 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 16.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "2b650a0e-73ea-4404-92ef-99e2b4c7116f",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-06",
+   "local_time": "03:53",
+   "local_datetime": "2026-09-06 03:53:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-05T20:53:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Minggu, 06 September 2026, pukul 03:53 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 46.0 mm dan durasi sementara +/- 30.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 46.0 mm dan durasi 30.0 detik."
+   },
+   "pelapor": "Rioboniek Situmorang",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2b650a0e-73ea-4404-92ef-99e2b4c7116f/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Minggu, 06 September 2026, pukul 03:53 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 46.0 mm dan durasi sementara +/- 30.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "c45982db-11eb-4453-8b12-7b967ff288f2",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-05",
+   "local_time": "00:01",
+   "local_datetime": "2026-09-05 00:01:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-04T17:01:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260905001504.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Sabtu, 05 September 2026, pukul 00:01 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 0.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 0.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/c45982db-11eb-4453-8b12-7b967ff288f2/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Sabtu, 05 September 2026, pukul 00:01 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 0.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260905001504.png"
+   }
+  },
+  {
+   "id": "597cf6cc-ce6c-4d85-8acc-28648622a77b",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "23:07",
+   "local_datetime": "2026-09-04 23:07:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-04T16:07:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904231408.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 23:07 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 445.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 445.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/597cf6cc-ce6c-4d85-8acc-28648622a77b/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 23:07 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 445.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904231408.png"
+   }
+  },
+  {
+   "id": "c3da1e4c-861c-44dc-8f53-9a5161e94f77",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "22:53",
+   "local_datetime": "2026-09-04 22:53:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-04T15:53:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904225041.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:53 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 40.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 40.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/c3da1e4c-861c-44dc-8f53-9a5161e94f77/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:53 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 40.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904225041.png"
+   }
+  },
+  {
+   "id": "5950a41c-a147-49bd-82f3-7ac5d31b0e71",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "22:42",
+   "local_datetime": "2026-09-04 22:42:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-04T15:42:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904224056.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:42 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 56.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 56.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5950a41c-a147-49bd-82f3-7ac5d31b0e71/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:42 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 56.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904224056.png"
+   }
+  },
+  {
+   "id": "1e799e2a-0047-424b-83f7-6d920112bcef",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "22:11",
+   "local_datetime": "2026-09-04 22:11:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-04T15:11:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904220957.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:11 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 40.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 40.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1e799e2a-0047-424b-83f7-6d920112bcef/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:11 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 40.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904220957.png"
+   }
+  },
+  {
+   "id": "895b1dfe-ec3e-40f4-a54f-6a9996dd1804",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "22:03",
+   "local_datetime": "2026-09-04 22:03:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-04T15:03:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904220150.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:03 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 19.0 mm dan durasi sementara +/- 29.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 19.0 mm dan durasi 29.0 detik."
+   },
+   "pelapor": "Muhammad Dika Nurzaman",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/895b1dfe-ec3e-40f4-a54f-6a9996dd1804/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 22:03 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 19.0 mm dan durasi sementara +/- 29.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904220150.png"
+   }
+  },
+  {
+   "id": "2e136c6f-d4ad-4629-9121-854189ceb22b",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "05:46",
+   "local_datetime": "2026-09-04 05:46:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-03T22:46:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904054543.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 05:46 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 457.0 m di atas permukaan laut). Kolom abu teramati berwarna hitam dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 27.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 27.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/2e136c6f-d4ad-4629-9121-854189ceb22b/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 05:46 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 457.0 m di atas permukaan laut). Kolom abu teramati berwarna hitam dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 27.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904054543.png"
+   }
+  },
+  {
+   "id": "5888767f-4450-4dcd-86d8-194700ff404b",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "04:28",
+   "local_datetime": "2026-09-04 04:28:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-03T21:28:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904043027.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 04:28 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 31.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 70.0 mm dan durasi 31.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5888767f-4450-4dcd-86d8-194700ff404b/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 04:28 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 70.0 mm dan durasi sementara +/- 31.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904043027.png"
+   }
+  },
+  {
+   "id": "0f174fa2-a91a-4376-a2ab-ddbf6f2f8834",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "04:19",
+   "local_datetime": "2026-09-04 04:19:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-03T21:19:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904042018.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 04:19 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 60.0 mm dan durasi sementara +/- 24.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 60.0 mm dan durasi 24.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/0f174fa2-a91a-4376-a2ab-ddbf6f2f8834/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 04:19 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 60.0 mm dan durasi sementara +/- 24.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904042018.png"
+   }
+  },
+  {
+   "id": "062a34fa-85fa-46f2-90e0-830cfda95901",
+   "code_ga": "KRA",
+   "nama_gunung_api": "Anak Krakatau",
+   "latitude": -6.102,
+   "longitude": 105.423,
+   "elevation": 157.0,
+   "local_date": "2026-09-04",
+   "local_time": "04:11",
+   "local_datetime": "2026-09-04 04:11:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-09-03T21:11:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904040937.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan/pendaki tidak mendekati G. Anak Krakatau atau beraktivitas dalam radius 3 km dari kawah aktif.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 04:11 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 33.0 mm dan durasi sementara +/- 14.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 33.0 mm dan durasi 14.0 detik."
+   },
+   "pelapor": "Anggi Nuryo Saputro, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/062a34fa-85fa-46f2-90e0-830cfda95901/detail",
+    "description": "Telah terjadi erupsi G. Anak Krakatau,Lampung pada hari Jumat, 04 September 2026, pukul 04:11 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 33.0 mm dan durasi sementara +/- 14.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KRA20260904040937.png"
+   }
+  }
+ ],
+ "total": 18,
+ "halaman_diambil": 2
+}

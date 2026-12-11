@@ -4,3 +4,4 @@ Isi setiap kali memakai asisten AI. Tim bertanggung jawab atas seluruh kode, dan
 | Asisten AI | Dipakai untuk | Bagian kode/dokumen | Diperiksa oleh |
 |---|---|---|---|
 | Claude (Anthropic) via Claude Code | Riset lomba, PRD, rencana arsitektur, kerangka repo | PRD.md, docs/MEGA_PROMPT.md, README.md | Poggy |
+| Claude Code (subagen) | Gateway replay/scheduler/store, mesin zona/paket, REST API, tes, CI (11 Des) | backend/app/{gateway,store.py,scheduler.py,engine,api,parser}, backend/tests, .github/workflows | Poggy |

@@ -1,0 +1,2375 @@
+{
+ "data": [
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411111200",
+    "tanggal": "2024-11-11",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Albertus Galih Prasida Kastawa, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 1500-2500 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411111200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya, barat dan barat laut. Suhu udara sekitar 26.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "5 kali gempa Letusan/Erupsi dengan amplitudo 14.8-47.3 mm, dan lama gempa 241.0-1224.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 3.7-7.4 mm, dominan 3.7 mm. ",
+      "22 kali gempa Hembusan dengan amplitudo 14.8-44.4 mm dan lama gempa 23.0-276.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411111200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/1092618b-4d8a-480c-9215-8e2f7e02ffbc/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-11 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/1092618b-4d8a-480c-9215-8e2f7e02ffbc/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411111200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411111800",
+    "tanggal": "2024-11-11",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 1500-2500 meter dari puncak. ",
+     "lainnya": "Terekam tremor menerus dengan amplitudo 3.7 mm - 7.4 mm, dominan 3.7 mm",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411111800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya, barat dan barat laut. Suhu udara sekitar 20.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Low Frequency dengan amplitudo 47.3 mm dan lama gempa 29.0 detik. ",
+      "7 kali gempa Hembusan dengan amplitudo 18.5-47.3 mm dan lama gempa 30.0-53.0 detik. ",
+      "2 kali gempa Vulkanik Dalam dengan amplitudo 15.5-17.7 mm, S-P 1.4-2.2 detik dan lama gempa 15.0-18.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 22.2-37.0 mm dan lama gempa 32.0-104.0 detik. ",
+      "3 kali gempa Letusan/Erupsi dengan amplitudo 47.3 mm, dan lama gempa 191.0-1163.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411111800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/1f33ded8-dab9-48b4-bf51-79043acbf451/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-11 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/1f33ded8-dab9-48b4-bf51-79043acbf451/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411111800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411110600",
+    "tanggal": "2024-11-11",
+    "dibuat_oleh": "Anselmus Bobyson Lamanepa, A.Md.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 2000-2500 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411110600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 26.0-33.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "11 kali gempa Hembusan dengan amplitudo 7.4-29.6 mm dan lama gempa 28.0-94.0 detik. ",
+      "3 kali gempa Letusan/Erupsi dengan amplitudo 29.6-47.3 mm, dan lama gempa 314.0-4036.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 29.6 mm, S-P 40.8 detik dan lama gempa 78.0 detik. ",
+      "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 14.8 mm, S-P 2.2 detik dan lama gempa 20.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 3.7-7.4 mm, dominan 3.7 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411110600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/9848b95d-f282-4452-9de6-94c3d594dc5f/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-11 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/9848b95d-f282-4452-9de6-94c3d594dc5f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411110600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411110000",
+    "tanggal": "2024-11-11",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Irwan Ka Uman#Yohanes Kolli Sorywutun, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas sedang hingga tebal tinggi sekitar 500-1000 meter dari puncak. ",
+     "lainnya": "Terekam Tremor menerus dengan Amplitudo 3.7 - 7.4 dominan 4.7",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411110000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-33.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 14.8 mm, dan lama gempa 143.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 11.0-22.2 mm dan lama gempa 19.0-35.0 detik. ",
+      "10 kali gempa Hembusan dengan amplitudo 11.0-44.4 mm dan lama gempa 28.0-68.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 14.8 mm, S-P 6.4 detik dan lama gempa 23.0 detik. ",
+      "7 kali gempa Vulkanik Dalam dengan amplitudo 11.0-47.3 mm, S-P 0.9-1.9 detik dan lama gempa 10.0-21.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411110000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e4fe9005-191a-495d-b7d0-4876da9112be/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-11 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/e4fe9005-191a-495d-b7d0-4876da9112be/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411110000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411112400",
+    "tanggal": "2024-11-11",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 500-2500 meter dari puncak. ",
+     "lainnya": "Terekam tremor menerus dengan amplitudo 3.7 mm - 7.4 mm, dominan 3.7 mm",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411111800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya, barat dan barat laut. Suhu udara sekitar 20.0-33.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 14.8 mm, S-P 2.2 detik dan lama gempa 20.0 detik. ",
+      "50 kali gempa Hembusan dengan amplitudo 7.4-47.3 mm dan lama gempa 23.0-276.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 29.6 mm, S-P 40.8 detik dan lama gempa 78.0 detik. ",
+      "6 kali Harmonik dengan amplitudo 11.0-37.0 mm dan lama gempa 19.0-104.0 detik. ",
+      "12 kali gempa Letusan/Erupsi dengan amplitudo 14.8-47.3 mm, dan lama gempa 143.0-4036.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 14.8 mm, S-P 6.4 detik dan lama gempa 23.0 detik. ",
+      "9 kali gempa Vulkanik Dalam dengan amplitudo 11.0-47.3 mm, S-P 0.9-2.2 detik dan lama gempa 10.0-21.0 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 47.3 mm dan lama gempa 29.0 detik. ",
+      "2 kali gempa Tremor Menerus dengan amplitudo 3.7-7.4 mm, dominan 3.7 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411112400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/ebc74e4f-3ad8-4cc9-8089-94b42f939ffd/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-11 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/ebc74e4f-3ad8-4cc9-8089-94b42f939ffd/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411111800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411100600",
+    "tanggal": "2024-11-10",
+    "dibuat_oleh": "Nandra Widyawanto, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411100600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat. Suhu udara sekitar 25.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Tektonik Lokal dengan amplitudo 14.8-47.3 mm, S-P 3.6-3.8 detik dan lama gempa 23.0-28.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 4.4-47.3 mm dan lama gempa 35.0-195.0 detik. ",
+      "4 kali gempa Letusan/Erupsi dengan amplitudo 7.4-29.6 mm, dan lama gempa 578.0-1830.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 7.4-11.0 mm, dominan 7.4 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411100600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/0cecdd7b-3a90-4165-a429-519908c3f810/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-10 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/0cecdd7b-3a90-4165-a429-519908c3f810/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411100600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411100000",
+    "tanggal": "2024-11-10",
+    "dibuat_oleh": "Albertus Galih Prasida Kastawa, A.Md.#Yohanes Kolli Sorywutun, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dan coklat dengan intensitas tebal tinggi sekitar 1500-6000 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411100000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 23.0-27.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Low Frequency dengan amplitudo 47.3 mm dan lama gempa 26.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 47.3 mm, dominan 47.3 mm. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 47.3 mm, S-P 21.0 detik dan lama gempa 76.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411100000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/18e08225-4f3b-45c0-ade9-20fe97aa7069/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-10 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/18e08225-4f3b-45c0-ade9-20fe97aa7069/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411100000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411102400",
+    "tanggal": "2024-11-10",
+    "dibuat_oleh": "Albertus Galih Prasida Kastawa, A.Md.#Albertus Galih Prasida Kastawa, A.Md.#Emanuel Rofinus Bere, A.Md.Kom.#Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu, cokelat dan putih dengan intensitas tebal tinggi sekitar 1000-6000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411102400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya, barat, barat laut dan utara. Suhu udara sekitar 23.0-30.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 47.3 mm, S-P 21.0 detik dan lama gempa 76.0 detik. ",
+      "30 kali gempa Hembusan dengan amplitudo 4.4-47.3 mm dan lama gempa 20.0-712.0 detik. ",
+      "3 kali gempa Low Frequency dengan amplitudo 14.8-47.3 mm dan lama gempa 26.0-40.0 detik. ",
+      "2 kali gempa Tektonik Lokal dengan amplitudo 14.8-47.3 mm, S-P 3.6-3.8 detik dan lama gempa 23.0-28.0 detik. ",
+      "10 kali gempa Letusan/Erupsi dengan amplitudo 7.4-37.0 mm, dan lama gempa 72.0-1830.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 7.4 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411102400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/335cbdb8-142b-4a64-99a1-8f38876b24b2/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-10 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/335cbdb8-142b-4a64-99a1-8f38876b24b2/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411102400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411101800",
+    "tanggal": "2024-11-10",
+    "dibuat_oleh": "Albertus Galih Prasida Kastawa, A.Md.#Albertus Galih Prasida Kastawa, A.Md.#Emanuel Rofinus Bere, A.Md.Kom.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 1000-1300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411101800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "19 kali gempa Hembusan dengan amplitudo 14.8-40.7 mm dan lama gempa 20.0-712.0 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 14.8 mm dan lama gempa 37.0 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 37.0 mm, dan lama gempa  detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411101800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/7043006f-e217-4675-980b-0005b616ad95/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-10 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/7043006f-e217-4675-980b-0005b616ad95/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411101800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411101200",
+    "tanggal": "2024-11-10",
+    "dibuat_oleh": "Anselmus Bobyson Lamanepa, A.Md.#Fransiskus Xaverius Masan#Albertus Galih Prasida Kastawa, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 1000-1500 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411101200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah utara dan barat laut. Suhu udara sekitar 26.0-30.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "5 kali gempa Letusan/Erupsi dengan amplitudo 7.4-22.2 mm, dan lama gempa 72.0-214.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 7.4-14.8 mm, dominan 7.4 mm. ",
+      "1 kali gempa Low Frequency dengan amplitudo 37.0 mm dan lama gempa 40.0 detik. ",
+      "8 kali gempa Hembusan dengan amplitudo 7.4-29.6 mm dan lama gempa 28.0-75.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411101200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/79bd8453-2c69-45a0-9ce5-7d5f3a916ccc/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-10 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/79bd8453-2c69-45a0-9ce5-7d5f3a916ccc/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411101200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411091200",
+    "tanggal": "2024-11-09",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Albertus Galih Prasida Kastawa, A.Md.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 1500-2000 meter dari puncak. ",
+     "lainnya": "Tremor letusan dengan Amplitudo 10.5-14.8",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411091200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 25.0-31.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 7.4 mm dan lama gempa 34.0 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 34.0 mm dan lama gempa 16.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 44.4 mm, S-P 1.4 detik dan lama gempa 9.0 detik. ",
+      "4 kali gempa Letusan/Erupsi dengan amplitudo 10.5-44.0 mm, dan lama gempa 372.0-1653.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411091200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3fe2a09a-6776-4169-9246-6a65058900d5/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-09 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/3fe2a09a-6776-4169-9246-6a65058900d5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411091200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411090600",
+    "tanggal": "2024-11-09",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 1000-6000 meter dari puncak. ",
+     "lainnya": "Hujan kerikil dan pasir di pos pga. dan sekitarnya",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411090600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 25.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 52.0 detik. ",
+      "3 kali gempa Letusan/Erupsi dengan amplitudo 29.6-47.3 mm, dan lama gempa 106.0-2256.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 11.0 mm dan lama gempa 12.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 14.8 mm, S-P 16.8 detik dan lama gempa 40.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 3.7-7.4 mm, dominan 3.7 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 29.6 mm, S-P 4.9 detik dan lama gempa 38.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606.\n"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411090600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/82912246-9d8f-407b-b73c-1a24eaff65bf/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-09 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/82912246-9d8f-407b-b73c-1a24eaff65bf/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411090600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411090000",
+    "tanggal": "2024-11-09",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 9000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411090000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat daya. Suhu udara sekitar 24.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 47.3 mm, dan lama gempa 2554.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 14.8 mm dan lama gempa 76.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 10.5 mm, S-P 27.1 detik dan lama gempa 89.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411090000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/8a2788de-08b3-4943-acde-4889dc4e02cd/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-09 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/8a2788de-08b3-4943-acde-4889dc4e02cd/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411090000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411092400",
+    "tanggal": "2024-11-09",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Albertus Galih Prasida Kastawa, A.Md.#Anselmus Bobyson Lamanepa, A.Md.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu, putih dan cokelat dengan intensitas tebal hingga sedang tinggi sekitar 1000-9000 meter dari puncak. ",
+     "lainnya": "Tremor Letusan Menerus",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411091800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 24.0-31.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Lokal dengan amplitudo 29.6 mm, S-P 4.9 detik dan lama gempa 38.0 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 34.0 mm dan lama gempa 16.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 44.4 mm, S-P 1.4 detik dan lama gempa 9.0 detik. ",
+      "3 kali gempa Tremor Menerus dengan amplitudo 1.4-47.3 mm, dominan 47.3 mm. ",
+      "8 kali gempa Letusan/Erupsi dengan amplitudo 10.5-47.3 mm, dan lama gempa 106.0-2554.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 7.4 mm dan lama gempa 34.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 11.0 mm dan lama gempa 12.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 10.5-14.8 mm, S-P 16.8-27.1 detik dan lama gempa 40.0-89.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 7.4-14.8 mm dan lama gempa 52.0-76.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411092400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/bb5e7244-53da-4792-9f04-6461017fd20c/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-09 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/bb5e7244-53da-4792-9f04-6461017fd20c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411091800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411091800",
+    "tanggal": "2024-11-09",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Albertus Galih Prasida Kastawa, A.Md.#Anselmus Bobyson Lamanepa, A.Md.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna coklat dengan intensitas tebal tinggi sekitar 4000-6000 meter dari puncak. ",
+     "lainnya": "Tremor Letusan Menerus",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411091800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 25.0-31.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 47.3 mm, dominan 47.3 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 9 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411091800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/cef6f1a2-753c-4632-b75f-c088a0d7f9c5/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-09 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/cef6f1a2-753c-4632-b75f-c088a0d7f9c5/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411091800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411082400",
+    "tanggal": "2024-11-08",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Fransiskus Xaverius Masan#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 500-8000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411082400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara, barat laut, barat dan barat daya. Suhu udara sekitar 23.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Vulkanik Dalam dengan amplitudo 7.4-11.8 mm, S-P 0.9-1.9 detik dan lama gempa 9.0-13.0 detik. ",
+      "3 kali gempa Tektonik Lokal dengan amplitudo 11.0-47.3 mm, S-P 5.0-6.5 detik dan lama gempa 20.0-44.0 detik. ",
+      "3 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "7 kali gempa Hembusan dengan amplitudo 3.7-37.0 mm dan lama gempa 27.0-87.0 detik. ",
+      "9 kali gempa Letusan/Erupsi dengan amplitudo 7.4-47.3 mm, dan lama gempa 59.0-3156.0 detik. ",
+      "3 kali gempa Vulkanik Dangkal dengan amplitudo 5.3-47.3 mm dan lama gempa 11.0-20.0 detik. ",
+      "6 kali Harmonik dengan amplitudo 5.9-14.8 mm dan lama gempa 17.0-147.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411082400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/087b9b32-d654-4b10-ae7a-1878c3ae2864/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-08 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/087b9b32-d654-4b10-ae7a-1878c3ae2864/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411082400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411080600",
+    "tanggal": "2024-11-08",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 800-2500 meter dari puncak. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411080600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 24.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 3.7-7.4 mm, dominan 3.7 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 11.0 mm, S-P 5.0 detik dan lama gempa 20.0 detik. ",
+      "3 kali gempa Letusan/Erupsi dengan amplitudo 11.0-14.8 mm, dan lama gempa 59.0-977.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 51.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1.Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411080600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/095731aa-c79d-44db-89e2-dac41648106d/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-08 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/095731aa-c79d-44db-89e2-dac41648106d/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411080600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411080000",
+    "tanggal": "2024-11-08",
+    "dibuat_oleh": "Anselmus Bobyson Lamanepa, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 500-5000 meter dari puncak. ",
+     "lainnya": "Erupsi disertai awan panas ke arah utara-timur laut sejauh 4000 meter dari pusat erupsi.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411080000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah utara dan barat laut. Suhu udara sekitar 23.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Hembusan dengan amplitudo 7.4-19.2 mm dan lama gempa 52.0-87.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 14.8 mm, S-P 6.5 detik dan lama gempa 25.0 detik. ",
+      "5 kali Harmonik dengan amplitudo 5.9-10.5 mm dan lama gempa 17.0-147.0 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 47.3 mm, dan lama gempa 1770.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411080000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/488df4c1-233d-4a34-b725-16d81048c9fb/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-08 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/488df4c1-233d-4a34-b725-16d81048c9fb/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411080000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411081200",
+    "tanggal": "2024-11-08",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 2500-8000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411081200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat daya. Suhu udara sekitar 28.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 14.8 mm dan lama gempa 44.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "3 kali gempa Vulkanik Dangkal dengan amplitudo 5.3-47.3 mm dan lama gempa 11.0-20.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 3.7-37.0 mm dan lama gempa 27.0-55.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 11.8 mm, S-P 0.9 detik dan lama gempa 13.0 detik. ",
+      "4 kali gempa Letusan/Erupsi dengan amplitudo 14.8-47.3 mm, dan lama gempa 120.0-3156.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411081200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/8ccb0898-91da-4651-b9f4-374024cbc5ab/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-08 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/8ccb0898-91da-4651-b9f4-374024cbc5ab/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411081200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411081800",
+    "tanggal": "2024-11-08",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 700 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411081800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 7.4 mm, S-P 1.9 detik dan lama gempa 9.0 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 7.4 mm, dan lama gempa 493.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 47.3 mm, S-P tidak teramati dan lama gempa 44.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411081800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/97b7ff76-1217-4cad-a57a-c7a2e6bc3d72/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-08 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/97b7ff76-1217-4cad-a57a-c7a2e6bc3d72/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411081800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411071800",
+    "tanggal": "2024-11-07",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Anselmus Bobyson Lamanepa, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 200-500 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411071800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 26.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 47.3 mm, S-P 1.7 detik dan lama gempa 23.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 14.8 mm, S-P 7.5 detik dan lama gempa 24.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 7.4-14.8 mm dan lama gempa 43.0-45.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 2.9-7.4 mm, dominan 7.4 mm. ",
+      "5 kali Harmonik dengan amplitudo 5.9-10.3 mm dan lama gempa 24.0-46.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411071800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/146d0062-ec22-421c-9d7b-b494ef7ab2e7/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-07 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/146d0062-ec22-421c-9d7b-b494ef7ab2e7/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411071800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411070000",
+    "tanggal": "2024-11-07",
+    "dibuat_oleh": "Nandra Widyawanto, A.Md.#Nandra Widyawanto, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 300-1000 meter dari puncak. ",
+     "lainnya": "Erupsi menerus terekam dan teramati dari pukul 05.09 WITA hingga laporan ini dibuat.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411070000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali Harmonik dengan amplitudo 10.3-19.2 mm dan lama gempa 16.0-32.0 detik. ",
+      "4 kali gempa Letusan/Erupsi dengan amplitudo 10.5-27.3 mm, dan lama gempa 80.0-1179.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 14.8-20.7 mm dan lama gempa 20.0-29.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 2.2-17.7 mm, dominan 3.7 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411070000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/2d9b8d61-ad9f-4794-afed-6ecddf914e66/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-07 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/2d9b8d61-ad9f-4794-afed-6ecddf914e66/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411070000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411071200",
+    "tanggal": "2024-11-07",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tipis hingga sedang tinggi sekitar 100-300 meter dari puncak. ",
+     "lainnya": "Tremor menerus dengan Amplitudo 3.7 mm - 7.4 mm",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411071200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali gempa Hembusan dengan amplitudo 10.5-41.4 mm dan lama gempa 53.0-79.0 detik. ",
+      "2 kali gempa Vulkanik Dalam dengan amplitudo 9.6-22.2 mm, S-P 1.2-1.5 detik dan lama gempa 13.0-16.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 10.5-22.2 mm dan lama gempa 12.0-35.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411071200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/59771ca2-efa4-4971-83de-bf133eafd658/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-07 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/59771ca2-efa4-4971-83de-bf133eafd658/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411071200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411072400",
+    "tanggal": "2024-11-07",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Anselmus Bobyson Lamanepa, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna kelabu, cokelat dan putih dengan intensitas tebal, tipis hingga sedang tinggi sekitar 100-8000 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411071800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "11 kali gempa Letusan/Erupsi dengan amplitudo 10.5-47.3 mm, dan lama gempa 80.0-1179.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 14.8 mm, S-P 7.5 detik dan lama gempa 24.0 detik. ",
+      "17 kali Harmonik dengan amplitudo 5.9-28.1 mm dan lama gempa 12.0-46.0 detik. ",
+      "12 kali gempa Hembusan dengan amplitudo 7.4-41.4 mm dan lama gempa 20.0-79.0 detik. ",
+      "9 kali gempa Vulkanik Dalam dengan amplitudo 9.6-47.3 mm, S-P 1.0-1.7 detik dan lama gempa 10.0-23.0 detik. ",
+      "2 kali gempa Tremor Menerus dengan amplitudo 2.2-17.7 mm, dominan 7.4 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki, serta sektoral 8 km pada arah Barat Daya - Barat Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411072400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/699b60cf-c8aa-44a2-bc64-e87dd0db644a/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-07 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/699b60cf-c8aa-44a2-bc64-e87dd0db644a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411071800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411070600",
+    "tanggal": "2024-11-07",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Yohanes Kolli Sorywutun, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna coklat dengan intensitas tebal tinggi sekitar 500-8000 meter dari puncak. ",
+     "lainnya": "1. Terjadi awan panas guguran sejauh lk. 3000 meter dari pusat erupsi\n2. Terjadi tremor letusan menerus dari pukul 10.40.47 - 11.54.51 dengan amplitudo 47.3",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411070600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 26.0-32.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Hembusan dengan amplitudo 25.9-29.6 mm dan lama gempa 24.0-38.0 detik. ",
+      "7 kali gempa Letusan/Erupsi dengan amplitudo 21.4-47.3 mm, dan lama gempa 88.0-1179.0 detik. ",
+      "5 kali Harmonik dengan amplitudo 14.8-28.1 mm dan lama gempa 13.0-26.0 detik. ",
+      "6 kali gempa Vulkanik Dalam dengan amplitudo 17.7-40.7 mm, S-P 1.0-1.5 detik dan lama gempa 10.0-15.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411070600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d3b3c5de-6325-4e4f-8cab-4303deb9a411/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-07 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/d3b3c5de-6325-4e4f-8cab-4303deb9a411/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411070600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411061200",
+    "tanggal": "2024-11-06",
+    "dibuat_oleh": "Nandra Widyawanto, A.Md.#Emanuel Rofinus Bere, A.Md.Kom.#Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 300-500 meter dari puncak. ",
+     "lainnya": "Nihil.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411061200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 28.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Lokal dengan amplitudo 10.5 mm, S-P 9.4 detik dan lama gempa 31.0 detik. ",
+      "2 kali gempa Letusan/Erupsi dengan amplitudo 14.0-14.8 mm, dan lama gempa 152.0-522.0 detik. ",
+      "8 kali Harmonik dengan amplitudo 8.8-13.3 mm dan lama gempa 12.0-139.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 47.3 mm, S-P 15.6 detik dan lama gempa 71.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-10.5 mm, dominan 3.5 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411061200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/13d080dc-29b9-41a3-9f65-c019baaaaacd/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-06 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/13d080dc-29b9-41a3-9f65-c019baaaaacd/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411061200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411060000",
+    "tanggal": "2024-11-06",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Fransiskus Xaverius Masan#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Asap kawah tidak teramati. ",
+     "lainnya": "Tremor menerus dengan amplitudo : 2.2 mm - 7.4 mm, dominan 3.7 mm",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411060000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya dan barat. Suhu udara sekitar 25.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "7 kali Harmonik dengan amplitudo 7.4-14.8 mm dan lama gempa 8.0-39.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 14.8 mm, S-P 22.2 detik dan lama gempa 61.0 detik. ",
+      "4 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.9-1.2 detik dan lama gempa 11.0-16.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411060000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/60e8dc71-8208-4a17-8ce9-1aa7209b6a6d/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-06 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/60e8dc71-8208-4a17-8ce9-1aa7209b6a6d/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411060000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411060600",
+    "tanggal": "2024-11-06",
+    "dibuat_oleh": "Nandra Widyawanto, A.Md.#Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas sedang hingga tebal tinggi sekitar 200-300 meter dari puncak. ",
+     "lainnya": "Nihil.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411060600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 29.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 2.9 mm. ",
+      "2 kali gempa Hembusan dengan amplitudo 29.6-37.0 mm dan lama gempa 16.0-23.0 detik. ",
+      "4 kali Harmonik dengan amplitudo 7.4-14.8 mm dan lama gempa 25.0-44.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411060600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/b7e63d58-467d-46c7-8053-6401bffa0152/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-06 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/b7e63d58-467d-46c7-8053-6401bffa0152/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411060600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411061800",
+    "tanggal": "2024-11-06",
+    "dibuat_oleh": "Irwan Ka Uman#Nandra Widyawanto, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411061800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-28.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "5 kali gempa Letusan/Erupsi dengan amplitudo 22.2-44.4 mm, dan lama gempa 112.0-1098.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 4.8-22.2 mm dan lama gempa 15.0-21.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-14.8 mm, dominan 3.7 mm. ",
+      "2 kali gempa Vulkanik Dalam dengan amplitudo 22.2-44.4 mm, S-P 1.1-2.1 detik dan lama gempa 15.0-16.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411061800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d24eeefc-19d2-4d8c-be44-ad4602ba9a2e/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-06 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/d24eeefc-19d2-4d8c-be44-ad4602ba9a2e/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411061800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411062400",
+    "tanggal": "2024-11-06",
+    "dibuat_oleh": "Irwan Ka Uman#Nandra Widyawanto, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 200-500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411062400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya dan barat. Suhu udara sekitar 25.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Tremor Menerus dengan amplitudo 1.4-14.8 mm, dominan 3.7 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 10.5 mm, S-P 9.4 detik dan lama gempa 31.0 detik. ",
+      "22 kali Harmonik dengan amplitudo 4.8-22.2 mm dan lama gempa 8.0-139.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 29.6-37.0 mm dan lama gempa 16.0-23.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 14.8-47.3 mm, S-P 15.6-22.2 detik dan lama gempa 61.0-71.0 detik. ",
+      "6 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.9-2.1 detik dan lama gempa 11.0-16.0 detik. ",
+      "7 kali gempa Letusan/Erupsi dengan amplitudo 14.0-44.4 mm, dan lama gempa 112.0-1098.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411062400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d45d88da-8b2b-4ba7-8557-8c70f00fa3f9/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-06 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/d45d88da-8b2b-4ba7-8557-8c70f00fa3f9/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411062400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411051800",
+    "tanggal": "2024-11-05",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 50-100 meter dari puncak. ",
+     "lainnya": "Tremor Menerus dengan Amplitudo :  2.2 mm - 7.4 mm, dominan 3.7 mm",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411051800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-30.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 7.4 mm, S-P 12.7 detik dan lama gempa 33.0 detik. ",
+      "7 kali Harmonik dengan amplitudo 9.6-14.8 mm dan lama gempa 8.0-50.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 56.0-67.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 19.9 mm dan lama gempa 10.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411051800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/0bff0ef8-c341-49ab-b93b-ac34802fe9e6/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-05 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/0bff0ef8-c341-49ab-b93b-ac34802fe9e6/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411051800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411051200",
+    "tanggal": "2024-11-05",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Emanuel Rofinus Bere, A.Md.Kom.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 300-1000 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411051200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya dan barat laut. Suhu udara sekitar 27.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 47.3 mm dan lama gempa 34.0 detik. ",
+      "2 kali Harmonik dengan amplitudo 14.8-25.9 mm dan lama gempa 19.0-29.0 detik. ",
+      "3 kali gempa Letusan/Erupsi dengan amplitudo 8.8-14.8 mm, dan lama gempa 70.0-1672.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "3 kali gempa Hembusan dengan amplitudo 10.5-14.8 mm dan lama gempa 23.0-125.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411051200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/474f0f34-0308-47e4-b933-ea093cfbf009/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-05 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/474f0f34-0308-47e4-b933-ea093cfbf009/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411051200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411050000",
+    "tanggal": "2024-11-05",
+    "dibuat_oleh": "Anselmus Bobyson Lamanepa, A.Md.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas sedang hingga tebal tinggi sekitar 100-200 meter dari puncak. ",
+     "lainnya": "Hujan Gerimis di Pos PGA",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411050000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 23.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 23.0 detik. ",
+      "9 kali Harmonik dengan amplitudo 3.7-10.5 mm dan lama gempa 12.0-44.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411050000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/4fd69385-2928-41ad-ac99-20d528adfbc9/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-05 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/4fd69385-2928-41ad-ac99-20d528adfbc9/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411050000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411052400",
+    "tanggal": "2024-11-05",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.#Fransiskus Xaverius Masan",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang, tebal hingga tipis tinggi sekitar 50-1000 meter dari puncak. ",
+     "lainnya": "Tremor Menerus dengan Amplitudo :  2.2 mm - 7.4 mm, dominan 3.7 mm",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411051800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya, barat dan barat laut. Suhu udara sekitar 23.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "25 kali Harmonik dengan amplitudo 3.7-25.9 mm dan lama gempa 8.0-130.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 7.4-47.3 mm, S-P 10.3-12.7 detik dan lama gempa 33.0-41.0 detik. ",
+      "4 kali gempa Vulkanik Dangkal dengan amplitudo 10.5-47.3 mm dan lama gempa 8.0-34.0 detik. ",
+      "3 kali gempa Letusan/Erupsi dengan amplitudo 8.8-14.8 mm, dan lama gempa 70.0-1672.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-7.4 mm, dominan 3.7 mm. ",
+      "7 kali gempa Hembusan dengan amplitudo 7.4-14.8 mm dan lama gempa 23.0-125.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411052400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/af1abbe9-eeae-4c13-8c82-b6457746b55f/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-05 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/af1abbe9-eeae-4c13-8c82-b6457746b55f/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411051800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411050600",
+    "tanggal": "2024-11-05",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas tipis, sedang hingga tebal tinggi sekitar 100-200 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411050600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Vulkanik Dangkal dengan amplitudo 10.5-14.8 mm dan lama gempa 8.0-14.0 detik. ",
+      "7 kali Harmonik dengan amplitudo 7.4-10.5 mm dan lama gempa 14.0-130.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 47.3 mm, S-P 10.3 detik dan lama gempa 41.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 37.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411050600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/f8875c78-2b6b-42fc-943e-b3ef99cdac81/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-05 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/f8875c78-2b6b-42fc-943e-b3ef99cdac81/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411050600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411041800",
+    "tanggal": "2024-11-04",
+    "dibuat_oleh": "Anselmus Bobyson Lamanepa, A.Md.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas sedang hingga tebal tinggi sekitar 300 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411041800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-30.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "8 kali Harmonik dengan amplitudo 3.7-14.8 mm dan lama gempa 10.0-38.0 detik. ",
+      "8 kali gempa Hembusan dengan amplitudo 3.7-14.8 mm dan lama gempa 26.0-37.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 27.3 mm, S-P 9.0 detik dan lama gempa 23.0 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 14.8 mm, dan lama gempa 105.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-4.4 mm, dominan 2.9 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411041800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/31dbc6e7-f18a-4ee0-80a3-432063b70887/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-04 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/31dbc6e7-f18a-4ee0-80a3-432063b70887/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411041800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411042400",
+    "tanggal": "2024-11-04",
+    "dibuat_oleh": "Anselmus Bobyson Lamanepa, A.Md.#Irwan Ka Uman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dan putih dengan intensitas tipis, sedang hingga tebal tinggi sekitar 100-300 meter dari puncak. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411041800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga cerah, angin lemah ke arah barat daya. Suhu udara sekitar 23.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Low Frequency dengan amplitudo 37.0-44.4 mm dan lama gempa 47.0-51.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 14.8-47.3 mm, S-P 13.9 detik dan lama gempa 59.0-70.0 detik. ",
+      "3 kali gempa Vulkanik Dangkal dengan amplitudo 4.4-10.5 mm dan lama gempa 10.0-11.0 detik. ",
+      "10 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.7-2.4 detik dan lama gempa 7.0-14.0 detik. ",
+      "5 kali gempa Letusan/Erupsi dengan amplitudo 10.5-18.5 mm, dan lama gempa 79.0-386.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 27.3 mm, S-P 9.0 detik dan lama gempa 23.0 detik. ",
+      "9 kali Harmonik dengan amplitudo 3.7-14.8 mm dan lama gempa 10.0-38.0 detik. ",
+      "14 kali gempa Hembusan dengan amplitudo 3.7-14.8 mm dan lama gempa 16.0-37.0 detik. ",
+      "3 kali gempa Tremor Menerus dengan amplitudo 1.4-14.8 mm, dominan 7.4 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411042400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/65b98d60-9ca8-48c6-ae64-82c72a9bc09a/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/65b98d60-9ca8-48c6-ae64-82c72a9bc09a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411041800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411041200",
+    "tanggal": "2024-11-04",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas sedang hingga tebal tinggi sekitar 200-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411041200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 27.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 7.4 mm dan lama gempa 13.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 5.9-7.4 mm dan lama gempa 22.0-26.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.4-4.4 mm, dominan 2.9 mm. ",
+      "3 kali gempa Vulkanik Dalam dengan amplitudo 7.4-14.8 mm, S-P 0.9-2.4 detik dan lama gempa 10.0-12.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 14.8 mm, S-P 13.9 detik dan lama gempa 70.0 detik. ",
+      "2 kali gempa Vulkanik Dangkal dengan amplitudo 4.4-10.5 mm dan lama gempa 10.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411041200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/74bbddb4-5020-4a8b-baf4-5fedb87a561d/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-04 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/74bbddb4-5020-4a8b-baf4-5fedb87a561d/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411041200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411040600",
+    "tanggal": "2024-11-04",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 100-200 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411040600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 26.0-34.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 47.3 mm, S-P 13.9 detik dan lama gempa 59.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 10.5 mm dan lama gempa 11.0 detik. ",
+      "2 kali gempa Vulkanik Dalam dengan amplitudo 10.5 mm, S-P 2.1 detik dan lama gempa 12.0-14.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 4.4-14.8 mm dan lama gempa 16.0-24.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411040600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/82d8887c-52e7-47da-ba8b-99e8bfc6d929/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-04 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/82d8887c-52e7-47da-ba8b-99e8bfc6d929/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411040600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411040000",
+    "tanggal": "2024-11-04",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.#Emanuel Rofinus Bere, A.Md.Kom.#Emanuel Rofinus Bere, A.Md.Kom.#Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dengan intensitas tipis hingga sedang tinggi sekitar 100-300 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411040000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah barat daya. Suhu udara sekitar 23.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "2 kali gempa Low Frequency dengan amplitudo 37.0-44.4 mm dan lama gempa 47.0-51.0 detik. ",
+      "5 kali gempa Vulkanik Dalam dengan amplitudo 47.3 mm, S-P 0.7-0.9 detik dan lama gempa 7.0-12.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 7.4-14.8 mm, dominan 7.4 mm. ",
+      "4 kali gempa Letusan/Erupsi dengan amplitudo 10.5-18.5 mm, dan lama gempa 79.0-386.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411040000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/b7b4840e-d731-4a4d-90c1-87a98980f4e1/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-04 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/b7b4840e-d731-4a4d-90c1-87a98980f4e1/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411040000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411032400",
+    "tanggal": "2024-11-03",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 50-75 meter dari puncak. ",
+     "lainnya": "Peningkatan kegempaan vulkanik ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411031800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya dan barat laut. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "41 kali gempa Vulkanik Dangkal dengan amplitudo 5.9-47.3 mm dan lama gempa 8.0-17.0 detik. ",
+      "124 kali gempa Vulkanik Dalam dengan amplitudo 5.9-47.3 mm, S-P 0.8-3.5 detik dan lama gempa 9.0-21.0 detik. ",
+      "14 kali gempa Tektonik Lokal dengan amplitudo 3.7-47.3 mm, S-P 4.0-9.5 detik dan lama gempa 20.0-34.0 detik. ",
+      "6 kali Harmonik dengan amplitudo 5.9-19.9 mm dan lama gempa 16.0-93.0 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 47.3 mm, dan lama gempa 1450.0 detik. ",
+      "5 kali gempa Hembusan dengan amplitudo 7.4-14.8 mm dan lama gempa 21.0-50.0 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 7.4-33.0 mm, S-P 14.0-58.0 detik dan lama gempa 44.0-163.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 7 km pada arah Utara-Timur Laut dan 7 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411032400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/12b69a38-9cf0-4f28-8212-ce8ba62850a7/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-03 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/12b69a38-9cf0-4f28-8212-ce8ba62850a7/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411031800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 4,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411031800",
+    "tanggal": "2024-11-03",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Peningkatan kegempaan vulkanik ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411031800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca mendung hingga hujan, angin lemah ke arah barat laut. Suhu udara sekitar 20.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 19.9 mm dan lama gempa 20.0 detik. ",
+      "32 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.8-2.4 detik dan lama gempa 10.0-21.0 detik. ",
+      "4 kali gempa Tektonik Lokal dengan amplitudo 14.8-47.3 mm, S-P 4.0-4.9 detik dan lama gempa 26.0-34.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 7.4-10.3 mm dan lama gempa 32.0-40.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 37.0 mm dan lama gempa 17.0 detik. ",
+      "1 kali gempa Letusan/Erupsi dengan amplitudo 47.3 mm, dan lama gempa 1450.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 7 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 7 km pada arah Utara-Timur Laut dan 7 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411031800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/1490d1f9-6074-474f-83a6-f9bbc19c7fff/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-03 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/1490d1f9-6074-474f-83a6-f9bbc19c7fff/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411031800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411031200",
+    "tanggal": "2024-11-03",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Gempa Vulkanik Dalam masih Tinggi",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411031200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat laut. Suhu udara sekitar 24.0-27.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 10.3 mm dan lama gempa 16.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 11.8-33.0 mm, S-P 15.6-58.0 detik dan lama gempa 44.0-163.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 50.0 detik. ",
+      "37 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.8-3.5 detik dan lama gempa 10.0-21.0 detik. ",
+      "4 kali gempa Tektonik Lokal dengan amplitudo 8.8-34.7 mm, S-P 4.0-7.1 detik dan lama gempa 20.0-34.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 22.0 mm dan lama gempa 12.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411031200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/90298b87-6737-42a9-b73f-db68ad99c3c1/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-03 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/90298b87-6737-42a9-b73f-db68ad99c3c1/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411031200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411030000",
+    "tanggal": "2024-11-03",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 50-75 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411030000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya. Suhu udara sekitar 23.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali Harmonik dengan amplitudo 5.9-11.0 mm dan lama gempa 25.0-93.0 detik. ",
+      "2 kali gempa Tektonik Lokal dengan amplitudo 3.7-44.4 mm, S-P 4.7-9.5 detik dan lama gempa 23.0-27.0 detik. ",
+      "34 kali gempa Vulkanik Dangkal dengan amplitudo 5.9-47.3 mm dan lama gempa 8.0-16.0 detik. ",
+      "11 kali gempa Vulkanik Dalam dengan amplitudo 5.9-44.4 mm, S-P 1.0-2.8 detik dan lama gempa 9.0-16.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411030000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/952327e6-06de-4d9c-9984-5a42d64580d2/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-03 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/952327e6-06de-4d9c-9984-5a42d64580d2/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411030000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411030600",
+    "tanggal": "2024-11-03",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Peningkatan kegempaan vulkanik  yang cukup siginifikan",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411030600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat laut. Suhu udara sekitar 24.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 7.4 mm, S-P 14.0 detik dan lama gempa 64.0 detik. ",
+      "5 kali gempa Vulkanik Dangkal dengan amplitudo 7.4-44.0 mm dan lama gempa 9.0-15.0 detik. ",
+      "4 kali gempa Tektonik Lokal dengan amplitudo 8.8-29.6 mm, S-P 4.0-9.0 detik dan lama gempa 20.0-28.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 7.4-14.8 mm dan lama gempa 21.0-25.0 detik. ",
+      "44 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.8-2.7 detik dan lama gempa 11.0-20.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411030600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c91bb424-f09f-4185-bcb9-420b85d63b0c/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-03 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/c91bb424-f09f-4185-bcb9-420b85d63b0c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411030600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411021800",
+    "tanggal": "2024-11-02",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411021800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya dan barat. Suhu udara sekitar 23.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "8 kali gempa Vulkanik Dangkal dengan amplitudo 7.4-47.3 mm dan lama gempa 10.0-13.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 4.4-7.4 mm, S-P 10.5-40.2 detik dan lama gempa 40.0-99.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 2.9 mm dan lama gempa 145.0 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 7.4 mm dan lama gempa 30.0 detik. ",
+      "43 kali gempa Vulkanik Dalam dengan amplitudo 4.4-47.3 mm, S-P 0.7-2.2 detik dan lama gempa 8.0-17.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411021800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/30b503c4-445f-4efd-a889-eaf27bc2653a/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-02 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/30b503c4-445f-4efd-a889-eaf27bc2653a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411021800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411022400",
+    "tanggal": "2024-11-02",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 50-500 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411021800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya dan barat. Suhu udara sekitar 20.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "6 kali gempa Low Frequency dengan amplitudo 2.9-22.2 mm dan lama gempa 15.0-43.0 detik. ",
+      "8 kali Harmonik dengan amplitudo 2.9-10.5 mm dan lama gempa 11.0-506.0 detik. ",
+      "1 kali gempa Getaran Banjir dengan amplitudo 10.5 mm dan lama gempa 1308.0 detik. ",
+      "6 kali gempa Tektonik Lokal dengan amplitudo 5.9-47.3 mm, S-P 4.2-7.6 detik dan lama gempa 18.0-34.0 detik. ",
+      "13 kali gempa Tektonik Jauh dengan amplitudo 2.9-22.2 mm, S-P 10.0-94.0 detik dan lama gempa 40.0-133.0 detik. ",
+      "34 kali gempa Vulkanik Dangkal dengan amplitudo 2.2-47.3 mm dan lama gempa 8.0-17.0 detik. ",
+      "70 kali gempa Vulkanik Dalam dengan amplitudo 4.4-47.3 mm, S-P 0.7-2.7 detik dan lama gempa 8.0-18.0 detik. ",
+      "2 kali gempa Hembusan dengan amplitudo 3.7-7.4 mm dan lama gempa 56.0-61.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411022400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/4e9e5185-592a-47d5-8d22-a33c7979b8cc/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-02 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/4e9e5185-592a-47d5-8d22-a33c7979b8cc/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411021800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411020600",
+    "tanggal": "2024-11-02",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411020600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat daya. Suhu udara sekitar 22.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Getaran Banjir dengan amplitudo 10.5 mm dan lama gempa 1308.0 detik. ",
+      "4 kali gempa Low Frequency dengan amplitudo 2.9-22.2 mm dan lama gempa 33.0-43.0 detik. ",
+      "5 kali gempa Tektonik Jauh dengan amplitudo 2.9-10.5 mm, S-P 10.0-17.0 detik dan lama gempa 43.0-133.0 detik. ",
+      "3 kali gempa Tektonik Lokal dengan amplitudo 5.9-7.4 mm, S-P 5.2-5.3 detik dan lama gempa 21.0-32.0 detik. ",
+      "6 kali Harmonik dengan amplitudo 2.9-10.5 mm dan lama gempa 11.0-506.0 detik. ",
+      "4 kali gempa Vulkanik Dalam dengan amplitudo 5.9-29.6 mm, S-P 0.8-2.4 detik dan lama gempa 10.0-17.0 detik. ",
+      "3 kali gempa Vulkanik Dangkal dengan amplitudo 2.2-10.5 mm dan lama gempa 8.0-16.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411020600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c43879d6-a5d9-4198-b639-4af5baa6b29d/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-02 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/c43879d6-a5d9-4198-b639-4af5baa6b29d/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411020600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411020000",
+    "tanggal": "2024-11-02",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 100-500 meter dari puncak. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411020000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 20.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "17 kali gempa Vulkanik Dalam dengan amplitudo 4.4-44.4 mm, S-P 0.8-2.7 detik dan lama gempa 11.0-18.0 detik. ",
+      "4 kali gempa Tektonik Jauh dengan amplitudo 2.9-14.8 mm, S-P 10.6-94.0 detik dan lama gempa 51.0-122.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 4.4 mm dan lama gempa 9.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 3.7 mm dan lama gempa 56.0 detik. ",
+      "2 kali gempa Tektonik Lokal dengan amplitudo 5.9-47.3 mm, S-P 4.2-4.4 detik dan lama gempa 18.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan\nG. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur atauPusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411020000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e32e8289-df9f-43d7-b545-8f360633d31e/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-02 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/e32e8289-df9f-43d7-b545-8f360633d31e/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411020000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411021200",
+    "tanggal": "2024-11-02",
+    "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 50-75 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411021200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat daya. Suhu udara sekitar 27.0-29.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Lokal dengan amplitudo 47.3 mm, S-P 7.6 detik dan lama gempa 34.0 detik. ",
+      "6 kali gempa Vulkanik Dalam dengan amplitudo 14.8-40.7 mm, S-P 1.0-1.7 detik dan lama gempa 11.0-16.0 detik. ",
+      "22 kali gempa Vulkanik Dangkal dengan amplitudo 3.7-44.4 mm dan lama gempa 8.0-17.0 detik. ",
+      "1 kali gempa Low Frequency dengan amplitudo 14.8 mm dan lama gempa 15.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 7.4-22.2 mm, S-P 12.1 detik dan lama gempa 42.0-105.0 detik. ",
+      "1 kali Harmonik dengan amplitudo 7.4 mm dan lama gempa 16.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 61.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3.5 Km dari pusat erupsi G. Lewotobi Laki-laki serta sektoral 4 km pada arah Utara-Timur Laut dan 5 Km pada sektor Timur Laut.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yan tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-Laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-Laki jika terjadi hujan dengan intensitas tinggi.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411021200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/fc4fb912-84e9-45da-b56b-078a12abc129/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-02 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/fc4fb912-84e9-45da-b56b-078a12abc129/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411021200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411010000",
+    "tanggal": "2024-11-01",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna kelabu dengan intensitas tebal tinggi sekitar 600-2000 meter dari puncak. ",
+     "lainnya": "NIHIL ",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411010000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat daya dan barat. Suhu udara sekitar 20.0-22.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali Harmonik dengan amplitudo 3.7 mm dan lama gempa 249.0 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 2.9-17.7 mm, S-P 12.8-59.0 detik dan lama gempa 62.0-203.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 4.4 mm dan lama gempa 11.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 7.4 mm, S-P 1.9 detik dan lama gempa 12.0 detik. ",
+      "4 kali gempa Letusan/Erupsi dengan amplitudo 5.1-37.7 mm, dan lama gempa 207.0-1369.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1.Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan\nG. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur atauPusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411010000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/09608dc2-51b3-4ac5-9e7e-70776061358a/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-01 pukul 00:00-06:00 WITA. https://magma.esdm.go.id/volcano/activity-report/09608dc2-51b3-4ac5-9e7e-70776061358a/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411010000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411010600",
+    "tanggal": "2024-11-01",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 20-50 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411010600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah barat daya dan barat. Suhu udara sekitar 20.0-25.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "7 kali gempa Vulkanik Dalam dengan amplitudo 3.7-14.8 mm, S-P 0.7-1.8 detik dan lama gempa 8.0-14.0 detik. ",
+      "2 kali gempa Letusan/Erupsi dengan amplitudo 5.1-5.9 mm, dan lama gempa 157.0-724.0 detik. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 12.5 mm, S-P 4.0 detik dan lama gempa 21.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 2.9 mm, S-P 23.7 detik dan lama gempa 73.0 detik. ",
+      "3 kali Harmonik dengan amplitudo 2.9-4.4 mm dan lama gempa 55.0-157.0 detik. ",
+      "3 kali gempa Vulkanik Dangkal dengan amplitudo 3.7-4.4 mm dan lama gempa 10.0-12.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur, atau Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411010600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3935d34a-b782-48f5-a77a-1971f091716b/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-01 pukul 06:00-12:00 WITA. https://magma.esdm.go.id/volcano/activity-report/3935d34a-b782-48f5-a77a-1971f091716b/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411010600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411012400",
+    "tanggal": "2024-11-01",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna kelabu dan putih dengan intensitas tebal hingga tipis tinggi sekitar 20-2000 meter dari puncak. ",
+     "lainnya": "Peningkatan Gempa vulkanik Dalam yang signifikan",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411011800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 20.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "9 kali gempa Tektonik Jauh dengan amplitudo 2.9-29.6 mm, S-P 11.0-59.0 detik dan lama gempa 37.0-203.0 detik. ",
+      "6 kali Harmonik dengan amplitudo 2.2-4.4 mm dan lama gempa 55.0-249.0 detik. ",
+      "5 kali gempa Tektonik Lokal dengan amplitudo 7.4-47.3 mm, S-P 4.0-8.5 detik dan lama gempa 21.0-37.0 detik. ",
+      "3 kali gempa Hembusan dengan amplitudo 4.4-7.4 mm dan lama gempa 22.0-112.0 detik. ",
+      "19 kali gempa Vulkanik Dangkal dengan amplitudo 2.9-40.7 mm dan lama gempa 9.0-14.0 detik. ",
+      "8 kali gempa Letusan/Erupsi dengan amplitudo 5.1-37.7 mm, dan lama gempa 157.0-1369.0 detik. ",
+      "119 kali gempa Vulkanik Dalam dengan amplitudo 3.7-47.3 mm, S-P 0.7-2.6 detik dan lama gempa 8.0-23.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan\nG. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur atauPusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411012400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/6a044f2d-6186-4fe0-9b8f-d3388a1fe912/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-01 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/6a044f2d-6186-4fe0-9b8f-d3388a1fe912/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411011800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411011200",
+    "tanggal": "2024-11-01",
+    "dibuat_oleh": "Yohanes Kolli Sorywutun, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411011200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya dan barat. Suhu udara sekitar 22.0-26.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "4 kali gempa Vulkanik Dalam dengan amplitudo 3.7-35.5 mm, S-P 0.9-1.1 detik dan lama gempa 9.0-14.0 detik. ",
+      "2 kali gempa Letusan/Erupsi dengan amplitudo 7.4-10.3 mm, dan lama gempa 168.0-714.0 detik. ",
+      "2 kali gempa Tektonik Lokal dengan amplitudo 20.7-47.3 mm, S-P 5.6-5.7 detik dan lama gempa 31.0-35.0 detik. ",
+      "2 kali gempa Tektonik Jauh dengan amplitudo 3.7-7.4 mm, S-P 18.0-32.8 detik dan lama gempa 52.0-68.0 detik. ",
+      "3 kali gempa Vulkanik Dangkal dengan amplitudo 2.9-40.7 mm dan lama gempa 9.0-13.0 detik. ",
+      "2 kali Harmonik dengan amplitudo 2.2-2.9 mm dan lama gempa 81.0-95.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur, atau Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411011200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/7bd307fc-c501-4feb-9aa3-087c28dc6bcf/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-01 pukul 12:00-18:00 WITA. https://magma.esdm.go.id/volcano/activity-report/7bd307fc-c501-4feb-9aa3-087c28dc6bcf/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411011200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "LWK",
+    "nama": "Lewotobi Laki-laki",
+    "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -8.5389,
+     "longitude": 122.7682
+    },
+    "elevation": 1584.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202411011800",
+    "tanggal": "2024-11-01",
+    "dibuat_oleh": "Herman Yosef S Mboro",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 50-100 meter dari puncak. ",
+     "lainnya": "Peningkatan Gempa vulkanik Dalam yang signifikan",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411011800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin lemah ke arah barat laut. Suhu udara sekitar 20.0-23.0&deg;C. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "3 kali gempa Hembusan dengan amplitudo 4.4-7.4 mm dan lama gempa 22.0-112.0 detik. ",
+      "12 kali gempa Vulkanik Dangkal dengan amplitudo 5.1-24.4 mm dan lama gempa 9.0-14.0 detik. ",
+      "2 kali gempa Tektonik Lokal dengan amplitudo 7.4-22.9 mm, S-P 5.2-8.5 detik dan lama gempa 21.0-37.0 detik. ",
+      "107 kali gempa Vulkanik Dalam dengan amplitudo 7.4-47.3 mm, S-P 0.8-2.6 detik dan lama gempa 8.0-23.0 detik. ",
+      "3 kali gempa Tektonik Jauh dengan amplitudo 2.9-29.6 mm, S-P 11.0-53.0 detik dan lama gempa 37.0-122.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 3 Km dari pusat erupsi G. Lewotobi Laki-laki dan G. Lewotobi Perempuan serta 4 Km  arah sektoral Utara-Timur laut  dan 5 Km pada sektor Timur laut dari pusat erupsi G. Lewotobi Laki-laki.\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan\nG. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur atauPusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/filter/LWK/202411011800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e5bc57a7-78ff-4dcc-8bd3-9b67db23ee6c/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2024-11-01 pukul 18:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/e5bc57a7-78ff-4dcc-8bd3-9b67db23ee6c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202411011800.png"
+   }
+  }
+ ],
+ "total": 55,
+ "halaman_diambil": 4
+}

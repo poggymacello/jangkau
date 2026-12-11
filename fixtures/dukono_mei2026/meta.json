@@ -1,0 +1,11 @@
+{
+ "skenario": "dukono_mei2026",
+ "kode": "DUK",
+ "rentang": [
+  "2026-05-01",
+  "2026-05-31"
+ ],
+ "alasan": "Level II radius 4 km; pendaki di dalam radius",
+ "sumber": "MAGMA Indonesia, PVMBG (API v2)",
+ "diambil_pada": "2026-12-11T01:25:45+00:00"
+}

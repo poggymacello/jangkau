@@ -1,0 +1,167 @@
+[
+ {
+  "skenario": "lewotobi_nov2024",
+  "jenis": "var",
+  "endpoint": "/api/v2/volcano/var/filter",
+  "params": {
+   "code": "LWK",
+   "start_date": "2024-11-01",
+   "end_date": "2024-11-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "lewotobi_nov2024",
+  "jenis": "ven",
+  "endpoint": "/api/v2/volcano/ven/filter",
+  "params": {
+   "code": "LWK",
+   "start_date": "2024-11-01",
+   "end_date": "2024-11-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "lewotobi_nov2024",
+  "jenis": "vona",
+  "endpoint": "/api/v2/volcano/vona/filter",
+  "params": {
+   "code": "LWK",
+   "start_date": "2024-11-01",
+   "end_date": "2024-11-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "krakatau_sep2026",
+  "jenis": "var",
+  "endpoint": "/api/v2/volcano/var/filter",
+  "params": {
+   "code": "KRA",
+   "start_date": "2026-09-04",
+   "end_date": "2026-09-08"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "krakatau_sep2026",
+  "jenis": "ven",
+  "endpoint": "/api/v2/volcano/ven/filter",
+  "params": {
+   "code": "KRA",
+   "start_date": "2026-09-04",
+   "end_date": "2026-09-08"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "krakatau_sep2026",
+  "jenis": "vona",
+  "endpoint": "/api/v2/volcano/vona/filter",
+  "params": {
+   "code": "KRA",
+   "start_date": "2026-09-04",
+   "end_date": "2026-09-08"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "dukono_mei2026",
+  "jenis": "var",
+  "endpoint": "/api/v2/volcano/var/filter",
+  "params": {
+   "code": "DUK",
+   "start_date": "2026-05-01",
+   "end_date": "2026-05-31"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "dukono_mei2026",
+  "jenis": "ven",
+  "endpoint": "/api/v2/volcano/ven/filter",
+  "params": {
+   "code": "DUK",
+   "start_date": "2026-05-01",
+   "end_date": "2026-05-31"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "dukono_mei2026",
+  "jenis": "vona",
+  "endpoint": "/api/v2/volcano/vona/filter",
+  "params": {
+   "code": "DUK",
+   "start_date": "2026-05-01",
+   "end_date": "2026-05-31"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "semeru_des2026",
+  "jenis": "var",
+  "endpoint": "/api/v2/volcano/var/filter",
+  "params": {
+   "code": "SMR",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "semeru_des2026",
+  "jenis": "ven",
+  "endpoint": "/api/v2/volcano/ven/filter",
+  "params": {
+   "code": "SMR",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "semeru_des2026",
+  "jenis": "vona",
+  "endpoint": "/api/v2/volcano/vona/filter",
+  "params": {
+   "code": "SMR",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "awu_des2026",
+  "jenis": "var",
+  "endpoint": "/api/v2/volcano/var/filter",
+  "params": {
+   "code": "AWU",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "awu_des2026",
+  "jenis": "ven",
+  "endpoint": "/api/v2/volcano/ven/filter",
+  "params": {
+   "code": "AWU",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ },
+ {
+  "skenario": "awu_des2026",
+  "jenis": "vona",
+  "endpoint": "/api/v2/volcano/vona/filter",
+  "params": {
+   "code": "AWU",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-10"
+  },
+  "diambil_pada": "2026-12-11T01:25:45+00:00"
+ }
+]

@@ -1,0 +1,1826 @@
+{
+ "data": [
+  {
+   "id": "f072dec7-74be-4afb-bf92-9e4f7be11836",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "23:16",
+   "local_datetime": "2026-12-10 23:16:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-10T16:16:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 23:16 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 304.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 304.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/f072dec7-74be-4afb-bf92-9e4f7be11836/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 23:16 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 304.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "5bfdb6ac-8199-43cd-a4ea-c55f30e4d647",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "18:40",
+   "local_datetime": "2026-12-10 18:40:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-10T11:40:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 18:40 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 116.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 16.0 mm dan durasi 116.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5bfdb6ac-8199-43cd-a4ea-c55f30e4d647/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 18:40 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 116.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "fa7a768a-6d2b-46ce-b942-07707b40dca9",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "17:21",
+   "local_datetime": "2026-12-10 17:21:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-10T10:21:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 17:21 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 98.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 98.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/fa7a768a-6d2b-46ce-b942-07707b40dca9/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 17:21 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 98.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "a1fdb675-23ce-4230-931d-1e98de47c916",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "15:56",
+   "local_datetime": "2026-12-10 15:56:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-10T08:56:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 15:56 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 125.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 125.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/a1fdb675-23ce-4230-931d-1e98de47c916/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 15:56 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 125.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "e08216de-4deb-4c53-8db7-a612554a9ea5",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "15:46",
+   "local_datetime": "2026-12-10 15:46:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-10T08:46:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 15:46 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 114.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 114.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e08216de-4deb-4c53-8db7-a612554a9ea5/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 15:46 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 114.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "93e3fd5e-64c7-460c-97b1-6b81b874400f",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "07:56",
+   "local_datetime": "2026-12-10 07:56:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-10T00:56:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261210075358.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 07:56 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 117.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 117.0 detik."
+   },
+   "pelapor": "Lutfil Hakim",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/93e3fd5e-64c7-460c-97b1-6b81b874400f/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 07:56 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 117.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261210075358.png"
+   }
+  },
+  {
+   "id": "d200fd77-2948-4d83-98b7-31250420d991",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "05:05",
+   "local_datetime": "2026-12-10 05:05:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-09T22:05:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261210051235.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 05:05 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 279.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 16.0 mm dan durasi 279.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d200fd77-2948-4d83-98b7-31250420d991/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 05:05 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 279.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261210051235.png"
+   }
+  },
+  {
+   "id": "27fe8e6b-8a5e-4f4c-8a9c-15e9703dfb28",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-10",
+   "local_time": "00:20",
+   "local_datetime": "2026-12-10 00:20:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-09T17:20:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 00:20 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 132.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 20.0 mm dan durasi 132.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/27fe8e6b-8a5e-4f4c-8a9c-15e9703dfb28/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 10 Desember 2026, pukul 00:20 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 20.0 mm dan durasi sementara +/- 132.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "5eb77766-9a1f-408d-aa65-d86f23822cc3",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-09",
+   "local_time": "23:53",
+   "local_datetime": "2026-12-09 23:53:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-09T16:53:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 23:53 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 115.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 115.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5eb77766-9a1f-408d-aa65-d86f23822cc3/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 23:53 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 115.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "b044b3b2-a867-4980-8211-76fa8ee2eaf4",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-09",
+   "local_time": "20:21",
+   "local_datetime": "2026-12-09 20:21:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-09T13:21:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 20:21 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 76.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 76.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/b044b3b2-a867-4980-8211-76fa8ee2eaf4/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 20:21 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 76.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "081d5b39-05ac-4db8-b3ae-9648f7cda1de",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-09",
+   "local_time": "06:26",
+   "local_datetime": "2026-12-09 06:26:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T23:26:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261209062255.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 06:26 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 14.0 mm dan durasi sementara +/- 82.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 14.0 mm dan durasi 82.0 detik."
+   },
+   "pelapor": "Lutfil Hakim",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/081d5b39-05ac-4db8-b3ae-9648f7cda1de/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 06:26 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 14.0 mm dan durasi sementara +/- 82.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261209062255.png"
+   }
+  },
+  {
+   "id": "e8c0f0d5-81b7-4002-a24b-6d02b9b88238",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-09",
+   "local_time": "01:01",
+   "local_datetime": "2026-12-09 01:01:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T18:01:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261209005842.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 01:01 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 4076.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 123.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 10.0 mm dan durasi 123.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e8c0f0d5-81b7-4002-a24b-6d02b9b88238/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 09 Desember 2026, pukul 01:01 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 4076.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 10.0 mm dan durasi sementara +/- 123.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261209005842.png"
+   }
+  },
+  {
+   "id": "96588688-7b2a-4879-8139-805ed94ca225",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "23:40",
+   "local_datetime": "2026-12-08 23:40:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T16:40:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208233329.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 23:40 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 126.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 126.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/96588688-7b2a-4879-8139-805ed94ca225/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 23:40 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 126.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208233329.png"
+   }
+  },
+  {
+   "id": "d219e588-1331-4830-acb6-643078f9485f",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "22:44",
+   "local_datetime": "2026-12-08 22:44:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T15:44:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 22:44 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 124.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 124.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d219e588-1331-4830-acb6-643078f9485f/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 22:44 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 124.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "61c1c3b4-f3b6-41e7-a665-9f6819326625",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "19:41",
+   "local_datetime": "2026-12-08 19:41:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T12:41:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208193528.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 19:41 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 110.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/61c1c3b4-f3b6-41e7-a665-9f6819326625/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 19:41 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208193528.png"
+   }
+  },
+  {
+   "id": "09562163-c3a2-4629-b345-1bdff2c5cc61",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "19:10",
+   "local_datetime": "2026-12-08 19:10:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T12:10:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 19:10 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 104.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 104.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/09562163-c3a2-4629-b345-1bdff2c5cc61/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 19:10 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 104.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "5b7088b6-bbe5-4875-a343-00c668c4710f",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "18:51",
+   "local_datetime": "2026-12-08 18:51:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-08T11:51:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 18:51 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 95.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 95.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5b7088b6-bbe5-4875-a343-00c668c4710f/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 18:51 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 95.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "08c26ed6-2320-4eb6-853c-7f331e5484e4",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "06:11",
+   "local_datetime": "2026-12-08 06:11:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T23:11:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208060934.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 06:11 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 108.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 108.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/08c26ed6-2320-4eb6-853c-7f331e5484e4/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 06:11 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 108.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208060934.png"
+   }
+  },
+  {
+   "id": "d238b333-94dc-4063-8943-9b48e3ff193e",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "04:42",
+   "local_datetime": "2026-12-08 04:42:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T21:42:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208043632.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 04:42 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 104.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 104.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d238b333-94dc-4063-8943-9b48e3ff193e/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 04:42 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 104.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208043632.png"
+   }
+  },
+  {
+   "id": "33b586df-7cb2-47d7-bf0e-7a42ed576967",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "02:26",
+   "local_datetime": "2026-12-08 02:26:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T19:26:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208022035.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 02:26 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 162.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 162.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/33b586df-7cb2-47d7-bf0e-7a42ed576967/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 02:26 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 162.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208022035.png"
+   }
+  },
+  {
+   "id": "44132c93-27fe-49fa-a326-b090259b04e6",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "01:22",
+   "local_datetime": "2026-12-08 01:22:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T18:22:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208011508.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 01:22 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 112.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 112.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/44132c93-27fe-49fa-a326-b090259b04e6/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 01:22 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 112.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208011508.png"
+   }
+  },
+  {
+   "id": "0c81223a-c9d4-4b22-8fbb-73e2e8a2f687",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "01:14",
+   "local_datetime": "2026-12-08 01:14:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T18:14:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208010740.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 01:14 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 154.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 154.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/0c81223a-c9d4-4b22-8fbb-73e2e8a2f687/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 01:14 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 154.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208010740.png"
+   }
+  },
+  {
+   "id": "1a54472a-05ef-44d4-add5-2ee9e93572b4",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-08",
+   "local_time": "00:48",
+   "local_datetime": "2026-12-08 00:48:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T17:48:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208004158.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 00:48 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 119.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 119.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1a54472a-05ef-44d4-add5-2ee9e93572b4/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 08 Desember 2026, pukul 00:48 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 119.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261208004158.png"
+   }
+  },
+  {
+   "id": "19a56195-6955-400e-a951-b329653c8347",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-07",
+   "local_time": "13:48",
+   "local_datetime": "2026-12-07 13:48:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T06:48:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 13:48 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 95.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 95.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/19a56195-6955-400e-a951-b329653c8347/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 13:48 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 95.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "de18b1dc-b2fa-4e2a-bd19-3836e903c88c",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-07",
+   "local_time": "09:16",
+   "local_datetime": "2026-12-07 09:16:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T02:16:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207091007.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 09:16 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 110.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/de18b1dc-b2fa-4e2a-bd19-3836e903c88c/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 09:16 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207091007.png"
+   }
+  },
+  {
+   "id": "de6ae918-6a04-465d-a2df-4693e0c3b113",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-07",
+   "local_time": "08:22",
+   "local_datetime": "2026-12-07 08:22:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T01:22:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207081519.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 08:22 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 110.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/de6ae918-6a04-465d-a2df-4693e0c3b113/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 08:22 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207081519.png"
+   }
+  },
+  {
+   "id": "afac0001-2b7e-4b5c-bb4c-711d98a7a284",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-07",
+   "local_time": "07:50",
+   "local_datetime": "2026-12-07 07:50:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T00:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207074440.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 07:50 WIB dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 4976.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 104.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 104.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/afac0001-2b7e-4b5c-bb4c-711d98a7a284/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 07:50 WIB dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 4976.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 104.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207074440.png"
+   }
+  },
+  {
+   "id": "d171efa3-3fe1-40cb-9106-f773afac89b7",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-07",
+   "local_time": "07:12",
+   "local_datetime": "2026-12-07 07:12:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-07T00:12:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207070724.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 07:12 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 93.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 93.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d171efa3-3fe1-40cb-9106-f773afac89b7/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 07:12 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 93.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207070724.png"
+   }
+  },
+  {
+   "id": "ec4e9cad-344f-4a46-9374-1375e6bcc046",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-07",
+   "local_time": "06:08",
+   "local_datetime": "2026-12-07 06:08:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-06T23:08:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207060327.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 06:08 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 107.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 107.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ec4e9cad-344f-4a46-9374-1375e6bcc046/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Senin, 07 Desember 2026, pukul 06:08 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 107.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261207060327.png"
+   }
+  },
+  {
+   "id": "1184dbaa-46aa-4dc0-b0dd-8fecc05e8f99",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-06",
+   "local_time": "19:43",
+   "local_datetime": "2026-12-06 19:43:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-06T12:43:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Minggu, 06 Desember 2026, pukul 19:43 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 145.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 145.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1184dbaa-46aa-4dc0-b0dd-8fecc05e8f99/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Minggu, 06 Desember 2026, pukul 19:43 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 145.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "810fe1c2-c836-47ce-b778-ab6f8187653f",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-06",
+   "local_time": "13:27",
+   "local_datetime": "2026-12-06 13:27:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-06T06:27:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Minggu, 06 Desember 2026, pukul 13:27 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 21.0 mm dan durasi sementara +/- 72.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 21.0 mm dan durasi 72.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/810fe1c2-c836-47ce-b778-ab6f8187653f/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Minggu, 06 Desember 2026, pukul 13:27 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 21.0 mm dan durasi sementara +/- 72.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "1b94f323-5a98-4695-b002-1ae5bad0ba5b",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "18:30",
+   "local_datetime": "2026-12-05 18:30:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-05T11:30:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 18:30 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 158.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 158.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1b94f323-5a98-4695-b002-1ae5bad0ba5b/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 18:30 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 158.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "1ab9e0cb-575f-490c-b082-2aa1954d4554",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "12:39",
+   "local_datetime": "2026-12-05 12:39:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-05T05:39:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 12:39 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 17.0 mm dan durasi sementara +/- 82.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 17.0 mm dan durasi 82.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1ab9e0cb-575f-490c-b082-2aa1954d4554/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 12:39 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 17.0 mm dan durasi sementara +/- 82.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "02da70c4-1431-4a7a-ab48-818ecad4fd19",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "07:25",
+   "local_datetime": "2026-12-05 07:25:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-05T00:25:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205071854.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 07:25 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 114.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 114.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/02da70c4-1431-4a7a-ab48-818ecad4fd19/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 07:25 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 114.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205071854.png"
+   }
+  },
+  {
+   "id": "b6571fe9-565f-495e-a65d-d1ffaaf87d20",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "07:20",
+   "local_datetime": "2026-12-05 07:20:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-05T00:20:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205071328.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 07:20 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 105.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 105.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/b6571fe9-565f-495e-a65d-d1ffaaf87d20/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 07:20 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 105.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205071328.png"
+   }
+  },
+  {
+   "id": "536349a5-a415-4a35-b783-2fc1c7ad0592",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "06:57",
+   "local_datetime": "2026-12-05 06:57:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T23:57:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205065132.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 06:57 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 110.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/536349a5-a415-4a35-b783-2fc1c7ad0592/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 06:57 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 110.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205065132.png"
+   }
+  },
+  {
+   "id": "20d6ffad-a872-4b31-969d-2aa144c49c11",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "06:52",
+   "local_datetime": "2026-12-05 06:52:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T23:52:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205064524.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 06:52 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 100.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 100.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/20d6ffad-a872-4b31-969d-2aa144c49c11/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 06:52 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 100.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205064524.png"
+   }
+  },
+  {
+   "id": "643cf756-95d8-472c-a97d-d717f7081228",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "06:35",
+   "local_datetime": "2026-12-05 06:35:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T23:35:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205063007.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 06:35 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 126.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 126.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/643cf756-95d8-472c-a97d-d717f7081228/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 06:35 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 126.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205063007.png"
+   }
+  },
+  {
+   "id": "a3519ad9-f6ee-4ee9-a77a-b1b5e8c049fe",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-05",
+   "local_time": "03:37",
+   "local_datetime": "2026-12-05 03:37:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T20:37:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205040401.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 03:37 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 309.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 309.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/a3519ad9-f6ee-4ee9-a77a-b1b5e8c049fe/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Sabtu, 05 Desember 2026, pukul 03:37 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 309.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261205040401.png"
+   }
+  },
+  {
+   "id": "f929982b-7916-48b0-9ab4-7055765b281d",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "23:37",
+   "local_datetime": "2026-12-04 23:37:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T16:37:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204233040.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 23:37 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 128.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 128.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/f929982b-7916-48b0-9ab4-7055765b281d/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 23:37 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 128.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204233040.png"
+   }
+  },
+  {
+   "id": "38dd244a-b31a-4b71-bf83-e5c8fd281ef0",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "23:06",
+   "local_datetime": "2026-12-04 23:06:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T16:06:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204230017.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 23:06 WIB dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 4976.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 133.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 133.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/38dd244a-b31a-4b71-bf83-e5c8fd281ef0/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 23:06 WIB dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 4976.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 133.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204230017.png"
+   }
+  },
+  {
+   "id": "bb90ce54-3ca2-4cfc-9a50-3554bbfbf7a8",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "21:29",
+   "local_datetime": "2026-12-04 21:29:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T14:29:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204212326.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 21:29 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 127.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 127.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/bb90ce54-3ca2-4cfc-9a50-3554bbfbf7a8/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 21:29 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 127.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204212326.png"
+   }
+  },
+  {
+   "id": "15abca0e-aec6-42d0-90e5-a6f1c13d11da",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "20:38",
+   "local_datetime": "2026-12-04 20:38:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T13:38:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204203127.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 20:38 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 129.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 129.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/15abca0e-aec6-42d0-90e5-a6f1c13d11da/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 20:38 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 129.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204203127.png"
+   }
+  },
+  {
+   "id": "e658a887-3e6d-4fca-989e-18be55b2f351",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "20:19",
+   "local_datetime": "2026-12-04 20:19:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T13:19:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204201233.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 20:19 WIB dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 4776.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 130.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 130.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e658a887-3e6d-4fca-989e-18be55b2f351/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 20:19 WIB dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 4776.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 130.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204201233.png"
+   }
+  },
+  {
+   "id": "bdc5c7da-b541-44e2-9811-974cdd7c4da7",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "19:00",
+   "local_datetime": "2026-12-04 19:00:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T12:00:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204185304.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 19:00 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 127.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 127.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/bdc5c7da-b541-44e2-9811-974cdd7c4da7/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 19:00 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 127.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204185304.png"
+   }
+  },
+  {
+   "id": "9baf104b-d34c-437a-bac8-7164809b6152",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "18:38",
+   "local_datetime": "2026-12-04 18:38:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T11:38:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 18:38 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 125.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 125.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9baf104b-d34c-437a-bac8-7164809b6152/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 18:38 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 125.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "99eee80f-a85e-41f1-b6e1-f56d16cf1e91",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "14:45",
+   "local_datetime": "2026-12-04 14:45:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T07:45:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204144206.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 14:45 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 100.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 100.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/99eee80f-a85e-41f1-b6e1-f56d16cf1e91/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 14:45 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 100.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204144206.png"
+   }
+  },
+  {
+   "id": "9f4550a7-1914-4be9-afbd-0a4a53695d38",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "10:50",
+   "local_datetime": "2026-12-04 10:50:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-04T03:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204104944.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 10:50 WIB dengan tinggi kolom abu teramati ± 100 m di atas puncak (± 3776.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 191.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 191.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9f4550a7-1914-4be9-afbd-0a4a53695d38/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 10:50 WIB dengan tinggi kolom abu teramati ± 100 m di atas puncak (± 3776.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 191.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204104944.png"
+   }
+  },
+  {
+   "id": "b6332465-2557-420c-89a1-9e1d680a3458",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-04",
+   "local_time": "04:54",
+   "local_datetime": "2026-12-04 04:54:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T21:54:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204044828.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 04:54 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 153.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 153.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/b6332465-2557-420c-89a1-9e1d680a3458/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Jumat, 04 Desember 2026, pukul 04:54 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 153.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261204044828.png"
+   }
+  },
+  {
+   "id": "4e48dea6-a7a4-4959-bd55-7189397120bc",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "23:33",
+   "local_datetime": "2026-12-03 23:33:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T16:33:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203232649.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 23:33 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 112.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 112.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/4e48dea6-a7a4-4959-bd55-7189397120bc/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 23:33 WIB dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 3876.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 112.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203232649.png"
+   }
+  },
+  {
+   "id": "136ef5e3-fed9-49a8-871f-0a54d36526a0",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "23:02",
+   "local_datetime": "2026-12-03 23:02:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T16:02:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203225556.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 23:02 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 3976.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 119.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 119.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/136ef5e3-fed9-49a8-871f-0a54d36526a0/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 23:02 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 3976.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 119.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203225556.png"
+   }
+  },
+  {
+   "id": "9a53c14b-eabb-4f15-b326-f258145decbc",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "19:33",
+   "local_datetime": "2026-12-03 19:33:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T12:33:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 19:33 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 129.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 129.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9a53c14b-eabb-4f15-b326-f258145decbc/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 19:33 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 129.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "0cac7a49-212d-419c-a40b-1455191259cf",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "19:21",
+   "local_datetime": "2026-12-03 19:21:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T12:21:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 19:21 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 132.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 132.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/0cac7a49-212d-419c-a40b-1455191259cf/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 19:21 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 132.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "9a1a6659-905a-403a-9868-342af1357a4a",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "19:12",
+   "local_datetime": "2026-12-03 19:12:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T12:12:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 19:12 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 69.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 69.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9a1a6659-905a-403a-9868-342af1357a4a/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 19:12 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 69.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "b282fbfd-ee3b-49af-8eec-d7db42f671d2",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "18:34",
+   "local_datetime": "2026-12-03 18:34:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T11:34:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 18:34 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 126.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 126.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/b282fbfd-ee3b-49af-8eec-d7db42f671d2/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 18:34 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 126.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "9458164d-226d-483a-9e76-1ce92c7e44df",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "12:17",
+   "local_datetime": "2026-12-03 12:17:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T05:17:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203121528.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 12:17 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 125.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 125.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/9458164d-226d-483a-9e76-1ce92c7e44df/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 12:17 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 125.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203121528.png"
+   }
+  },
+  {
+   "id": "5cf4531b-c1a8-4518-845e-2779d766a504",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "08:42",
+   "local_datetime": "2026-12-03 08:42:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T01:42:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203083822.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 08:42 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 122.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 122.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/5cf4531b-c1a8-4518-845e-2779d766a504/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 08:42 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 122.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203083822.png"
+   }
+  },
+  {
+   "id": "50637de3-57f9-4101-bc40-bb0e15c8557d",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "08:12",
+   "local_datetime": "2026-12-03 08:12:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-03T01:12:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203080804.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 08:12 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 118.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 118.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/50637de3-57f9-4101-bc40-bb0e15c8557d/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 08:12 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 118.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203080804.png"
+   }
+  },
+  {
+   "id": "44e787e9-71bd-4055-951e-c08da3376f4c",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-03",
+   "local_time": "04:35",
+   "local_datetime": "2026-12-03 04:35:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-02T21:35:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203042911.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 04:35 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 106.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 18.0 mm dan durasi 106.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/44e787e9-71bd-4055-951e-c08da3376f4c/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Kamis, 03 Desember 2026, pukul 04:35 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 18.0 mm dan durasi sementara +/- 106.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261203042911.png"
+   }
+  },
+  {
+   "id": "e2f59f8e-123a-4041-9b8e-a0575783b732",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-02",
+   "local_time": "23:54",
+   "local_datetime": "2026-12-02 23:54:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-02T16:54:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202234751.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 23:54 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 122.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 122.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e2f59f8e-123a-4041-9b8e-a0575783b732/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 23:54 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 122.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202234751.png"
+   }
+  },
+  {
+   "id": "f81b04e5-2ec1-4985-9b47-0d76a0c3db51",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-02",
+   "local_time": "23:07",
+   "local_datetime": "2026-12-02 23:07:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-02T16:07:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 23:07 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 110.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 110.0 detik."
+   },
+   "pelapor": "Liswanto, A.P.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/f81b04e5-2ec1-4985-9b47-0d76a0c3db51/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 23:07 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 110.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+    "photo": null
+   }
+  },
+  {
+   "id": "b7648187-e13f-4bc7-805b-1c598ff24cb2",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-02",
+   "local_time": "12:39",
+   "local_datetime": "2026-12-02 12:39:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-02T05:39:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 12:39 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 132.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 132.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/b7648187-e13f-4bc7-805b-1c598ff24cb2/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 12:39 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 132.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "ef0b655e-97bc-454e-b6c2-e0d9a841f175",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-02",
+   "local_time": "05:56",
+   "local_datetime": "2026-12-02 05:56:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T22:56:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202055031.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 05:56 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 104.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 16.0 mm dan durasi 104.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/ef0b655e-97bc-454e-b6c2-e0d9a841f175/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 05:56 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 16.0 mm dan durasi sementara +/- 104.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202055031.png"
+   }
+  },
+  {
+   "id": "62111939-920d-4943-910c-ade1bf82d875",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-02",
+   "local_time": "05:14",
+   "local_datetime": "2026-12-02 05:14:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T22:14:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202050922.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 05:14 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 157.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 157.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/62111939-920d-4943-910c-ade1bf82d875/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 05:14 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4576.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 157.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202050922.png"
+   }
+  },
+  {
+   "id": "1ab305ab-191a-4602-a899-c9eabe37cd8c",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-02",
+   "local_time": "03:44",
+   "local_datetime": "2026-12-02 03:44:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T20:44:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202033908.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 03:44 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 24.0 mm dan durasi sementara +/- 188.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 24.0 mm dan durasi 188.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/1ab305ab-191a-4602-a899-c9eabe37cd8c/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Rabu, 02 Desember 2026, pukul 03:44 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 24.0 mm dan durasi sementara +/- 188.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261202033908.png"
+   }
+  },
+  {
+   "id": "e82aed02-ce3b-45b5-b958-7f2312a5ab41",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-01",
+   "local_time": "20:15",
+   "local_datetime": "2026-12-01 20:15:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T13:15:00Z",
+   "foto": null,
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 20:15 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 131.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 131.0 detik."
+   },
+   "pelapor": "Agastya Rajendra",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/e82aed02-ce3b-45b5-b958-7f2312a5ab41/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 20:15 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 131.0 detik.",
+    "photo": null
+   }
+  },
+  {
+   "id": "573f7438-7fd9-48fc-bce3-2305e60b6550",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-01",
+   "local_time": "17:24",
+   "local_datetime": "2026-12-01 17:24:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T10:24:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201171821.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 17:24 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 14.0 mm dan durasi sementara +/- 101.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 14.0 mm dan durasi 101.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/573f7438-7fd9-48fc-bce3-2305e60b6550/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 17:24 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 14.0 mm dan durasi sementara +/- 101.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201171821.png"
+   }
+  },
+  {
+   "id": "a1ce8ef9-2ee8-483b-bc29-cc5aa6fe9c27",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-01",
+   "local_time": "16:08",
+   "local_datetime": "2026-12-01 16:08:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T09:08:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201161155.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 16:08 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 260.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 260.0 detik."
+   },
+   "pelapor": "Sigit Rian Alfian",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/a1ce8ef9-2ee8-483b-bc29-cc5aa6fe9c27/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 16:08 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 260.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201161155.png"
+   }
+  },
+  {
+   "id": "d6f40ca7-de5a-4b89-9b50-b66292256ef4",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-01",
+   "local_time": "07:32",
+   "local_datetime": "2026-12-01 07:32:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-12-01T00:32:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201072623.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 07:32 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 132.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 132.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/d6f40ca7-de5a-4b89-9b50-b66292256ef4/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 07:32 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 4176.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 132.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201072623.png"
+   }
+  },
+  {
+   "id": "51d803ea-a730-440e-8d36-ed477d0ca1dd",
+   "code_ga": "SMR",
+   "nama_gunung_api": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0,
+   "local_date": "2026-12-01",
+   "local_time": "05:50",
+   "local_datetime": "2026-12-01 05:50:00",
+   "time_zone": "WIB",
+   "iso_datetime": "2026-11-30T22:50:00Z",
+   "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201054822.png",
+   "tingkat_aktivitas": "Level III (Siaga)",
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+   "deskripsi": {
+    "visual": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 05:50 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 3976.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 124.0 detik.",
+    "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 22.0 mm dan durasi 124.0 detik."
+   },
+   "pelapor": "Yadi Yuliandi, A.Md.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/eruption-notice/51d803ea-a730-440e-8d36-ed477d0ca1dd/detail",
+    "description": "Telah terjadi erupsi G. Semeru,Jawa Timur pada hari Selasa, 01 Desember 2026, pukul 05:50 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 3976.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 22.0 mm dan durasi sementara +/- 124.0 detik.",
+    "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SMR20261201054822.png"
+   }
+  }
+ ],
+ "total": 70,
+ "halaman_diambil": 5
+}

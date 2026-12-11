@@ -1,0 +1,254 @@
+{
+ "data": [
+  {
+   "uuid": "a33bf7e1-62bb-4bb5-88d3-83a22f30694a",
+   "noticenumber": "2026DUK029",
+   "issued": "2026-05-18 18:52:00",
+   "issued_utc": "2026-05-18T09:52:00Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "ORANGE",
+   "prev_code": "RED",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 0952 UTC (1852 local).",
+   "vch_summit": -2713.0,
+   "vch_asl": 3800,
+   "vch_other": "Ash cloud moving from southwest to west.",
+   "remarks": "The eruption and ash emissions continue. The eruption was recorded on a seismogram with a maximum amplitude of 34 mm. Tremors were recorded on a seismogram with a maximum amplitude of 6 mm. An ash plume was recorded at an altitude of 3,800 meters above the summit, moving in a southwest-west direction.",
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 0952 UTC (1852 local). Best estimate of ash-cloud top is around 15638 FT (4887 M) above sea level or 12160 FT (3800 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving from southwest to west.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/a33bf7e1-62bb-4bb5-88d3-83a22f30694a/detail",
+    "description": "Eruption with volcanic ash cloud at 0952 UTC (1852 local). Best estimate of ash-cloud top is around 15638 FT (4887 M) above sea level or 12160 FT (3800 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving from southwest to west."
+   }
+  },
+  {
+   "uuid": "1c252e99-e953-4514-a350-0aecf2fcd1f5",
+   "noticenumber": "2026DUK028",
+   "issued": "2026-05-17 18:38:00",
+   "issued_utc": "2026-05-17T09:38:00Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "RED",
+   "prev_code": "ORANGE",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 0938 UTC (1838 local).",
+   "vch_summit": -3913.0,
+   "vch_asl": 5000,
+   "vch_other": "Ash cloud moving from southwest, west to northwest.",
+   "remarks": "Eruption and ash emission is continuing. Eruption recorded on seismogram with maximum amplitude 34 mm. Tremor recorded on seismogram with maximum amplitude 6 mm. The eruption and ash emissions continue. The eruption was recorded on a seismogram with a maximum amplitude of 34 mm. Tremors were recorded on a seismogram with a maximum amplitude of 6 mm. An ash plume was recorded at a height of 5,000 meters above the summit, moving southwest-northwest.",
+   "type": "REAL",
+   "sent": false,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 0938 UTC (1838 local). Best estimate of ash-cloud top is around 19478 FT (6087 M) above sea level or 16000 FT (5000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving from southwest, west to northwest.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/1c252e99-e953-4514-a350-0aecf2fcd1f5/detail",
+    "description": "Eruption with volcanic ash cloud at 0938 UTC (1838 local). Best estimate of ash-cloud top is around 19478 FT (6087 M) above sea level or 16000 FT (5000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving from southwest, west to northwest."
+   }
+  },
+  {
+   "uuid": "c472eee6-7e9d-40ae-818e-c2e9d59929d9",
+   "noticenumber": "2026DUK027",
+   "issued": "2026-05-17 18:38:00",
+   "issued_utc": "2026-05-17T09:38:00Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "RED",
+   "prev_code": "ORANGE",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 0938 UTC (1838 local).",
+   "vch_summit": -3913.0,
+   "vch_asl": 5000,
+   "vch_other": "Ash cloud moving from southwest, west to northwest.",
+   "remarks": "The eruption and ash emissions continue. The eruption was recorded on a seismogram with a maximum amplitude of 34 mm. Tremors were recorded on a seismogram with a maximum amplitude of 6 mm. An ash plume was recorded at a height of 5,000 meters above the summit, moving southwest-northwest.",
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 0938 UTC (1838 local). Best estimate of ash-cloud top is around 19478 FT (6087 M) above sea level or 16000 FT (5000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving from southwest, west to northwest.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/c472eee6-7e9d-40ae-818e-c2e9d59929d9/detail",
+    "description": "Eruption with volcanic ash cloud at 0938 UTC (1838 local). Best estimate of ash-cloud top is around 19478 FT (6087 M) above sea level or 16000 FT (5000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving from southwest, west to northwest."
+   }
+  },
+  {
+   "uuid": "8537de7e-042a-4508-97de-7de8fe43085b",
+   "noticenumber": "2026DUK026",
+   "issued": "2026-05-12 14:45:19",
+   "issued_utc": "2026-05-12T05:45:19Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "ORANGE",
+   "prev_code": "RED",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 0545 UTC (1445 local).",
+   "vch_summit": -3213.0,
+   "vch_asl": 4300,
+   "vch_other": "Ash cloud moving to northwest.",
+   "remarks": "There has been an ash eruption with a height of 4,300 meters above the peak, moving towards the northwest",
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 0545 UTC (1445 local). Best estimate of ash-cloud top is around 17238 FT (5387 M) above sea level or 13760 FT (4300 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to northwest.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/8537de7e-042a-4508-97de-7de8fe43085b/detail",
+    "description": "Eruption with volcanic ash cloud at 0545 UTC (1445 local). Best estimate of ash-cloud top is around 17238 FT (5387 M) above sea level or 13760 FT (4300 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to northwest."
+   }
+  },
+  {
+   "uuid": "7e4267d7-f95f-4f22-9b81-b13762140b9d",
+   "noticenumber": "2026DUK023",
+   "issued": "2026-05-08 07:41:37",
+   "issued_utc": "2026-05-07T22:41:37Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "RED",
+   "prev_code": "ORANGE",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 2241 UTC (0741 local).",
+   "vch_summit": 1077.0,
+   "vch_asl": 10,
+   "vch_other": "Ash cloud moving to north.",
+   "remarks": "This morning there was an eruption of Mount Dukono with smoke reaching a height of 10,000 meters above the peak. Thick gray white smoke was blown by the wind leaning north.",
+   "type": "REAL",
+   "sent": false,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 2241 UTC (0741 local). Best estimate of ash-cloud top is around 3510 FT (1097 M) above sea level or 32 FT (10 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/7e4267d7-f95f-4f22-9b81-b13762140b9d/detail",
+    "description": "Eruption with volcanic ash cloud at 2241 UTC (0741 local). Best estimate of ash-cloud top is around 3510 FT (1097 M) above sea level or 32 FT (10 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north."
+   }
+  },
+  {
+   "uuid": "7c456c8c-6615-4412-a0d8-7208fd9159d8",
+   "noticenumber": "2026DUK025",
+   "issued": "2026-05-08 07:41:37",
+   "issued_utc": "2026-05-07T22:41:37Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "RED",
+   "prev_code": "ORANGE",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 2241 UTC (0741 local).",
+   "vch_summit": -8913.0,
+   "vch_asl": 10000,
+   "vch_other": "Ash cloud moving to north.",
+   "remarks": "Eruption and ash emission is continuing. Eruption recorded on seismogram with maximum amplitude 34 mm. Tremor recorded on seismogram with maximum amplitude 34 mm. This morning there was an eruption of Mount Dukono with smoke reaching a height of 10,000 meters above the peak. Thick gray white smoke was blown by the wind leaning north.",
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 2241 UTC (0741 local). Best estimate of ash-cloud top is around 35478 FT (11087 M) above sea level or 32000 FT (10000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/7c456c8c-6615-4412-a0d8-7208fd9159d8/detail",
+    "description": "Eruption with volcanic ash cloud at 2241 UTC (0741 local). Best estimate of ash-cloud top is around 35478 FT (11087 M) above sea level or 32000 FT (10000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north."
+   }
+  },
+  {
+   "uuid": "71b2bfc6-d4d3-4658-a609-1fca42305660",
+   "noticenumber": "2026DUK024",
+   "issued": "2026-05-08 06:29:00",
+   "issued_utc": "2026-05-07T21:29:00Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "RED",
+   "prev_code": "ORANGE",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 2129 UTC (0629 local).",
+   "vch_summit": -8913.0,
+   "vch_asl": 10000,
+   "vch_other": "Ash cloud moving to north.",
+   "remarks": "Eruption and ash emission is continuing. Eruption recorded on seismogram with maximum amplitude 34 mm. Tremor recorded on seismogram with maximum amplitude 34 mm. This morning there was an eruption of Mount Dukono with smoke reaching a height of 10,000 meters above the peak. Thick gray white smoke was blown by the wind leaning north.",
+   "type": "REAL",
+   "sent": false,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 2129 UTC (0629 local). Best estimate of ash-cloud top is around 35478 FT (11087 M) above sea level or 32000 FT (10000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/71b2bfc6-d4d3-4658-a609-1fca42305660/detail",
+    "description": "Eruption with volcanic ash cloud at 2129 UTC (0629 local). Best estimate of ash-cloud top is around 35478 FT (11087 M) above sea level or 32000 FT (10000 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north."
+   }
+  },
+  {
+   "uuid": "d14a5614-dc90-4860-b814-1a6c0efe36fc",
+   "noticenumber": "2026DUK022",
+   "issued": "2026-05-01 16:49:04",
+   "issued_utc": "2026-05-01T07:49:04Z",
+   "code_id": "DUK",
+   "smithsonian_id": 268010,
+   "volcano": "Dukono",
+   "cu_code": "ORANGE",
+   "prev_code": "ORANGE",
+   "location": "N 01 deg 41 min 35 sec E 127 deg 53 min 38 sec",
+   "vas": "Eruption with volcanic ash cloud at 0749 UTC (1649 local).",
+   "vch_summit": 587.0,
+   "vch_asl": 500,
+   "vch_other": "Ash cloud moving to northwest.",
+   "remarks": "There was an eruption of Mount Dukono this afternoon at 16.49.04 WIT. The smoke from the eruption was faintly visible at a height of 500 meters leaning towards the southwest",
+   "type": "REAL",
+   "sent": true,
+   "volcano_information": {
+    "code": "DUK",
+    "name": "Dukono",
+    "latitude": 1.693,
+    "longitude": 127.894,
+    "elevation": 1087.0
+   },
+   "description": "Eruption with volcanic ash cloud at 0749 UTC (1649 local). Best estimate of ash-cloud top is around 5078 FT (1587 M) above sea level or 1600 FT (500 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to northwest.",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/vona/issued/d14a5614-dc90-4860-b814-1a6c0efe36fc/detail",
+    "description": "Eruption with volcanic ash cloud at 0749 UTC (1649 local). Best estimate of ash-cloud top is around 5078 FT (1587 M) above sea level or 1600 FT (500 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to northwest."
+   }
+  }
+ ],
+ "total": 8,
+ "halaman_diambil": 1
+}

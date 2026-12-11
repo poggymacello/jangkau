@@ -1,0 +1,11 @@
+{
+ "skenario": "krakatau_sep2026",
+ "kode": "KRA",
+ "rentang": [
+  "2026-09-04",
+  "2026-09-08"
+ ],
+ "alasan": "Letusan + VONA tanpa perubahan level",
+ "sumber": "MAGMA Indonesia, PVMBG (API v2)",
+ "diambil_pada": "2026-12-11T01:25:45+00:00"
+}
