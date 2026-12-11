@@ -33,7 +33,7 @@ cleanupOutdatedCaches()
 // Semua navigasi SPA dilayani index.html dari pra-simpan.
 registerRoute(
   new NavigationRoute(createHandlerBoundToURL('/index.html'), {
-    denylist: [/^\/(tiles|peta|data|models)\//],
+    denylist: [/^\/(tiles|peta|data|models|api)\//],
   })
 )
 

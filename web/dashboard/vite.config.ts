@@ -50,4 +50,14 @@ export default defineConfig({
       '@': path.resolve(import.meta.dirname, './src'),
     },
   },
+  // Pengembangan lokal: /api diteruskan ke backend Jangkau (FastAPI). Browser tidak pernah
+  // memanggil MAGMA langsung. Ganti target lewat env JANGKAU_API_TARGET bila perlu.
+  server: {
+    proxy: {
+      '/api': {
+        target: process.env.JANGKAU_API_TARGET ?? 'http://localhost:8000',
+        changeOrigin: true,
+      },
+    },
+  },
 })

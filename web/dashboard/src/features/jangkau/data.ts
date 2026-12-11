@@ -11,7 +11,7 @@
  */
 import { OSM_SITES, SUMMIT, ZONE } from './merapi-geo'
 
-export type SiteType = 'Desa' | 'Sekolah' | 'Faskes' | 'Pendakian' | 'Tambang' | 'Wisata'
+export type SiteType = 'Desa' | 'Sekolah' | 'Faskes' | 'Pendakian' | 'Tambang' | 'Wisata' | 'Pelabuhan'
 
 export type AckStatus = 'unsent' | 'waiting' | 'silent' | 'escalated' | 'received'
 
@@ -72,6 +72,7 @@ const LEAD: Record<SiteType, string> = {
   Pendakian: 'Petugas Basecamp',
   Tambang: 'Mandor',
   Wisata: 'Pengelola Wisata',
+  Pelabuhan: 'Pengelola Pelabuhan',
 }
 
 /** Status simulasi per lokasi. Yang tidak disebut: diterima lewat aplikasi. */

@@ -30,18 +30,25 @@ import {
   DataTableToolbar,
 } from '@/components/data-table'
 import { Main } from '@/components/layout/main'
+import { Attribution } from '../components/attribution'
 import { PhoneDialog } from '../components/phone-dialog'
 import { StatusDot } from '../components/status'
 import { STATUS } from '../components/status-meta'
 import { CHANNEL_LABEL, fmtKm, ORDER, SITE_TYPES, type Channel, type Site } from '../data'
 import { PageHeader } from '../page-header'
 import { countSites, useJangkau } from '../store'
+import { useApi } from '../api/store'
+import { MODE_API } from '../api/sumber'
 
 const statusOptions = (Object.keys(STATUS) as Site['status'][]).map((s) => ({
   value: s,
   label: STATUS[s].label,
 }))
-const typeOptions = SITE_TYPES.map((t) => ({ value: t, label: t }))
+const typeOptions = (
+  MODE_API
+    ? (['Desa', 'Sekolah', 'Faskes', 'Pendakian', 'Pelabuhan', 'Tambang', 'Wisata'] as const)
+    : SITE_TYPES
+).map((t) => ({ value: t, label: t }))
 const channelOptions = (Object.keys(CHANNEL_LABEL) as Channel[]).map((c) => ({
   value: c,
   label: CHANNEL_LABEL[c],
@@ -117,7 +124,7 @@ function useColumns(): ColumnDef<Site>[] {
                 {' · '}
               </span>
               <span className='lg:hidden'>{row.original.type} · </span>
-              {row.original.desa}, {row.original.kab}
+              {[row.original.desa, row.original.kab].filter(Boolean).join(', ')}
             </div>
           </div>
         ),
@@ -193,8 +200,11 @@ function useColumns(): ColumnDef<Site>[] {
         },
         cell: ({ row }) => {
           const s = row.original
+          // Mode api: catat telepon belum punya endpoint backend, jadi disembunyikan.
           const canPhone =
-            live && ['silent', 'escalated', 'waiting'].includes(s.status)
+            !MODE_API &&
+            live &&
+            ['silent', 'escalated', 'waiting'].includes(s.status)
           return (
             <div className='flex justify-end gap-1'>
               {canPhone && (
@@ -275,6 +285,18 @@ export function LokasiPage() {
   ])
   const [columnFilters, setColumnFilters] = useState<ColumnFiltersState>([])
   const c = countSites(sites)
+  const lokasiApi = useApi((s) => s.lokasi)
+  const adaZona = useApi((s) => !!s.zona)
+  const memuat = useApi((s) => s.memuat)
+  const kosongApi = MODE_API
+    ? memuat && !lokasiApi
+      ? 'Memuat data lokasi…'
+      : !adaZona
+        ? 'Belum ada zona rekomendasi untuk gunung ini, jadi belum ada daftar lokasi.'
+        : lokasiApi?.data_lokasi_tersedia === false
+          ? 'Data lokasi untuk gunung ini belum dimuat.'
+          : null
+    : null
 
   // eslint-disable-next-line react-hooks/incompatible-library
   const table = useReactTable({
@@ -301,7 +323,9 @@ export function LokasiPage() {
     )
     const a = document.createElement('a')
     a.href = URL.createObjectURL(blob)
-    a.download = 'jangkau-lokasi-merapi.csv'
+    a.download = MODE_API
+      ? `jangkau-lokasi-${useApi.getState().kode?.toLowerCase() ?? 'gunung'}.csv`
+      : 'jangkau-lokasi-merapi.csv'
     a.click()
     URL.revokeObjectURL(a.href)
   }
@@ -387,7 +411,7 @@ export function LokasiPage() {
                     colSpan={columns.length}
                     className='h-24 text-center text-muted-foreground'
                   >
-                    Tidak ada lokasi yang cocok.
+                    {kosongApi ?? 'Tidak ada lokasi yang cocok.'}
                   </TableCell>
                 </TableRow>
               )}
@@ -395,6 +419,7 @@ export function LokasiPage() {
           </Table>
         </div>
         <DataTablePagination table={table} className='mt-auto' />
+        {MODE_API && <Attribution className='border-t pt-4' />}
       </Main>
       <PhoneDialog />
     </>

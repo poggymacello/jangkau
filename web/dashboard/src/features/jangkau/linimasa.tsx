@@ -22,6 +22,8 @@ import { cn } from '@/lib/utils'
 import { Main } from '@/components/layout/main'
 import { useJangkau, type TimelineEvent } from './store'
 import { PageHeader } from './page-header'
+import { MODE_API } from './api/sumber'
+import { LinimasaApi } from './api/ui/linimasa-api'
 
 const KIND: Record<TimelineEvent['kind'], { icon: typeof Send; cls: string }> = {
   level: { icon: Mountain, cls: 'bg-level-3 text-black' },
@@ -46,6 +48,10 @@ const KIND: Record<TimelineEvent['kind'], { icon: typeof Send; cls: string }> = 
 
 
 export function LinimasaPage() {
+  return MODE_API ? <LinimasaApi /> : <LinimasaSimulasi />
+}
+
+function LinimasaSimulasi() {
   const events = useJangkau((s) => s.events)
   return (
     <>

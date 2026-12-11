@@ -1,9 +1,9 @@
 """Daftar gunung dan linimasa kejadian."""
 from __future__ import annotations
 
-from fastapi import APIRouter, Path, Query
+from fastapi import APIRouter, HTTPException, Path, Query
 
-from app.api.umum import POLA_KODE, atribusi, gunung_atau_404, st
+from app.api.umum import POLA_KODE, atribusi, atribusi_zona, gunung_atau_404, st
 
 router = APIRouter(tags=["gunung"])
 
@@ -27,4 +27,26 @@ def kejadian_gunung(kode: str = Path(pattern=POLA_KODE),
         "zona_aktif_id": aktif.id if aktif else None,
         "data": data,
         "atribusi": atribusi(daftar[0] if daftar else None),
+    }
+
+
+@router.get("/gunung/{kode}/zona-aktif")
+def zona_aktif(kode: str = Path(pattern=POLA_KODE)):
+    """Ringkasan zona yang berlaku sekarang (tanpa geometri; geometri lewat /zona/{id})."""
+    g = gunung_atau_404(kode)
+    z = st().zona_aktif(g.kode)
+    if z is None:
+        raise HTTPException(404, "Belum ada zona rekomendasi untuk gunung ini")
+    return {
+        "id": z.id,
+        "kode_gunung": z.kode_gunung,
+        "kejadian_id": z.kejadian_id,
+        "label": z.label,
+        "teks_asli": z.teks_asli,
+        "radius_km": z.radius_km,
+        "sektor": z.sektor.model_dump() if z.sektor else None,
+        "perlu_cek": z.perlu_cek,
+        "disetujui_oleh": z.disetujui_oleh,
+        "dibuat_pada": z.dibuat_pada.isoformat(),
+        "atribusi": atribusi_zona(z),
     }
