@@ -1,0 +1,54 @@
+# Caddyfile Jangkau: satu origin untuk dasbor (PWA) dan API.
+#
+# - HTTPS otomatis (Let's Encrypt / ZeroSSL) untuk domain di bawah. setup.sh mengganti
+#   jangkau.example.com dengan domain asli saat menyalin berkas ini ke /etc/caddy/Caddyfile.
+# - /api/* diproksi ke uvicorn di 127.0.0.1:8000. Dasbor, service worker, dan API berada di
+#   origin yang sama, jadi Web Push dan fetch ke /api tidak butuh CORS.
+# - Selain /api, berkas statis dari build dasbor dengan SPA fallback ke index.html.
+# - Tidak ada access log: URL lembar memuat token (/l/{token}), jangan sampai tercatat di disk.
+
+jangkau.example.com {
+	encode zstd gzip
+
+	# ---------- API (FastAPI) ----------
+	handle /api/* {
+		request_body {
+			max_size 1MB
+		}
+		reverse_proxy 127.0.0.1:8000 {
+			# Backend memakai header ini untuk memutuskan HSTS (app/main.py). Caddy sudah
+			# mengirimnya secara bawaan; ditulis eksplisit agar jelas dan tidak hilang.
+			header_up X-Forwarded-Proto {scheme}
+		}
+	}
+
+	# ---------- Dasbor (build Vite + PWA) ----------
+	handle {
+		root * /opt/jangkau/web/dashboard/dist
+
+		# Header untuk berkas statis. Respons /api/* membawa header sendiri dari backend
+		# (CSP default-src 'none', X-Frame-Options, Referrer-Policy no-referrer).
+		header {
+			Strict-Transport-Security "max-age=31536000; includeSubDomains"
+			X-Content-Type-Options "nosniff"
+			X-Frame-Options "DENY"
+			Content-Security-Policy "frame-ancestors 'none'"
+			# Hanya origin yang dikirim ke situs lain, jadi token di path /l/{token} tidak bocor
+			# lewat Referer. Kunci Google Maps yang dibatasi per referrer tetap berfungsi.
+			Referrer-Policy "strict-origin-when-cross-origin"
+			X-Robots-Tag "noindex, nofollow"
+			-Server
+		}
+
+		# Berkas di /assets/ bernama hash, aman di-cache lama. Sisanya (sw.js, manifest,
+		# index.html, dan rute SPA yang jatuh ke index.html) selalu dicek ulang lewat ETag
+		# agar versi baru langsung terpakai. Matcher dibaca dari path asli sebelum try_files.
+		@aset path /assets/*
+		header @aset Cache-Control "public, max-age=31536000, immutable"
+		@bukan_aset not path /assets/*
+		header @bukan_aset Cache-Control "no-cache"
+
+		try_files {path} /index.html
+		file_server
+	}
+}

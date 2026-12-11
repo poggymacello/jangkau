@@ -1,0 +1,61 @@
+# Unit systemd backend Jangkau. Dipasang oleh deploy/setup.sh ke /etc/systemd/system/.
+#
+# - Berjalan sebagai user sistem `jangkau` (tanpa shell, tanpa sudo).
+# - Hanya mendengar 127.0.0.1:8000; akses publik lewat Caddy (HTTPS).
+# - --proxy-headers + --forwarded-allow-ips 127.0.0.1: uvicorn hanya percaya X-Forwarded-*
+#   dari Caddy di mesin yang sama, sehingga skema https dan IP klien asli terbaca benar
+#   (HSTS dan rate limit per IP bergantung pada ini).
+# - Satu proses saja (jangan tambah opsi workers): scheduler, sesi operator, dan rate limit ada di memori.
+# - --no-access-log: URL lembar memuat token, jangan sampai tercatat di journal.
+# - Rahasia hanya di /etc/jangkau/jangkau.env (root:root, mode 600), di luar repo.
+
+[Unit]
+Description=Jangkau API (FastAPI + uvicorn)
+Documentation=https://github.com/poggymacello/jangkau/blob/main/docs/DEPLOY.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jangkau
+Group=jangkau
+WorkingDirectory=/opt/jangkau/backend
+EnvironmentFile=/etc/jangkau/jangkau.env
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/jangkau/.venv/bin/uvicorn app.main:app \
+    --host 127.0.0.1 --port 8000 \
+    --proxy-headers --forwarded-allow-ips 127.0.0.1 \
+    --no-access-log
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+
+# ---- Hardening ----
+NoNewPrivileges=true
+ProtectSystem=strict
+# Satu-satunya folder yang boleh ditulis: SQLite (jangkau.db) dan token MAGMA (token.json)
+ReadWritePaths=/opt/jangkau/.cache
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+ProtectProc=invisible
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictNamespaces=true
+LockPersonality=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+AmbientCapabilities=
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

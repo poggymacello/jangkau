@@ -1,0 +1,15 @@
+# Cadangan harian .cache/jangkau.db (dipicu jangkau-cadangan.timer).
+# Memakai perintah .backup SQLite: aman walau backend sedang menulis (mode WAL).
+# Disimpan 7 hari di /var/backups/jangkau (root, mode 700). Isinya hash token, langganan push,
+# dan konfirmasi, jadi folder ini diperlakukan sama rahasianya dengan jangkau.env.
+
+[Unit]
+Description=Cadangan basis data Jangkau
+After=jangkau.service
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStartPre=/usr/bin/install -d -m 700 /var/backups/jangkau
+ExecStart=/bin/sh -c 'sqlite3 /opt/jangkau/.cache/jangkau.db ".backup /var/backups/jangkau/jangkau-$(date +%%Y%%m%%d-%%H%%M).db"'
+ExecStartPost=/usr/bin/find /var/backups/jangkau -name 'jangkau-*.db' -mtime +7 -delete
