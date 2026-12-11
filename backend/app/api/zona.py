@@ -6,7 +6,8 @@ from fastapi import APIRouter, Path
 from app import auth
 from app.api.umum import POLA_ID, atribusi_zona, st, zona_atau_404
 from app.engine.diff import diff_zona
-from app.engine.irisan import LokasiZona, irisan
+from app.engine.irisan import LokasiZona, _lokasi_lokal, cari_lokasi, irisan
+from app.engine.paket import kedaluwarsa
 from app.models import Zona
 
 router = APIRouter(tags=["zona"])
@@ -63,6 +64,8 @@ def lokasi_zona(zona_id: str = Path(pattern=POLA_ID)):
         ringkas[x.lokasi.jenis] = ringkas.get(x.lokasi.jenis, 0) + 1
     return {
         "zona_id": z.id, "label": z.label, "teks_asli": z.teks_asli, "perlu_cek": z.perlu_cek,
+        # False = data lokasi pra-hitung untuk gunung ini belum ada (bukan "tidak ada lokasi di zona")
+        "data_lokasi_tersedia": bool(g and _lokasi_lokal(g)),
         "jumlah_per_jenis": ringkas,
         "data": [_lz(x) for x in daftar],
         "atribusi": atribusi_zona(z),
@@ -99,3 +102,40 @@ def setujui(operator: auth.Operator, zona_id: str = Path(pattern=POLA_ID)):
     st().simpan_zona(z)
     return {"type": "Feature", "id": z.id, "geometry": z.geom, "properties": _properti(z),
             "teks_asli": z.teks_asli, "atribusi": atribusi_zona(z)}
+
+
+@router.get("/zona/{zona_id}/paket")
+def paket_zona(operator: auth.Operator, zona_id: str = Path(pattern=POLA_ID)):
+    """Paket per lokasi + status konfirmasi. Hanya operator. Token/hash token tidak pernah keluar."""
+    z = zona_atau_404(zona_id)
+    s = st()
+    g = s.gunung(z.kode_gunung)
+    data = []
+    jumlah = {"paket": 0, "terkirim": 0, "diterima": 0, "belum": 0, "belum_dikirim": 0}
+    for p in s.paket_zona(z.id):
+        lok = cari_lokasi(p.lokasi_id, g) if g else None
+        konf = s.konfirmasi_paket(p.id)
+        kiriman = [{
+            "id": k.id,
+            "dikirim_pada": k.dikirim_pada,
+            "diterima_pada": k.diterima_pada,
+            "kedaluwarsa": k.kedaluwarsa,
+            "sudah_kedaluwarsa": k.diterima_pada is None and kedaluwarsa(k),
+        } for k in konf]
+        diterima = next((k["diterima_pada"] for k in kiriman if k["diterima_pada"]), None)
+        jumlah["paket"] += 1
+        if not kiriman:
+            jumlah["belum_dikirim"] += 1
+        else:
+            jumlah["terkirim"] += 1
+            jumlah["diterima" if diterima else "belum"] += 1
+        data.append({
+            "id": p.id, "lokasi_id": p.lokasi_id, "kejadian_id": p.kejadian_id,
+            "status": p.status, "jarak_km": p.jarak_km, "dibuat_pada": p.dibuat_pada,
+            "lokasi": ({"nama": lok.nama, "jenis": lok.jenis} if lok else None),
+            "terkirim_pada": kiriman[-1]["dikirim_pada"] if kiriman else None,
+            "diterima_pada": diterima,
+            "kiriman": kiriman,
+        })
+    return {"zona_id": z.id, "label": z.label, "jumlah": jumlah, "data": data,
+            "atribusi": atribusi_zona(z)}

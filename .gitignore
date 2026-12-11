@@ -36,3 +36,6 @@ Thumbs.db
 
 # Token & cache lokal backend
 .cache/
+
+# Pengaturan lokal Claude Code
+.claude/settings.local.json

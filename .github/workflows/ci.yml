@@ -33,6 +33,28 @@ jobs:
       - name: pip-audit
         run: pip-audit -r backend/requirements.txt
 
+  dashboard:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: ["22", "24"]
+    defaults:
+      run:
+        working-directory: web/dashboard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+          cache-dependency-path: web/dashboard/package-lock.json
+      - name: Pasang dependensi
+        run: npm ci
+      - name: Typecheck + build
+        run: npm run build
+      - name: npm audit (dependensi runtime)
+        run: npm audit --omit=dev --audit-level=high
+
   gitleaks:
     runs-on: ubuntu-latest
     steps:

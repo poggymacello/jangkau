@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd backend && set JANGKAU_MODE=replay&& set JANGKAU_SCHEDULER=0&& python -m uvicorn app.main:app --port 8000"],
+      "port": 8000
+    },
+    {
+      "name": "dashboard",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd web\\dashboard && npm run dev"],
+      "port": 5173
+    }
+  ]
+}
