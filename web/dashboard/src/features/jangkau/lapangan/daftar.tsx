@@ -227,7 +227,7 @@ export function DaftarPage({ trailId }: { trailId: string }) {
 
         <Attribution className='mt-8' />
         <p className='mt-3 text-[11px] text-muted-foreground'>
-          Prototipe, data rekaan. Jam sekarang {hhmm(scenarioNow())} WIB.
+          Prototipe. Jam sekarang {hhmm(scenarioNow())} WIB.
         </p>
       </div>
     </PhoneFrame>

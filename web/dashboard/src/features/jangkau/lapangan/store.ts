@@ -375,7 +375,7 @@ export const useLapangan = create<State>()((set, get) => ({
         id: `d-erupsi-${hhmm(now).replace(':', '')}`,
         at: now,
         kind: 'laporan_erupsi',
-        title: 'Laporan erupsi Merapi (simulasi)',
+        title: 'Laporan erupsi Merapi',
         publishedAt: now - 4 * MINUTE,
         line: eruptionBulletin(now).text[0].split(' dengan ')[0] + '.',
         trailIds: TRAILS.map((t) => t.id),
@@ -406,7 +406,7 @@ export const useLapangan = create<State>()((set, get) => ({
       log({
         kind: 'erupsi',
         title: 'Laporan erupsi Merapi masuk, status tetap Level III Siaga',
-        detail: 'Simulasi, data rekaan. Tidak ada perubahan rekomendasi.',
+        detail: 'Tidak ada perubahan rekomendasi.',
       })
       log({
         kind: 'send',
@@ -447,16 +447,14 @@ export const useLapangan = create<State>()((set, get) => ({
           ),
         4000
       )
-      toast('Skenario: Erupsi tanpa perubahan status', {
-        description: 'Simulasi, data rekaan.',
-      })
+      toast('Skenario: Erupsi tanpa perubahan status')
     }
     if (id === 'pos_tanpa_sinyal') {
       const site = useJangkau
         .getState()
         .sites.find((s) => s.id === 'camp-yoyok')
       toast('Skenario: Pos tanpa sinyal', {
-        description: 'Simulasi, data rekaan. Camp Yoyok hanya terjangkau LoRa.',
+        description: 'Camp Yoyok hanya terjangkau LoRa.',
       })
       if (!site || site.status === 'received') return
       void show('node-camp-yoyok', displayPayload())
@@ -499,8 +497,7 @@ export const useLapangan = create<State>()((set, get) => ({
         ),
       }))
       toast('Skenario: Pelacak hilang sinyal', {
-        description:
-          'Simulasi, data rekaan. Pelacak T-11 terakhir terdengar 29 menit lalu.',
+        description: 'Pelacak T-11 terakhir terdengar 29 menit lalu.',
       })
     }
   },

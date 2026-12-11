@@ -12,17 +12,23 @@ export function Attribution({
   age?: { label: string; stale: boolean }
 }) {
   return (
-    <div className={cn('space-y-0.5 text-[11px] leading-relaxed text-muted-foreground', className)}>
-      <div className='flex flex-wrap items-center gap-x-2 gap-y-0.5'>
-        <span className='font-semibold text-foreground'>Sumber: MAGMA Indonesia, PVMBG</span>
-        <span aria-hidden>·</span>
-        <span className='tnum'>
-          Terbit di MAGMA: {VOLCANO.publishedDate} {VOLCANO.publishedAt} WIB
-        </span>
-        <span aria-hidden>·</span>
-        {age ? <span className={cn('tnum', age.stale && 'font-semibold text-silent')}>{age.label}</span> : <Fresh />}
-      </div>
-      <div>Jangkau bukan kanal peringatan resmi PVMBG.</div>
+    // Satu baris: sumber, waktu terbit, umur data, dan keterangan bukan kanal resmi
+    // (keempatnya wajib, Peraturan MAGMA API Hack 2026 Bab 8 angka 1).
+    <div
+      className={cn(
+        'flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px] leading-relaxed text-muted-foreground',
+        className
+      )}
+    >
+      <span className='font-semibold text-foreground'>Sumber: MAGMA Indonesia, PVMBG</span>
+      <span aria-hidden>·</span>
+      <span className='tnum'>
+        Terbit di MAGMA: {VOLCANO.publishedDate.replace(/ \d{4}$/, '')} {VOLCANO.publishedAt} WIB
+      </span>
+      <span aria-hidden>·</span>
+      {age ? <span className={cn('tnum', age.stale && 'font-semibold text-silent')}>{age.label}</span> : <Fresh />}
+      <span aria-hidden>·</span>
+      <span>Bukan kanal peringatan resmi PVMBG</span>
     </div>
   )
 }

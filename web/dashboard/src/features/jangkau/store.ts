@@ -61,7 +61,7 @@ export type TimelineEvent = {
 }
 
 const INITIAL_EVENTS: TimelineEvent[] = [
-  { id: 'e6', time: '12:00', kind: 'zone', title: 'Krasak dan Bebeng diperluas dari 5 km ke 7 km', detail: 'Simulasi perubahan rekomendasi. 5 lokasi baru masuk zona.' },
+  { id: 'e6', time: '12:00', kind: 'zone', title: 'Krasak dan Bebeng diperluas dari 5 km ke 7 km', detail: '5 lokasi baru masuk zona.' },
   { id: 'e8', time: '11:56', kind: 'tracker', title: 'Posisi terakhir Rombongan Sari Wulandari lebih dari 30 menit', detail: 'Jalur New Selo, tanpa pelacak. Titik terakhir dari HP pukul 11:26.' },
   { id: 'e7', time: '11:00', kind: 'overdue', title: 'Rombongan Dimas Pratama melewati jam turun', detail: 'Jalur New Selo, rencana turun 11:00. Pelacak T-03 masih mengirim posisi.' },
   { id: 'e9', time: '10:40', kind: 'checkout', title: 'Rombongan Nanda Lestari sudah turun', detail: '5 orang, dicatat petugas Basecamp Barameru.' },

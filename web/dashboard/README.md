@@ -32,7 +32,7 @@ Perubahan dari mapcn: worker MapLibre dibundel lokal (tidak dari unpkg), peta da
 
 - **Sentinel-2 cloudless (s2maps)**: CC BY-NC-SA 4.0, tidak boleh untuk pemakaian komersial. Pengganti siap: gaya Peta/Kontur (OpenFreeMap) dan peta offline PMTiles. Hapus gaya Satelit bila Jangkau dipakai di luar lomba.
 - **Esri World Imagery**: bukan sumber terbuka; untuk produksi perlu akun ArcGIS.
-- **Google Maps Embed + Street View** ("Foto jalan"): bertentangan dengan aturan modul pendaki "tanpa Google Maps". Fitur ini tidak dipakai di layar pendaki dan hanya muncul bila key diisi. Pengganti terbuka yang mungkin: Mapillary (foto CC BY-SA).
+- **Google Maps Embed + Street View** ("Foto jalan"): layanan proprietary, **dipertahankan** (keputusan tim, 11 Des 2026). Dasar: Peraturan lomba Bab 10 angka 5 membolehkan layanan peta proprietary bila ada alternatif open source yang bisa dipasang sebagai pengganti. Fitur ini opsional: tanpa key tombolnya hilang dan peta utama tetap MapLibre + OpenFreeMap. Pengganti terbuka bila diminta panitia: Panoramax atau Mapillary.
 
 ### Audit dependensi
 

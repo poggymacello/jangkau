@@ -319,7 +319,7 @@ function FieldLayersOn() {
         >
           <MarkerContent className='cursor-default'>
             <span className='mb-0.5 inline-flex rounded-full bg-background/85 px-2 py-0.5 text-[10px] font-medium whitespace-nowrap text-muted-foreground shadow-sm backdrop-blur'>
-              perkiraan jangkauan LoRa, bukan pengukuran
+              perkiraan jangkauan LoRa
             </span>
           </MarkerContent>
         </MapMarker>

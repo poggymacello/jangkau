@@ -232,8 +232,6 @@ export function TiketPage({
             Lokasi dari HP hanya terekam saat halaman ini terbuka (sekitar tiap
             5 menit) dan hanya dikirim ke {post}. Untuk pelacakan terus walau HP
             terkunci, pinjam pelacak LoRa di pos.
-            {me?.simulated &&
-              ' HP ini jauh dari jalur, jadi peta memakai posisi simulasi dan lokasi asli tidak disimpan.'}
           </p>
         )}
 
@@ -267,7 +265,7 @@ export function TiketPage({
           >
             tanpa sinyal
           </a>{' '}
-          · prototipe, data rekaan{state.demo && ' · tiket contoh'}
+          · prototipe
         </p>
       </div>
 
@@ -378,7 +376,7 @@ function Bulletin({ item }: { item: ReturnType<typeof ordered>[number] }) {
         )}
         {item.simulated && (
           <span className='rounded-full border px-2 py-0.5 font-semibold tracking-normal text-muted-foreground normal-case'>
-            Simulasi, data rekaan
+            Simulasi
           </span>
         )}
       </figcaption>

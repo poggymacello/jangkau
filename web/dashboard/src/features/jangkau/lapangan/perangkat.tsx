@@ -95,7 +95,6 @@ export function PerangkatPage() {
               </div>
             ))}
           </div>
-          <Chip tone='muted'>Simulasi, data rekaan</Chip>
         </div>
 
         <div className='overflow-hidden rounded-xl border'>
@@ -206,10 +205,6 @@ export function PerangkatPage() {
             </TableBody>
           </Table>
         </div>
-        <p className='-mt-3 text-xs text-muted-foreground'>
-          Detak terlambat setelah 10 menit (pelacak) atau 15 menit (node),
-          offline setelah 30 menit. Sirene tidak pernah berbunyi otomatis.
-        </p>
 
         <section className='grid gap-6 lg:grid-cols-2'>
           <div>

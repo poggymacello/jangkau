@@ -8,7 +8,7 @@ Status: **prototipe, semua data rekaan, perangkat LoRa disimulasikan.** Tidak ad
 - Tidak ada pemodelan bahaya sendiri. Zona tetap turunan teks rekomendasi resmi, garis putus-putus, berlabel "zona turunan dari teks rekomendasi".
 - Tidak ada sirene otomatis. Sirene hanya dari operator, lewat dialog konfirmasi, alasan wajib, tercatat di linimasa.
 - Tidak ada kata "aman", "zona aman", "di luar bahaya", "tidak terdampak", "dijamin", "pasti". Layar pendaki tidak pernah menyimpulkan seseorang di luar zona.
-- Setiap layar bahaya memuat: "Sumber: MAGMA Indonesia, PVMBG", jam terbit di MAGMA, jam dicek Jangkau (atau umur data di HP), dan "Jangkau bukan kanal peringatan resmi PVMBG."
+- Setiap layar bahaya memuat satu baris: "Sumber: MAGMA Indonesia, PVMBG", jam terbit di MAGMA, jam dicek Jangkau (atau umur data di HP), dan "Bukan kanal peringatan resmi PVMBG". Keempatnya wajib menurut Peraturan MAGMA API Hack 2026 Bab 8 angka 1.
 
 ## Layar
 
@@ -106,7 +106,7 @@ Posisi pendaki: segar sampai 15 menit, menua 15 sampai 30 menit, basi lebih dari
 
 ## Skenario demo
 
-Semua berlabel "Simulasi, data rekaan". Jalankan dari menu Skenario demo di kaki sidebar.
+Ditandai "Simulasi" di peta dan di kartu buletin. Jalankan dari menu Skenario demo di kaki sidebar.
 
 1. **Erupsi tanpa perubahan status.** Laporan erupsi masuk, Level III tetap. Kiriman ke dua pos jalur dan semua rombongan di jalur, layar node pos diperbarui, buletin muncul di tiket pendaki.
 2. **Pos tanpa sinyal.** Camp Yoyok tidak bisa membuka lembar web, petugas menekan tombol di node LoRa. Status di `/lokasi` berubah menjadi Diterima lewat "Tombol LoRa".

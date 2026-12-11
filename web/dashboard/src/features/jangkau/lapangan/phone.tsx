@@ -175,7 +175,7 @@ export function TrailMap({
               <span className='relative size-3.5 rounded-full bg-primary shadow-[0_0_0_3px_var(--background)]' />
             </span>
             <span className='absolute top-full left-1/2 -translate-x-1/2 rounded-full bg-primary px-2 py-0.5 text-[10px] font-bold whitespace-nowrap text-primary-foreground'>
-              {me.simulated ? 'Anda (simulasi)' : 'Anda'}
+              Anda
             </span>
           </MarkerContent>
         </MapMarker>

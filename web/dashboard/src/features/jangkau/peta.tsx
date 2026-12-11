@@ -12,7 +12,7 @@ import { useJangkau } from './store'
 export function ProtoChip() {
   return (
     <span className='inline-flex items-center gap-1.5 rounded-full border bg-background/85 px-2.5 py-1 text-[11px] font-semibold whitespace-nowrap text-muted-foreground shadow-sm backdrop-blur'>
-      <FlaskConical className='size-3' /> Simulasi · status rekaan
+      <FlaskConical className='size-3' /> Simulasi
     </span>
   )
 }
@@ -48,8 +48,8 @@ export function PetaPage() {
             </div>
           </div>
         </div>
-        <div className='pointer-events-none absolute right-16 bottom-3 left-[420px] hidden md:block'>
-          <Attribution className='pointer-events-auto w-fit rounded-xl border bg-background/85 px-3 py-2 shadow-sm backdrop-blur' />
+        <div className='pointer-events-none absolute right-12 bottom-3 left-[420px] hidden md:block'>
+          <Attribution className='pointer-events-auto w-fit rounded-xl border bg-background/85 px-3 py-2 text-[10px] shadow-sm backdrop-blur min-[1360px]:text-[11px]' />
         </div>
       </div>
       <OpsPanel className='md:absolute md:top-3 md:bottom-3 md:left-3 md:w-[396px]' />

@@ -782,10 +782,6 @@ function Deliveries() {
             )
           })}
         </div>
-        <p className='border-t px-4 py-2.5 text-xs text-muted-foreground'>
-          Status sampai ke pendaki terpisah dari konfirmasi pos. Pos tetap
-          penanggung jawab lokasi.
-        </p>
       </div>
       <NotificationMock line={d.line} publishedAt={d.publishedAt} />
     </section>
@@ -804,7 +800,7 @@ export function NotificationMock({
   return (
     <figure>
       <figcaption className='mb-2 text-xs font-semibold text-muted-foreground'>
-        Contoh notifikasi di HP pendaki
+        Notifikasi di HP pendaki
       </figcaption>
       <div className='rounded-2xl border bg-muted/40 p-3 shadow-sm'>
         <div className='flex items-center gap-2 text-[11px] text-muted-foreground'>

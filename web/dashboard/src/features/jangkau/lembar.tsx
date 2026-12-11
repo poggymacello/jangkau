@@ -242,7 +242,7 @@ export function LembarPage({ siteId, offline }: { siteId: string; offline: boole
             <a className={cn('underline-offset-4 hover:underline', offline && 'font-bold text-foreground')} href={`/lembar/${site.id}?offline=1`}>
               tanpa sinyal
             </a>{' '}
-            · prototipe, data rekaan
+            · prototipe
           </p>
         </div>
       </main>

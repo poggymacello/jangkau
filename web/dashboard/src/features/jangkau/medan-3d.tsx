@@ -551,7 +551,7 @@ export function Medan3DPage() {
             </div>
           </div>
         )}
-        <Attribution className='pointer-events-auto max-w-xl rounded-xl border bg-background/85 px-3 py-2 shadow-sm backdrop-blur md:me-14' />
+        <Attribution className='pointer-events-auto min-w-0 rounded-xl border bg-background/85 px-3 py-2 shadow-sm backdrop-blur md:me-14' />
       </div>
       <PhoneDialog />
       <StreetViewDialog />
@@ -562,7 +562,7 @@ export function Medan3DPage() {
 const DETAIL_NOTE: Record<DetailState, string> = {
   off: '',
   loading: ' Memuat pohon dan batu…',
-  on: ' Pohon dan batu hanya ilustrasi.',
+  on: '',
   error: ' Model pohon dan batu gagal dimuat.',
 }
 

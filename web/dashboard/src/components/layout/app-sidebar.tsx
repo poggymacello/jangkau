@@ -50,7 +50,7 @@ function ScenarioMenu() {
           <DropdownMenuRadioItem value='stale'>Data basi (47 menit)</DropdownMenuRadioItem>
         </DropdownMenuRadioGroup>
         <DropdownMenuSeparator />
-        <DropdownMenuLabel className='text-xs text-muted-foreground'>Jalankan · Simulasi, data rekaan</DropdownMenuLabel>
+        <DropdownMenuLabel className='text-xs text-muted-foreground'>Simulasi</DropdownMenuLabel>
         {(Object.keys(SCENARIOS) as ScenarioId[]).map((id) => (
           <DropdownMenuItem key={id} onSelect={() => run(id)} className='items-start'>
             <Play className='mt-0.5' />
