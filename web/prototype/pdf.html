@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar PDF Gunung Contoh · Prototipe Jangkau</title>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/components.css">
+<link rel="stylesheet" href="prototype.css">
+</head>
+<body class="jk-app pt-print-page" data-page="pdf">
+<div class="pt-demo">
+  <strong>Prototipe, data rekaan.</strong> Pratinjau lembar PDF A4 yang nanti dibuat server.
+  <button class="jk-chip" type="button" data-print>Cetak atau simpan PDF</button>
+  <a href="dasbor.html">Kembali ke dasbor</a>
+</div>
+
+<article class="pt-a4">
+  <header class="pt-a4__head">
+    <div>
+      <span class="jk-label">Lembar info lokasi terdampak · Kabupaten Contoh</span>
+      <h1>Gunung Contoh</h1>
+      <div class="pt-a4__meta">
+        <span><strong>Sumber: MAGMA Indonesia, PVMBG</strong></span>
+        <span>Terbit di MAGMA: 11 Des 2026 12:00 WIB · Dibuat Jangkau: 11 Des 2026 12:06 WIB</span>
+        <span>Jangkau bukan kanal peringatan resmi PVMBG.</span>
+      </div>
+    </div>
+    <span class="jk-level jk-level--lg jk-level--3"><span class="jk-level__num"><span class="jk-sr">Level </span>III</span><span class="jk-level__name">Siaga</span></span>
+  </header>
+
+  <figure style="margin: 0">
+    <div class="pt-a4__map" data-map></div>
+    <figcaption class="jk-muted" style="font-size: 7.5pt; margin-top: 1mm">Garis putus-putus: zona turunan dari teks rekomendasi (radius 3 km), bukan peta resmi. Nomor pada peta sama dengan nomor pada tabel. Ungu: baru masuk zona.</figcaption>
+  </figure>
+
+  <section aria-label="Daftar lokasi">
+    <div class="pt-a4__tables" data-tables></div>
+  </section>
+
+  <figure class="jk-official">
+    <figcaption class="jk-official__label">Teks rekomendasi asli, lengkap</figcaption>
+    <blockquote class="jk-official__text" style="margin-left: 0; margin-right: 0">1. Masyarakat di sekitar Gunung Contoh maupun pengunjung, wisatawan, dan pendaki tidak melakukan aktivitas apa pun di dalam radius 3 km dari kawah puncak.
+2. Masyarakat yang tinggal di sepanjang aliran sungai yang berhulu di puncak agar mewaspadai potensi lahar, terutama saat hujan.</blockquote>
+  </figure>
+
+  <footer class="pt-a4__foot">
+    <span>Dokumen ini dihasilkan Jangkau dari data MAGMA Indonesia, PVMBG.</span>
+    <span>Halaman 1 dari 1</span>
+  </footer>
+</article>
+<script src="prototype.js"></script>
+</body>
+</html>

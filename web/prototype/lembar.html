@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14181E">
+<title>Lembar info · Prototipe Jangkau</title>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/components.css">
+<link rel="stylesheet" href="prototype.css">
+</head>
+<body class="jk-app pt-sheet-page" data-page="lembar">
+
+<nav class="pt-demo" aria-label="Kontrol demo">
+  <strong>Prototipe, data rekaan.</strong>
+  <span class="pt-demo__group">Keadaan:
+    <a href="lembar.html" data-state-link="normal">Normal</a>
+    <a href="lembar.html?state=offline" data-state-link="offline">Offline</a>
+    <a href="lembar.html?state=diganti" data-state-link="diganti">Lembar diganti</a>
+    <a href="lembar.html?state=luar" data-state-link="luar">Di luar zona</a>
+  </span>
+  <a href="./">Semua layar</a>
+</nav>
+
+<main class="jk-sheet">
+  <div class="jk-banner" data-when="offline" hidden role="status">
+    <span class="jk-i jk-i--offline" aria-hidden="true"></span>
+    <div class="jk-banner__body"><span class="jk-banner__title">Anda sedang offline</span>Isi lembar ini dari simpanan di HP. Konfirmasi tetap bisa ditekan.</div>
+  </div>
+  <div class="jk-banner jk-banner--info" data-when="diganti" hidden role="alert">
+    <span class="jk-i jk-i--refresh" aria-hidden="true"></span>
+    <div class="jk-banner__body"><span class="jk-banner__title">Lembar ini sudah diganti</span>Ada rekomendasi yang lebih baru (terbit 12:00 WIB). Konfirmasi hanya bisa untuk lembar terbaru.</div>
+    <div class="jk-banner__action"><a class="jk-btn jk-btn--sm" href="lembar.html">Buka lembar terbaru</a></div>
+  </div>
+
+  <div class="pt-sheet-body" data-sheet-body>
+    <header class="pt-sheet-head">
+      <span class="jk-label">Lembar info untuk</span>
+      <h1 class="pt-sheet-title" data-site-name>SD Negeri 2 Sukamaju</h1>
+      <p class="jk-muted">Desa Sukamaju, Kec. Contoh</p>
+    </header>
+
+    <div class="jk-inzone" data-zone>
+      <span class="jk-i jk-i--zone" aria-hidden="true"></span>
+      <div><span class="jk-inzone__title">Lokasi Anda di dalam zona</span><span class="jk-inzone__detail">1,9 km dari kawah. Zona radius 3 km, turunan dari teks rekomendasi.</span></div>
+    </div>
+
+    <div class="pt-volcano">
+      <span>Gunung Contoh</span>
+      <span class="jk-level jk-level--lg jk-level--3"><span class="jk-level__num"><span class="jk-sr">Level </span>III</span><span class="jk-level__name">Siaga</span></span>
+    </div>
+
+    <figure class="jk-official jk-official--lg">
+      <figcaption class="jk-official__label">Teks rekomendasi resmi</figcaption>
+      <blockquote class="jk-official__text" style="margin-left: 0; margin-right: 0" data-official-text>Masyarakat di sekitar Gunung Contoh maupun pengunjung, wisatawan, dan pendaki tidak melakukan aktivitas apa pun di dalam radius 3 km dari kawah puncak.</blockquote>
+      <p class="jk-official__meta" data-official-meta>Terbit di MAGMA: 11 Des 2026 12:00 WIB</p>
+    </figure>
+    <span class="jk-fresh" data-fresh><span class="jk-i jk-i--clock" aria-hidden="true"></span>Data di HP ini: 2 mnt lalu</span>
+
+    <div data-when="normal offline luar">
+      <button class="jk-ack" type="button" data-ack>Saya sudah menerima</button>
+      <span class="jk-ack__hint" data-ack-hint>Ketuk sekali. BPBD akan melihat jam konfirmasi Anda.</span>
+    </div>
+
+    <fieldset class="jk-choices" data-when="normal offline luar">
+      <legend>Status lokasi (opsional)</legend>
+      <label class="jk-choice"><input type="radio" name="status-lokasi" value="normal"> Normal</label>
+      <label class="jk-choice"><input type="radio" name="status-lokasi" value="ditutup"> Ditutup</label>
+      <label class="jk-choice"><input type="radio" name="status-lokasi" value="evakuasi"> Evakuasi berjalan</label>
+    </fieldset>
+
+    <div class="pt-tools">
+      <button class="jk-btn jk-btn--lg jk-btn--block" type="button" data-audio><span class="jk-i jk-i--audio" aria-hidden="true"></span>Putar audio pengumuman</button>
+      <details class="pt-details">
+        <summary class="jk-btn jk-btn--lg jk-btn--block"><span class="jk-i jk-i--map" aria-hidden="true"></span>Peta kecil offline</summary>
+        <div class="pt-details__map">
+          <div data-map></div>
+          <p>Garis putus-putus: zona turunan dari teks rekomendasi, bukan peta resmi.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <footer class="jk-attribution jk-attribution--stack">
+    <span class="jk-attribution__source">Sumber: MAGMA Indonesia, PVMBG</span>
+    <span>Terbit di MAGMA: <time datetime="2026-12-11T12:00+07:00">11 Des 2026 12:00 WIB</time></span>
+    <span>Dicek Jangkau: 2 menit lalu</span>
+    <span class="jk-attribution__disclaimer">Jangkau bukan kanal peringatan resmi PVMBG.</span>
+  </footer>
+</main>
+<script src="prototype.js"></script>
+</body>
+</html>
