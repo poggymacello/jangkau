@@ -1,0 +1,4 @@
+# Positif palsu (diperiksa 11 Des 2026): NTFY_TOKEN di .env.example kosong. Aturan generic-api-key
+# membaca baris berikutnya (NTFY_TOPIK_AWALAN=jangkau-, awalan nama topik, bukan rahasia) sebagai nilainya.
+# Urutan baris sudah diubah di commit berikutnya agar pola ini tidak terulang.
+a49188f0ffee07df092a442a9f7410848c56efb2:.env.example:generic-api-key:18

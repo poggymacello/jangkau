@@ -75,6 +75,7 @@ Semua pemeriksaan di atas berjalan otomatis di `.github/workflows/ci.yml` pada s
 | 11 Des 2026 | Rute kerangka `/api/status-gunung` memanggil MAGMA langsung untuk pengunjung tanpa login, tanpa objek atribusi, dan gagal 500 di mode replay | Rute dihapus. Status gunung dilayani `/api/gunung` dari data yang sudah diambil poller, lengkap dengan atribusi |
 | 11 Des 2026 | Respons API belum punya CSP, Permissions-Policy, HSTS | Ditambahkan, dengan tes |
 | 11 Des 2026 | Belum ada pengecekan otomatis bahwa rute baru membawa atribusi | Tes yang memaksa setiap rute GET dikelompokkan dan dicek |
+| 11 Des 2026 | gitleaks menandai `.env.example` baris 18 (commit a49188f): `NTFY_TOKEN=` kosong, tetapi aturan `generic-api-key` membaca baris berikutnya `NTFY_TOPIK_AWALAN=jangkau-` sebagai nilai | Diperiksa: positif palsu, tidak ada rahasia. Urutan baris diubah; sidik jari temuan lama dicatat di `.gitleaksignore` dengan alasannya |
 
 ## 5. Risiko yang tersisa
 
