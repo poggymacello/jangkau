@@ -1,5 +1,7 @@
 # Jangkau
 
+![Jangkau: dari laporan resmi MAGMA ke lembar per lokasi dan dasbor BPBD](docs/img/jangkau-banner.png)
+
 Aplikasi untuk BPBD agar informasi resmi MAGMA Indonesia sampai ke orang yang harus bertindak di lapangan, dengan catatan siapa saja yang sudah menerimanya. Dibuat untuk MAGMA API HACK 2026 (PVMBG – Badan Geologi).
 
 > Sumber data: MAGMA Indonesia, PVMBG. Aplikasi ini bukan kanal peringatan resmi PVMBG dan tidak memprakirakan status maupun sebaran abu.
@@ -43,6 +45,21 @@ Pengguna utama adalah operator Pusdalops BPBD kabupaten/kota. Pengguna kedua ada
 6. **Pantau.** Panel operasi menunjukkan lokasi yang sudah menerima dan yang belum. Warga yang memindai QR di lokasi membuka halaman info `/info/{lokasi}`.
 
 Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tanggal Y". Zona itu bukan KRB. Lokasi di luar zona ditulis "tidak termasuk radius rekomendasi saat ini". Jangkau tidak mengeluarkan perintah evakuasi atau penutupan; kewenangan itu ada pada Pemda, BPBD, dan pengelola kawasan.
+
+### Tampilan
+
+<table>
+  <tr>
+    <td width="70%"><img src="docs/img/dasbor-bpbd.jpg" alt="Dasbor BPBD: lokasi di dalam zona, status penerimaan lembar, dan peta zona"></td>
+    <td width="30%"><img src="docs/img/lembar-hp.jpg" alt="Lembar lokasi di HP dengan teks rekomendasi resmi dan tombol Saya sudah menerima"></td>
+  </tr>
+  <tr>
+    <td><b>Dasbor BPBD</b>: lokasi di dalam zona, siapa yang sudah menerima lembar, dan lokasi yang baru masuk zona.</td>
+    <td><b>Lembar lokasi di HP</b>: teks rekomendasi resmi apa adanya dan tombol "Saya sudah menerima".</td>
+  </tr>
+</table>
+
+<sub>Tangkapan layar dari skenario simulasi Merapi (data penerimaan rekaan). Sumber data: MAGMA Indonesia, PVMBG. Bukan kanal peringatan resmi PVMBG.</sub>
 
 ### Status setiap fitur
 
