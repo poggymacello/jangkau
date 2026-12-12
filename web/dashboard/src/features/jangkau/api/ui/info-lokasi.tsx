@@ -191,10 +191,12 @@ export function InfoLokasi({ lokasiId }: { lokasiId: string }) {
         terbit={data.atribusi.waktu_terbit}
         age={{
           label:
-            menit === null
-              ? 'Dicek Jangkau: tidak diketahui'
-              : `Dicek Jangkau: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`,
-          stale: menit === null || menit > 15,
+            data.mode === 'replay'
+              ? 'Mode replay: data historis PVMBG'
+              : menit === null
+                ? 'Dicek Jangkau: tidak diketahui'
+                : `Dicek Jangkau: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`,
+          stale: data.mode !== 'replay' && (menit === null || menit > 15),
         }}
       />
     </Bingkai>

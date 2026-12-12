@@ -203,7 +203,7 @@ export interface RespLembar {
   gunung: Pick<
     Gunung,
     'kode' | 'nama' | 'level' | 'status_teks' | 'level_berlaku'
-  >
+  > & { sumber_level?: 'magma_terkini' | 'replay' }
   kejadian: {
     jenis: JenisKejadian
     nomor: string
@@ -224,7 +224,11 @@ export interface RespLembar {
   diterima_pada: string | null
   kedaluwarsa: string
   atribusi: Atribusi
+  /** replay: level & umur data berasal dari skenario historis, bukan MAGMA hari ini. */
+  mode?: ModeServer
 }
+
+export type ModeServer = 'live' | 'replay'
 
 /** Kutipan resmi bertanggal (verbatim, diisi operator dari rilis resmi). */
 export interface KutipanResmi {
@@ -259,6 +263,7 @@ export interface RespInfo {
     url_resmi: string | null
   }[]
   atribusi: Atribusi
+  mode?: ModeServer
 }
 
 export interface RingkasNotifikasi {

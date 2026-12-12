@@ -5,13 +5,26 @@
  * - Salinan terakhir disimpan di HP; tanpa sinyal, salinan itu tampil dengan label usang.
  * - Kutipan resmi bertanggal (F10), notifikasi Web Push (F12), cetak / simpan PDF (F13).
  */
-import { useEffect, useState } from 'react'
-import { AlertTriangle, Bell, BellOff, Check, Printer } from 'lucide-react'
+import { useCallback, useEffect, useState } from 'react'
+import {
+  AlertTriangle,
+  Bell,
+  BellOff,
+  Check,
+  CloudOff,
+  Printer,
+} from 'lucide-react'
 import { Logo } from '@/assets/logo'
 import { Attribution } from '../../components/attribution'
 import { LevelTeks } from '../../components/status'
 import { ambil, enc, GalatApi, minta, pesanDari } from '../client'
-import { bacaLembar, simpanLembar } from '../lembar-offline'
+import {
+  bacaLembar,
+  bacaTertunda,
+  hapusTertunda,
+  simpanLembar,
+  simpanTertunda,
+} from '../lembar-offline'
 import { angkaLevel } from '../mappers'
 import {
   aktifkanPush,
@@ -191,33 +204,89 @@ export function LembarToken({ token }: { token: string }) {
     }
   }, [token])
 
+  /** Jam tombol ditekan saat belum ada sinyal; dikirim ulang otomatis. */
+  const [tertunda, setTertunda] = useState<string | null>(null)
+
+  const tandaiDiterima = useCallback(
+    (waktu: string) => {
+      setDiterima(waktu)
+      setTertunda(null)
+      void hapusTertunda(token)
+      setData((d) => {
+        if (d)
+          void simpanLembar(token, {
+            ...d,
+            sudah_diterima: true,
+            diterima_pada: waktu,
+          })
+        return d
+      })
+    },
+    [token]
+  )
+
+  /** Kirim konfirmasi. `ditekanPada` diisi bila ini kiriman ulang dari antrean di HP. */
+  const kirimKonfirmasi = useCallback(
+    async (ditekanPada: string | null) => {
+      try {
+        const r = await minta<{ diterima_pada: string }>(
+          'POST',
+          `/api/lembar/${enc(token)}/diterima`,
+          ditekanPada ? { ditekan_pada: ditekanPada } : undefined
+        )
+        tandaiDiterima(r.diterima_pada)
+        setGalat(null)
+      } catch (e) {
+        if (e instanceof GalatApi && e.status === 409) {
+          // sudah tercatat di server (mis. kiriman ulang sebelumnya sampai)
+          tandaiDiterima(ditekanPada ?? new Date().toISOString())
+        } else if (e instanceof GalatApi && e.status === 0) {
+          const jamTekan = ditekanPada ?? new Date().toISOString()
+          setTertunda(jamTekan)
+          void simpanTertunda(token, jamTekan)
+        } else {
+          setTertunda(null)
+          void hapusTertunda(token)
+          setGalat(pesanToken(e))
+        }
+      }
+    },
+    [token, tandaiDiterima]
+  )
+
   const konfirmasi = async () => {
     setSibuk(true)
     setGalat(null)
     try {
-      const r = await minta<{ diterima_pada: string }>(
-        'POST',
-        `/api/lembar/${enc(token)}/diterima`
-      )
-      setDiterima(r.diterima_pada)
-      if (data)
-        void simpanLembar(token, {
-          ...data,
-          sudah_diterima: true,
-          diterima_pada: r.diterima_pada,
-        })
-    } catch (e) {
-      if (e instanceof GalatApi && e.status === 409)
-        setDiterima(data?.diterima_pada ?? new Date().toISOString())
-      else if (e instanceof GalatApi && e.status === 0)
-        setGalat(
-          'Belum terkirim karena tidak ada sinyal. Tekan lagi saat ada sinyal.'
-        )
-      else setGalat(pesanToken(e))
+      await kirimKonfirmasi(null)
     } finally {
       setSibuk(false)
     }
   }
+
+  // Antrean dari kunjungan sebelumnya (tombol ditekan tanpa sinyal, lalu halaman ditutup).
+  useEffect(() => {
+    let hidup = true
+    void bacaTertunda(token).then((t) => {
+      if (hidup && t) setTertunda(t)
+    })
+    return () => {
+      hidup = false
+    }
+  }, [token])
+
+  // Kirim ulang saat sinyal kembali, dan berkala selama masih tertunda.
+  useEffect(() => {
+    if (!tertunda || diterima) return
+    const coba = () => void kirimKonfirmasi(tertunda)
+    coba()
+    window.addEventListener('online', coba)
+    const id = window.setInterval(coba, 15_000)
+    return () => {
+      window.removeEventListener('online', coba)
+      window.clearInterval(id)
+    }
+  }, [tertunda, diterima, kirimKonfirmasi])
 
   if (!data)
     return (
@@ -314,6 +383,22 @@ export function LembarToken({ token }: { token: string }) {
             </span>
             Diterima {jam(diterima)} WIB
           </div>
+        ) : tertunda ? (
+          <div
+            role='status'
+            className='flex gap-3 rounded-2xl bg-silent/10 p-4 ring-1 ring-silent/30'
+          >
+            <CloudOff className='mt-0.5 size-5 shrink-0 text-silent' />
+            <div className='text-sm'>
+              <p className='font-bold'>
+                Tersimpan di HP pukul {jam(tertunda)} WIB
+              </p>
+              <p className='mt-0.5 text-muted-foreground'>
+                Belum ada sinyal. Konfirmasi terkirim otomatis begitu sinyal
+                kembali, dengan jam tekan ini. Tidak perlu menekan lagi.
+              </p>
+            </div>
+          </div>
         ) : (
           <button
             type='button'
@@ -347,13 +432,16 @@ export function LembarToken({ token }: { token: string }) {
         className='mt-auto pt-8'
         terbit={data.atribusi.waktu_terbit}
         age={{
-          label:
-            menit === null
-              ? 'Dicek Jangkau: tidak diketahui'
-              : dariSalinan
-                ? `Salinan di HP: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`
+          label: dariSalinan
+            ? `Salinan di HP: ${menit === null || menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`
+            : data.mode === 'replay'
+              ? 'Mode replay: data historis PVMBG'
+              : menit === null
+                ? 'Dicek Jangkau: tidak diketahui'
                 : `Dicek Jangkau: ${menit < 1 ? 'baru saja' : `${durasi(menit)} lalu`}`,
-          stale: dariSalinan !== null || menit === null || menit > 15,
+          stale:
+            dariSalinan !== null ||
+            (data.mode !== 'replay' && (menit === null || menit > 15)),
         }}
       />
     </Bingkai>

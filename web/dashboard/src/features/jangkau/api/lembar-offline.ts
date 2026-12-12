@@ -49,3 +49,35 @@ export async function bacaLembar(
     return null
   }
 }
+
+/**
+ * "Saya sudah menerima" yang ditekan tanpa sinyal. Jam tekan disimpan di HP dan dikirim ulang
+ * otomatis saat sinyal kembali; server memakai jam tekan itu (dibatasi ke jam kirim..sekarang).
+ */
+async function kunciTertunda(token: string) {
+  return `${await kunci(token)}:diterima`
+}
+
+export async function simpanTertunda(token: string, ditekan_pada: string) {
+  try {
+    await idb.set(await kunciTertunda(token), ditekan_pada)
+  } catch {
+    // tanpa IndexedDB: antrean hanya hidup selama halaman terbuka
+  }
+}
+
+export async function bacaTertunda(token: string): Promise<string | null> {
+  try {
+    return (await idb.get<string>(await kunciTertunda(token))) ?? null
+  } catch {
+    return null
+  }
+}
+
+export async function hapusTertunda(token: string) {
+  try {
+    await idb.del(await kunciTertunda(token))
+  } catch {
+    // abaikan
+  }
+}

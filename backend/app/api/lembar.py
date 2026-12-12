@@ -2,13 +2,14 @@
 from __future__ import annotations
 
 import logging
+import re
 from datetime import UTC, datetime
 from typing import Annotated
 
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Path
 from pydantic import BaseModel, Field, StringConstraints
 
-from app import auth, notify
+from app import auth, config, notify
 from app.api.kutipan import kutipan_gunung
 from app.api.umum import KET_DALAM, KET_LUAR, POLA_ID, POLA_TOKEN, atribusi, batasi, st
 from app.engine import JENIS_LINIMASA_LEMBAR
@@ -24,9 +25,32 @@ MAKS_LINIMASA = 20
 # STATUS, supaya erupsi tidak tenggelam di antara laporan rutin.
 
 
+_ROMAWI = {"IV": 4, "III": 3, "II": 2, "I": 1}
+
+
+def _level_replay(kode: str) -> tuple[int | None, str, str] | None:
+    """Mode replay: level dari laporan replay terakhir (VAR/VEN), bukan level hari ini.
+
+    Tanpa ini lembar replay Lewotobi Nov 2024 menampilkan "Level II" (status hari ini)
+    padahal teks rekomendasi dan pemicunya Level III/IV.
+    """
+    for k in st().daftar_kejadian(kode=kode, limit=50):
+        teks = k.level_teks or ""
+        if k.jenis != "VONA" and teks.startswith("Level"):
+            m = re.match(r"Level\s+(IV|III|II|I)\b", teks)
+            return (_ROMAWI[m.group(1)] if m else None, teks, k.waktu_terbit.date().isoformat())
+    return None
+
+
 def _status_gunung(g: Gunung) -> dict:
-    return {"kode": g.kode, "nama": g.nama, "level": g.level,
-            "status_teks": g.status_teks, "level_berlaku": g.level_berlaku}
+    hasil = {"kode": g.kode, "nama": g.nama, "level": g.level,
+             "status_teks": g.status_teks, "level_berlaku": g.level_berlaku,
+             "sumber_level": "magma_terkini"}
+    if config.JANGKAU_MODE == "replay":
+        r = _level_replay(g.kode)
+        if r:
+            hasil.update(level=r[0], status_teks=r[1], level_berlaku=r[2], sumber_level="replay")
+    return hasil
 
 
 def _lokasi_publik(lok: Lokasi) -> dict:
@@ -157,15 +181,28 @@ def lembar(token: str = Path(pattern=POLA_TOKEN)):
         "diterima_pada": k.diterima_pada,
         "kedaluwarsa": k.kedaluwarsa,
         "atribusi": atribusi(kej),
+        "mode": config.JANGKAU_MODE,
     }
 
 
+class BadanDiterima(BaseModel):
+    """Opsional: jam tombol ditekan di HP. Dipakai bila konfirmasi tertunda karena tanpa sinyal."""
+    ditekan_pada: datetime | None = None
+
+
 @router.post("/lembar/{token}/diterima", dependencies=[Depends(batasi)])
-def diterima(token: str = Path(pattern=POLA_TOKEN)):
+def diterima(token: str = Path(pattern=POLA_TOKEN), body: BadanDiterima | None = None):
     k = konfirmasi_valid(token)
     if k.diterima_pada is not None:
         raise HTTPException(409, "Tautan ini sudah dipakai")
     waktu = datetime.now(UTC)
+    t = body.ditekan_pada if body else None
+    if t is not None:
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=UTC)
+        dikirim = k.dikirim_pada if k.dikirim_pada.tzinfo else k.dikirim_pada.replace(tzinfo=UTC)
+        # jam HP tidak dipercaya penuh: dibatasi antara jam lembar dikirim dan sekarang
+        waktu = min(max(t, dikirim), waktu)
     st().tandai_diterima(k.id, waktu)
     return {"paket_id": k.paket_id, "diterima_pada": waktu}
 
@@ -187,5 +224,6 @@ def info(lokasi_id: str = Path(pattern=POLA_ID)):
                 {"jenis": x.jenis, "nomor": x.nomor, "waktu_terbit": x.waktu_terbit,
                  "level_teks": x.level_teks, "url_resmi": x.url_resmi} for x in kejadian],
             "atribusi": atribusi(kejadian[0] if kejadian else None),
+            "mode": config.JANGKAU_MODE,
         }
     raise HTTPException(404, "Lokasi tidak ditemukan")
