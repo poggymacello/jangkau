@@ -1,6 +1,7 @@
 """Tes REST API (TestClient tanpa lifespan: tidak ada scheduler, tidak ada jaringan)."""
 import json
 import re
+import time
 from datetime import UTC, datetime, timedelta
 
 import pytest
@@ -209,3 +210,60 @@ def test_openapi_memuat_semua_rute(c):
               "/api/zona/{zona_id}/setujui", "/api/paket/kirim", "/api/lembar/{token}",
               "/api/lembar/{token}/diterima", "/api/info/{lokasi_id}"]:
         assert p in paths
+
+
+def test_lembar_level_replay_dari_laporan_bukan_hari_ini(c, monkeypatch):
+    """Replay: badge level lembar/info mengikuti laporan replay (Level III), bukan status
+    MAGMA hari ini (Level II). Live: tetap status MAGMA terkini."""
+    from app import config
+    store.simpan_gunung([uji.GUNUNG.model_copy(update={
+        "level": 2, "status_teks": "Level II (Waspada)", "level_berlaku": "2026-12-12"})])
+    h = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
+    pid, lok = h.paket[0].id, h.paket[0].lokasi_id
+    token = c.post("/api/paket/kirim", json={"paket_ids": [pid]}).json()["data"][0]["tautan"][3:]
+
+    monkeypatch.setattr(config, "JANGKAU_MODE", "replay")
+    b = _cek(c.get(f"/api/lembar/{token}"))
+    assert b["mode"] == "replay"
+    assert b["gunung"]["level"] == 3 and b["gunung"]["status_teks"] == "Level III (Siaga)"
+    assert b["gunung"]["sumber_level"] == "replay"
+    i = _cek(c.get(f"/api/info/{lok}"))
+    assert i["gunung"]["level"] == 3 and i["mode"] == "replay"
+
+    monkeypatch.setattr(config, "JANGKAU_MODE", "live")
+    b = _cek(c.get(f"/api/lembar/{token}"))
+    assert b["mode"] == "live" and b["gunung"]["level"] == 2
+    assert b["gunung"]["sumber_level"] == "magma_terkini"
+
+
+def test_diterima_tertunda_pakai_jam_tekan_yang_dibatasi(c):
+    """Konfirmasi yang tertunda (tanpa sinyal) memakai jam tekan di HP, dibatasi ke
+    [jam dikirim, sekarang] supaya jam HP yang salah tidak menulis waktu mustahil."""
+    from app.engine.paket import hash_token
+
+    def kirim_satu(nomor: str, menit: int) -> str:
+        h = engine.proses_kejadian(uji.kejadian("VAR", nomor, uji.TEKS_3KM if menit == 0 else uji.TEKS_7KM, menit))
+        pid = next(p.id for p in h.paket if p.status == "baru")
+        return c.post("/api/paket/kirim", json={"paket_ids": [pid]}).json()["data"][0]["tautan"][3:]
+
+    t1 = kirim_satu("1", 0)
+    ditekan = datetime.now(UTC) + timedelta(milliseconds=50)   # ditekan offline, terkirim nanti
+    time.sleep(1.2)
+    r = c.post(f"/api/lembar/{t1}/diterima", json={"ditekan_pada": ditekan.isoformat()})
+    assert r.status_code == 200
+    assert abs(datetime.fromisoformat(r.json()["diterima_pada"]) - ditekan) < timedelta(milliseconds=1)
+    assert c.post(f"/api/lembar/{t1}/diterima").status_code == 409
+
+    t2 = kirim_satu("2", 10)
+    dikirim = store.konfirmasi_by_hash(hash_token(t2)).dikirim_pada
+    r = c.post(f"/api/lembar/{t2}/diterima",
+               json={"ditekan_pada": (datetime.now(UTC) - timedelta(days=30)).isoformat()})
+    assert datetime.fromisoformat(r.json()["diterima_pada"]) == dikirim.replace(tzinfo=dikirim.tzinfo or UTC)
+
+
+def test_diterima_jam_tekan_masa_depan_dipotong_ke_sekarang(c):
+    h = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
+    tok = c.post("/api/paket/kirim", json={"paket_ids": [h.paket[0].id]}).json()["data"][0]["tautan"][3:]
+    r = c.post(f"/api/lembar/{tok}/diterima",
+               json={"ditekan_pada": (datetime.now(UTC) + timedelta(days=1)).isoformat()})
+    assert datetime.fromisoformat(r.json()["diterima_pada"]) <= datetime.now(UTC)
