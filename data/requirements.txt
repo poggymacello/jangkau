@@ -1,0 +1,6 @@
+# Hanya untuk data/build.py (pra-hitung data lokasi). Backend tidak membutuhkan paket ini.
+numpy==2.2.6
+shapely==2.2.0
+pyproj==3.7.1
+rasterio==1.5.2
+pyogrio==0.13.0
