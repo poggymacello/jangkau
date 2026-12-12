@@ -7,8 +7,10 @@ Prinsip:
 - Tidak pernah menebak angka. Setiap angka jarak di teks harus terpakai oleh
   salah satu pola (radius, sektor, sungai, sempadan). Angka yang tersisa
   membuat hasil `perlu_cek=True` dan disebut di `alasan`.
-- Yang tidak bisa dipetakan (alur sungai, pusat lain seperti pulau baru,
-  kawah bernama, desa relokasi, batas garis pantai) -> `perlu_cek=True`.
+- Yang tidak bisa dipetakan pasti dari teks saja (alur sungai, pusat lain seperti
+  pulau baru, kawah bernama, desa relokasi, batas garis pantai) -> `perlu_cek=True`.
+  Koridor sungai digambar engine bila ada data sungai, tetapi tetap perlu dicek.
+- Jarak "berpotensi ... hingga N km" adalah jangkauan potensi, bukan batas larangan.
 - Teks asli selalu dikembalikan utuh di `teks_asli`.
 
 Pola yang dikenali (contoh nyata ada di `korpus/*.json`):
@@ -181,6 +183,7 @@ def _kalimat_semua(teks: str) -> list[str]:
     return kalimat
 
 
+_RE_JANGKAUAN_POTENSI = re.compile(r"\bberpotensi\b[^.;]*\bhingga\s+(?:jarak\s+)?$", re.IGNORECASE)
 _RE_LARANGAN = re.compile(
     r"\btidak\s+(?:melakukan|beraktivitas|memasuki|mendekati|berada|diperbolehkan|mendaki)|\bdilarang",
     re.IGNORECASE,
@@ -342,6 +345,12 @@ def _urai_kalimat(k: str, utama: str | None, kp: _Kumpul) -> None:
             ada_sektor = True
             continue
 
+        # "berpotensi terlanda ... hingga jarak 17 km": jangkauan potensi, bukan batas larangan
+        if _RE_JANGKAUAN_POTENSI.search(sebelum):
+            kp.tambah_alasan(f"jarak {_fmt(km)} adalah jangkauan potensi, bukan batas larangan "
+                             "(tidak digambar)")
+            continue
+
         kp.tambah_alasan(f"jarak {_fmt(km)} di teks tidak terurai")
 
     if (re.search(r"\bsektor", k, re.IGNORECASE) and _RE_LARANGAN.search(k)
@@ -383,7 +392,9 @@ def parse(teks: str) -> HasilParser:
     sektor_semua = list({(s.arah, s.km): s for s in kp.sektor}.values())
     sungai = list(kp.sungai.values())
     if sungai:
-        kp.tambah_alasan("alur sungai tidak digambar (belum ada geometri sungai): "
+        # parser tidak tahu apakah geometri sungai tersedia; engine yang mencatat
+        # apa yang benar-benar digambar dan asumsinya
+        kp.tambah_alasan("alur sungai disebut, cocokkan gambar zona dengan teks: "
                          + ", ".join(s.nama for s in sungai))
     if radius is None and not sektor_semua:
         kp.tambah_alasan("tidak ada radius atau sektor yang bisa digambar")
