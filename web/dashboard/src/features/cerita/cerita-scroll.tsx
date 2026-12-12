@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { Link } from '@tanstack/react-router'
-import { Check } from 'lucide-react'
+import { Check, ChevronDown } from 'lucide-react'
 import type { Map as MlMap } from 'maplibre-gl'
 import { type Cerita, belumMenerima, fmtAngka, rentangTanggal, waktuWita } from './data'
 import { arah, B2, BABAK, clamp, kameraPada, lerp, local, smoothstep, tahapPada } from './linimasa'
 import { buatPeta, gayaLokasi, isiSumber, pasangLapisan, ZONA_KOSONG, zonaPenuh, zonaTumbuh } from './peta'
-import { Atribusi, KartuTahap, LevelChip } from './bagian'
+import { Atribusi, KartuTahap } from './bagian'
 
 /** Teks dengan visibilitas dari jarak ke p: pusat c, setengah lebar w, dataran h. */
 type Teks = { c: number; w: number; h?: number }
@@ -53,7 +53,6 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
     const angka = (k: string) => satu<HTMLElement>(`[data-angka="${k}"]`)
     const nDesa = angka('desa')
     const nJiwa = angka('jiwa')
-    const nLokasi = angka('lokasi')
     const nLembar = angka('lembar')
     const nTerima = angka('terima')
     const kotakAngka = satu<HTMLElement>('[data-kotak-angka]')
@@ -211,7 +210,6 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
       const akhirFrasa = B2.terbang(frasa0 - 1)[1]
       const ko = smoothstep(akhirFrasa - 0.01, akhirFrasa + 0.005, pp) * (1 - smoothstep(BABAK[3], BABAK[3] + 0.015, pp))
       keterangan.style.opacity = ko.toFixed(3)
-      keterangan.style.maxHeight = `${(ko * 3.2).toFixed(2)}em`
 
       // angka naik bertahap mengikuti p
       const R = c.ringkas
@@ -220,8 +218,7 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
       const g = pp >= BABAK[3] ? st.g : 1
       nDesa.textContent = fmtAngka(lerp(a.desa, b.desa, g))
       nJiwa.textContent = fmtAngka(lerp(a.jiwa, b.jiwa, g))
-      nLokasi.textContent = fmtAngka(lerp(a.lokasi, b.lokasi, g))
-      kotakAngka.style.opacity = smoothstep(akhirFrasa, akhirFrasa + 0.012, pp).toFixed(3)
+      kotakAngka.style.opacity = smoothstep(BABAK[3] + 0.005, BABAK[3] + 0.02, pp).toFixed(3)
 
       const ti = st.terap >= 0 ? st.terap : 0
       if (ti !== prev.terbitI) {
@@ -349,9 +346,9 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
             res()
           })
         })
-        muat.textContent = `Memuat medan ${Math.round(((k + 1) / sampel.length) * 100)}%`
+        muat.style.setProperty('--m', ((k + 1) / sampel.length).toFixed(3))
       }
-      muat.textContent = ''
+      muat.dataset.selesai = ''
       prefetch = false
       prev.p = -1
     }
@@ -383,11 +380,12 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
           kamera(p)
           if ((awalP ?? 0) > 0.05) {
             prefetch = false
-            muat.textContent = ''
+            muat.dataset.selesai = ''
           } else void muatJalur()
         })
       })
       .catch(() => {
+        muat.dataset.galat = ''
         muat.textContent = 'Peta tidak bisa dimuat'
       })
 
@@ -449,94 +447,77 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
         )
       )}
 
-      {/* babak 0: judul */}
+      {/* babak 0: judul di tengah */}
       <section {...attr(T_JUDUL)} className='cerita-teks fixed inset-0 z-20 flex flex-col items-center justify-center px-6 text-center'>
-        <p className='text-xs font-semibold tracking-[0.18em] text-white/70 uppercase'>
-          {c.gunung.nama} · {rentangTanggal(t0.waktu_terbit, akhirT.waktu_terbit)}
-        </p>
-        <h1 className='mt-4 max-w-3xl text-5xl leading-[1.02] font-extrabold tracking-tight text-balance md:text-7xl'>
+        <h1 className='max-w-4xl text-[3.4rem] leading-[0.98] font-extrabold tracking-tight text-balance md:text-8xl'>
           Satu kalimat dari PVMBG
         </h1>
-        <p data-muat className='mt-8 h-4 text-xs text-white/60 tnum' aria-live='polite' />
-        <p className='mt-2 text-xs text-white/60'>Gulir</p>
-      </section>
-
-      {/* babak 1: medan dan desa */}
-      <section {...attr(T_DESA)} className='cerita-teks cerita-kolom'>
-        <p className='text-6xl font-extrabold tracking-tight tnum md:text-7xl'>{fmtAngka(c.semua.desa)} desa</p>
-        <p className='mt-3 text-lg text-white/85'>
-          dalam {fmtAngka(c.radius_data_km)} km dari puncak {c.gunung.nama}
-          {c.wilayah ? `, ${c.wilayah.split(',')[0]}` : ''}
+        <p className='mt-5 text-base text-white/75 md:text-lg'>
+          {c.gunung.nama}, {rentangTanggal(t0.waktu_terbit, akhirT.waktu_terbit)}
         </p>
-        <p className='mt-2 text-sm text-white/60 tnum'>
-          {fmtAngka(c.semua.jiwa)} jiwa · {fmtAngka(c.semua.lain)} sekolah, faskes, dan lokasi lain
-        </p>
-      </section>
-
-      {/* babak 2 dan 3: teks VAR verbatim, lalu waktu */}
-      <section {...attr(T_KARTU)} className='cerita-teks cerita-kolom'>
-        <div className='cerita-kartu'>
-          <div className='grid'>
-            {c.tahap.map((t, j) => (
-              <KartuTahap key={t.nomor} t={t} j={j} />
-            ))}
-          </div>
-          <p data-keterangan className='overflow-hidden pt-2 text-xs font-semibold text-[#F5B266] md:pt-3 md:text-sm' style={{ opacity: 0, maxHeight: 0 }}>
-            Jangkau membaca jaraknya, lalu menggambarnya.
-          </p>
-          <dl data-kotak-angka className='mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-3 md:mt-4 md:pt-4' style={{ opacity: 0 }}>
-            <div>
-              <dd data-angka='desa' className='text-xl font-extrabold tnum md:text-3xl'>0</dd>
-              <dt className='text-xs text-white/60'>desa</dt>
-            </div>
-            <div>
-              <dd data-angka='jiwa' className='text-xl font-extrabold tnum md:text-3xl'>0</dd>
-              <dt className='text-xs text-white/60'>jiwa</dt>
-            </div>
-            <div>
-              <dd data-angka='lokasi' className='text-xl font-extrabold tnum md:text-3xl'>0</dd>
-              <dt className='text-xs text-white/60'>lokasi di zona</dt>
-            </div>
-          </dl>
+        <div className='mt-12 grid place-items-center'>
+          <div data-muat className='cerita-muat' aria-hidden />
+          <ChevronDown className='cerita-isyarat size-5 text-white/60' aria-label='Gulir' />
         </div>
       </section>
 
-      {/* babak 4: lembar */}
+      {/* babak 1: angka besar di kiri bawah, peta yang bicara */}
+      <section {...attr(T_DESA)} className='cerita-teks cerita-kiri-bawah'>
+        <p className='text-7xl leading-[0.9] font-extrabold tracking-tight tnum md:text-[9rem]'>
+          {fmtAngka(c.semua.desa)} desa
+        </p>
+        <p className='mt-3 text-lg text-white/80 md:mt-4 md:text-xl'>dalam {fmtAngka(c.radius_data_km)} km dari puncak</p>
+      </section>
+
+      {/* babak 2 dan 3: kalimat verbatim di kiri, tanpa kotak */}
+      <section {...attr(T_KARTU)} className='cerita-teks cerita-kolom cerita-kolom-lebar'>
+        <div className='cerita-kartu grid'>
+          {c.tahap.map((t, j) => (
+            <KartuTahap key={t.nomor} t={t} j={j} />
+          ))}
+        </div>
+      </section>
+
+      {/* babak 2 dan 3: kanan atas, keterangan lalu angka zona */}
+      <section {...attr(T_KARTU)} className='cerita-teks cerita-kanan-atas grid'>
+        <p data-keterangan className='[grid-area:1/1] self-start text-xl leading-tight font-bold text-balance text-[#F5B266] md:text-3xl' style={{ opacity: 0 }}>
+          Jangkau membaca jaraknya, lalu menggambarnya.
+        </p>
+        <div data-kotak-angka className='[grid-area:1/1]' style={{ opacity: 0 }}>
+          <p className='text-6xl leading-[0.9] font-extrabold tracking-tight tnum md:text-8xl'>
+            <span data-angka='desa'>0</span> desa
+          </p>
+          <p className='mt-2 text-base text-white/80 md:mt-3 md:text-xl'>
+            <span data-angka='jiwa' className='tnum'>0</span> jiwa di zona
+          </p>
+        </div>
+      </section>
+
+      {/* babak 4: angka di kiri, busur lembar keluar dari situ */}
       <section {...attr(T_LEMBAR)} className='cerita-teks cerita-kolom'>
-        <div>
-          <p data-asal-lembar className='w-fit pe-3 text-6xl font-extrabold tracking-tight tnum md:text-7xl'>
-            <span data-angka='lembar'>0</span>
-          </p>
-          <p className='mt-2 text-2xl font-bold'>lembar terkirim</p>
-          <p className='mt-2 text-sm text-white/65'>Satu untuk setiap desa dan lokasi di zona.</p>
-        </div>
+        <p data-asal-lembar className='w-fit pe-4 text-8xl leading-[0.85] font-extrabold tracking-tight tnum md:text-[11rem]'>
+          <span data-angka='lembar'>0</span>
+        </p>
+        <p className='mt-3 text-xl font-semibold text-white/85 md:text-2xl'>lembar terkirim</p>
       </section>
 
-      {/* babak 5: diterima */}
-      <section {...attr(T_TERIMA)} className='cerita-teks cerita-kolom'>
-        <p className='text-6xl font-extrabold tracking-tight tnum md:text-7xl'>
+      {/* babak 5: kiri bawah */}
+      <section {...attr(T_TERIMA)} className='cerita-teks cerita-kiri-bawah'>
+        <p className='text-7xl leading-[0.9] font-extrabold tracking-tight tnum md:text-[9rem]'>
           <span data-angka='terima'>0</span>
-          <span className='text-white/45'>/{fmtAngka(c.akhir.length)}</span>
+          <span className='text-white/40'>/{fmtAngka(c.akhir.length)}</span>
         </p>
-        <p className='mt-2 text-2xl font-bold'>menekan Diterima</p>
-        <p className='mt-2 flex items-center gap-2 text-sm text-white/65'>
-          <span className='cerita-denyut inline-block size-2.5 rounded-full bg-waiting' />
-          Yang belum, terlihat di dasbor.
-        </p>
+        <p className='mt-3 text-lg text-white/80 md:mt-4 md:text-xl'>menekan Diterima</p>
       </section>
 
-      {/* babak 6: ajakan */}
+      {/* babak 6: ajakan di tengah */}
       <section {...attr(T_AJAK)} className='cerita-teks fixed inset-0 z-20 flex flex-col items-center justify-center px-6 text-center'>
-        <h2 className='max-w-2xl text-4xl leading-tight font-extrabold tracking-tight text-balance md:text-6xl'>
+        <h2 className='max-w-3xl text-[2.6rem] leading-[1.02] font-extrabold tracking-tight text-balance md:text-7xl'>
           Dari satu kalimat, sampai ke setiap desa.
         </h2>
-        <div className='mt-4 flex items-center gap-2 text-sm text-white/70'>
-          <LevelChip teks={akhirT.level_teks} />
-          <span className='tnum'>{fmtAngka(c.ringkas[c.ringkas.length - 1].desa)} desa · {fmtAngka(c.akhir.length)} lokasi</span>
-        </div>
         <Link
           to='/'
-          className='pointer-events-auto mt-8 inline-flex h-12 items-center rounded-full bg-white px-7 text-base font-bold text-[#141210] shadow-lg hover:bg-white/90'
+          className='pointer-events-auto mt-10 inline-flex h-12 items-center rounded-full bg-white px-7 text-base font-bold text-[#141210] shadow-lg hover:bg-white/90'
         >
           Buka dasbor
         </Link>
