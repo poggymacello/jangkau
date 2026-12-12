@@ -247,7 +247,12 @@ export const useApi = create<Keadaan & Aksi>()((set, get) => {
           notifKirim: r.notifikasi ?? null,
           terpilih: [],
         })
-        toast.success(`${r.data.length} tautan lembar dibuat`)
+        const ulang = r.data.filter((x) => x.ulang).length
+        toast.success(
+          ulang
+            ? `${r.data.length} tautan lembar dibuat (${ulang} kirim ulang)`
+            : `${r.data.length} tautan lembar dibuat`
+        )
         set({ paket: await muatPaket() })
       } catch (e) {
         toast.error(pesanDari(e))

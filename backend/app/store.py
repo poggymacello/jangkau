@@ -136,6 +136,28 @@ def kejadian(id: str) -> Kejadian | None:
     return Kejadian.model_validate_json(r[0][0]) if r else None
 
 
+def kejadian_rentang(kode: str, dari: datetime, sampai: datetime | None = None,
+                     limit: int = 50, jenis: tuple[str, ...] | None = None,
+                     ) -> tuple[list[Kejadian], dict[str, int]]:
+    """Kejadian gunung dengan dari <= waktu_terbit < sampai (sampai None = sampai sekarang),
+    opsional hanya jenis tertentu.
+
+    Kembalikan (terbaru dulu, paling banyak `limit`) dan jumlah per jenis untuk seluruh rentang.
+    """
+    syarat, args = "kode_gunung = ? AND waktu_terbit >= ?", [kode, _utc(dari)]
+    if sampai is not None:
+        syarat += " AND waktu_terbit < ?"
+        args.append(_utc(sampai))
+    if jenis:
+        syarat += f" AND jenis IN ({','.join('?' * len(jenis))})"
+        args.extend(jenis)
+    jumlah = {j: n for j, n in _ambil(f"SELECT jenis, COUNT(*) FROM kejadian WHERE {syarat} "
+                                      "GROUP BY jenis", tuple(args))}
+    rows = _ambil(f"SELECT data FROM kejadian WHERE {syarat} "
+                  "ORDER BY waktu_terbit DESC, rowid DESC LIMIT ?", (*args, limit))
+    return [Kejadian.model_validate_json(r[0]) for r in rows], jumlah
+
+
 # ---------- zona ----------
 
 def simpan_zona(z: Zona) -> None:
@@ -168,6 +190,18 @@ def zona_sebelumnya(kode: str, zona_id: str) -> Zona | None:
     r = _ambil("SELECT data FROM zona WHERE kode_gunung = ? AND id != ? "
                "AND (dibuat_pada < ? OR (dibuat_pada = ? AND urutan < ?)) "
                "ORDER BY dibuat_pada DESC, urutan DESC LIMIT 1", (kode, zona_id, t, t, u))
+    return Zona.model_validate_json(r[0][0]) if r else None
+
+
+def zona_berikutnya(kode: str, zona_id: str) -> Zona | None:
+    """Zona gunung yang sama tepat sesudah zona_id (kebalikan zona_sebelumnya)."""
+    acuan = _ambil("SELECT dibuat_pada, urutan FROM zona WHERE id = ?", (zona_id,))
+    if not acuan:
+        return None
+    t, u = acuan[0]
+    r = _ambil("SELECT data FROM zona WHERE kode_gunung = ? AND id != ? "
+               "AND (dibuat_pada > ? OR (dibuat_pada = ? AND urutan > ?)) "
+               "ORDER BY dibuat_pada ASC, urutan ASC LIMIT 1", (kode, zona_id, t, t, u))
     return Zona.model_validate_json(r[0][0]) if r else None
 
 

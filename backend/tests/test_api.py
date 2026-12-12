@@ -9,6 +9,7 @@ from fastapi.testclient import TestClient
 from app import auth, engine, store
 from app.api import umum
 from app.main import app
+from app.models import Kejadian
 from tests import _uji_engine_data as uji
 
 KUNCI_ATRIBUSI = {"sumber", "waktu_terbit", "diambil_pada", "url_resmi", "disclaimer"}
@@ -116,6 +117,52 @@ def test_alur_token(c):
     assert c.post(f"/api/lembar/{token}/diterima").status_code == 409   # sekali pakai
     assert c.get(f"/api/lembar/{token}").json()["sudah_diterima"] is True
     assert c.get("/api/lembar/" + "A" * 22).status_code == 404
+
+
+def test_lembar_linimasa_tanpa_paket_baru(c):
+    """VEN/VONA saat zona tetap: lembar yang sudah dikirim tidak diganti; kejadian tampil di
+    linimasanya. Angka paket di dasbor tetap satu per lokasi dan status kirim tidak ter-reset."""
+    h1 = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
+    zid, pid = h1.zona.id, h1.paket[0].id
+    token = c.post("/api/paket/kirim", json={"paket_ids": [pid]}).json()["data"][0]["tautan"][3:]
+    awal = _cek(c.get(f"/api/lembar/{token}"))["linimasa"]
+    assert awal["jumlah"] == 0 and awal["per_jenis"] == {} and awal["sampai"] is None
+
+    engine.proses_kejadian(uji.kejadian("VEN", "ven-1", None, 5))
+    vona = Kejadian(id="VONA:UJI:vona-1", jenis="VONA", kode_gunung="UJI", nomor="vona-1",
+                    waktu_terbit=uji.T0 + timedelta(minutes=6), teks_ringkas="Abu ke arah barat laut.",
+                    diambil_pada=uji.T0 + timedelta(minutes=7))
+    store.simpan_kejadian(vona)
+    engine.proses_kejadian(vona)
+    engine.proses_kejadian(uji.kejadian("VAR", "rutin", uji.TEKS_3KM, 7))   # VAR rutin: tidak di lembar
+    lm = _cek(c.get(f"/api/lembar/{token}"))["linimasa"]
+    assert lm["jumlah"] == 2 and lm["per_jenis"] == {"VEN": 1, "VONA": 1}
+    assert [x["jenis"] for x in lm["data"]] == ["VONA", "VEN"]   # terbaru dulu
+    assert lm["data"][0]["teks_ringkas"] == "Abu ke arah barat laut."
+
+    b = c.get(f"/api/zona/{zid}/paket").json()
+    assert b["jumlah"]["paket"] == 2 and b["jumlah"]["terkirim"] == 1
+    assert b["jumlah"]["belum_dikirim"] == 1
+
+    # zona berubah: linimasa lembar lama berhenti di VAR pengganti, lembar baru dibuat
+    h2 = engine.proses_kejadian(uji.kejadian("VAR", "2", uji.TEKS_7KM, 10))
+    engine.proses_kejadian(uji.kejadian("VEN", "ven-2", None, 15))
+    lama = c.get(f"/api/lembar/{token}").json()
+    assert lama["linimasa"]["jumlah"] == 2 and lama["linimasa"]["sampai"] is not None
+    assert lama["zona_aktif"]["id"] == h2.zona.id
+    assert c.get(f"/api/zona/{h2.zona.id}/paket").json()["jumlah"]["paket"] == 4
+
+
+def test_kirim_ulang_paket_yang_sama(c):
+    h = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
+    pid = h.paket[0].id
+    r1 = c.post("/api/paket/kirim", json={"paket_ids": [pid]}).json()["data"][0]
+    engine.proses_kejadian(uji.kejadian("VEN", "ven-1", None, 5))
+    r2 = c.post("/api/paket/kirim", json={"paket_ids": [pid]}).json()["data"][0]
+    assert r1["ulang"] is False and r2["ulang"] is True and r1["tautan"] != r2["tautan"]
+    assert len(store.konfirmasi_paket(pid)) == 2
+    assert len(store.paket_zona(h.zona.id)) == 2   # kirim ulang tidak membuat paket baru
+    assert c.get(f"/api/lembar/{r1['tautan'][3:]}").status_code == 200   # tautan lama tetap berlaku
 
 
 def test_token_kedaluwarsa(c):
