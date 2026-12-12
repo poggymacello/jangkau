@@ -40,7 +40,8 @@ function FreshSimulasi({ className }: { className?: string }) {
       )}
     >
       <Titik stale={stale} />
-      Dicek Jangkau: {stale ? '47 menit lalu' : '2 menit lalu'}
+      {/* Tanpa umur data palsu: skenario rekaan tidak pernah dicek dari MAGMA. */}
+      {stale ? 'Data skenario rekaan, contoh data usang' : 'Data skenario rekaan'}
     </span>
   )
 }

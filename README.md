@@ -130,7 +130,7 @@ Endpoint CAP publik (`/api/public/cap/*`) belum dipanggil kode. Usulan cara reko
 | Notifikasi | Web Push standar (VAPID) dan ntfy (open source, bisa dipasang sendiri) |
 | CI | GitHub Actions: ruff, pytest, pip-audit, pnpm audit, osv-scanner, gitleaks |
 
-Versi dan lisensi setiap paket ada di [docs/KOMPONEN.md](docs/KOMPONEN.md). Lapisan citra opsional di dasbor (Sentinel-2 cloudless berlisensi non-komersial, Esri World Imagery, dan tombol Google Street View yang hanya muncul bila kuncinya diisi) beserta penggantinya dijelaskan di [web/dashboard/README.md](web/dashboard/README.md). Peta utama tetap MapLibre dengan OpenFreeMap.
+Versi dan lisensi setiap paket ada di [docs/KOMPONEN.md](docs/KOMPONEN.md). Semua komponen yang ikut berjalan open source, termasuk runtime: peta MapLibre dengan OpenFreeMap, citra satelit Sentinel-2 cloudless 2016 (CC BY 4.0), dan font yang dibundel sendiri (OFL). Citra Esri, Google Street View, dan Google Fonts sudah dihapus. Server bisa dijalankan di VPS Linux mana pun.
 
 ## Instalasi
 

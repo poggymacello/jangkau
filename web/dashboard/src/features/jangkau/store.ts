@@ -103,7 +103,6 @@ type State = {
   hoveredId: string | null
   phoneFor: string | null
   /** Lokasi yang foto jalannya sedang dibuka. */
-  streetFor: string | null
   /** Permintaan fokus peta dari daftar; n berubah tiap klik. */
   focus: { id: string; n: number } | null
   focusSite: (id: string) => void
@@ -118,7 +117,6 @@ type State = {
   select: (id: string | null) => void
   hover: (id: string | null) => void
   openPhone: (id: string | null) => void
-  openStreet: (id: string | null) => void
   sendNew: () => void
   resend: (id: string) => void
   recordPhone: (id: string, note: string) => void
@@ -143,7 +141,6 @@ export const useJangkau = create<State>()((set, get) => ({
   selectedId: null,
   hoveredId: null,
   phoneFor: null,
-  streetFor: null,
   focus: null,
   focusSite: (id) =>
     set((st) => ({ selectedId: id, focus: { id, n: (st.focus?.n ?? 0) + 1 } })),
@@ -175,7 +172,6 @@ export const useJangkau = create<State>()((set, get) => ({
   select: (selectedId) => set({ selectedId }),
   hover: (hoveredId) => set({ hoveredId }),
   openPhone: (phoneFor) => set({ phoneFor }),
-  openStreet: (streetFor) => set({ streetFor }),
 
   sendNew: () => {
     const targets = get().sites.filter((s) => s.status === 'unsent')

@@ -117,10 +117,16 @@ def main() -> None:
         "layanan push peramban (protokol Web Push standar W3C/IETF; jalur alternatif open source: "
         "ntfy). Tidak ada SDK Google Maps, Mapbox GL v2+, atau SDK notifikasi proprietary.",
         "",
-        "Lapisan opsional yang bukan open source dan tidak dibutuhkan alur utama: citra Sentinel-2 "
-        "cloudless (EOX, CC BY-NC-SA), Esri World Imagery, dan tombol Foto jalan lewat Google Maps "
-        "Embed API (Street View) yang hanya muncul bila `VITE_GOOGLE_MAPS_KEY` diisi. Tanpa kunci "
-        "itu tidak ada permintaan ke Google. Rincian dan penggantinya ada di `web/dashboard/README.md`.",
+        "Data terbuka yang dipakai peta: OpenStreetMap lewat OpenFreeMap (ODbL), elevasi Terrain "
+        "Tiles (AWS Open Data) dan Open-Meteo (CC BY 4.0), citra Sentinel-2 cloudless 2016 dari EOX "
+        "(CC BY 4.0), dan font Inter serta Manrope yang dibundel sendiri lewat Fontsource (OFL-1.1). "
+        "Tidak ada citra Esri, Google Street View, atau Google Fonts (dihapus 12 Des 2026 sesuai "
+        "jawaban panitia: komponen akhir, termasuk runtime, wajib open source).",
+        "",
+        "Hosting: server mana pun yang menjalankan Linux. Stack-nya open source semua: Ubuntu, "
+        "Python + uvicorn, Caddy (Apache-2.0), SQLite (public domain). Penyedia VM (mis. Azure) "
+        "hanya tempat menyewa mesin dan bisa diganti VPS lain atau server sendiri tanpa mengubah "
+        "kode: `deploy/setup.sh` berjalan di Ubuntu biasa.",
         "",
         "## Perlu ditinjau",
         "",
