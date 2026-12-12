@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef } from 'react'
 import { Link } from '@tanstack/react-router'
 import {
   Binoculars,
-  Camera,
   ExternalLink,
   Phone,
   RotateCw,
@@ -32,7 +31,6 @@ import {
 } from '../merapi-geo'
 import { useTampilSimulasi } from '../api/sumber'
 import { useJangkau } from '../store'
-import { panoFor } from '../views'
 import { Relief } from './relief'
 import { CraterMark, StatusDot } from './status'
 import { STATUS } from './status-meta'
@@ -342,13 +340,11 @@ export function SiteCard({
   )
 }
 
-/** Dua cara melihat lokasi: medan 3D dari titik itu, dan foto jalan bila ada. */
+/** Lihat lokasi sebagai medan 3D dari titik itu. */
 function SiteViews({ site }: { site: Site }) {
-  const openStreet = useJangkau((s) => s.openStreet)
   const select = useJangkau((s) => s.select)
-  const pano = panoFor(site.id)
   return (
-    <div className={cn('grid gap-1.5 border-t pt-2.5', pano && 'grid-cols-2')}>
+    <div className='grid gap-1.5 border-t pt-2.5'>
       <Button
         asChild
         size='sm'
@@ -364,17 +360,6 @@ function SiteViews({ site }: { site: Site }) {
           <span className='truncate'>Lihat dari sini</span>
         </Link>
       </Button>
-      {pano && (
-        <Button
-          size='sm'
-          variant='secondary'
-          className='h-8 min-w-0 gap-1.5 px-2 text-xs'
-          onClick={() => openStreet(site.id)}
-        >
-          <Camera />
-          <span className='truncate'>Foto jalan</span>
-        </Button>
-      )}
     </div>
   )
 }

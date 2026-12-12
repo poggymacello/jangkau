@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearch } from '@tanstack/react-router'
-import { ArrowLeft, Camera, Mountain, Pause, Play } from 'lucide-react'
+import { ArrowLeft, Mountain, Pause, Play } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useTheme } from '@/context/theme-provider'
 import { Button } from '@/components/ui/button'
@@ -13,7 +13,6 @@ import { FieldLayers, FieldLegend } from './lapangan/field-layers'
 import { PhoneDialog } from './components/phone-dialog'
 import { Relief } from './components/relief'
 import { CraterMark, LevelBadge, StatusDot } from './components/status'
-import { StreetViewDialog } from './components/street-view-dialog'
 import {
   CollapsedAttribution,
   Crater,
@@ -27,7 +26,7 @@ import { type Basemap, stylesFor } from './map-style'
 import { CHANNELS } from './merapi-geo'
 import { ProtoChip } from './peta'
 import { countSites, useJangkau } from './store'
-import { panoFor, towardSummit } from './views'
+import { towardSummit } from './views'
 
 /** Arah pandang: kamera di sisi ini, menghadap puncak. */
 const VIEWS = [
@@ -258,40 +257,6 @@ function GroundView({
 }
 
 /**
- * Citra tajam dipaksa tampil di pandangan dari lokasi. Di gaya Satelit layer ini memudar
- * menurut zoom peta, padahal saat kamera mendongak zoom peta rendah (pusat peta jauh di depan).
- */
-function HdImagery({ on, base }: { on: boolean; base: Basemap }) {
-  const { map, isLoaded } = useMap()
-  useEffect(() => {
-    if (!map || !isLoaded || !on) return
-    const undo: (() => void)[] = []
-    const hd = map.getLayer('satellite-hd')
-    if (hd) {
-      const opacity = map.getPaintProperty('satellite-hd', 'raster-opacity')
-      const [minz, maxz] = [hd.minzoom ?? 0, hd.maxzoom ?? 24]
-      map.setLayerZoomRange('satellite-hd', 0, 24)
-      map.setPaintProperty('satellite-hd', 'raster-opacity', 1)
-      undo.push(() => {
-        map.setLayerZoomRange('satellite-hd', minz, maxz)
-        map.setPaintProperty('satellite-hd', 'raster-opacity', opacity)
-      })
-    }
-    return () => {
-      if (!map.style) return
-      for (const u of undo) {
-        try {
-          u()
-        } catch {
-          // layer sudah hilang karena gaya peta berganti
-        }
-      }
-    }
-  }, [map, isLoaded, on, base])
-  return null
-}
-
-/**
  * Saat kanvas berubah ukuran, MapLibre menghitung ulang kamera dari pusat dan zoom. Di pandangan
  * dari lokasi pusat peta berada jauh di udara, jadi kamera ikut bergeser (bisa masuk ke gunung).
  * Simpan posisi kamera terakhir dan pasang lagi setelah ukuran berubah.
@@ -398,7 +363,6 @@ export function Medan3DPage() {
   const { lokasi } = useSearch({ from: '/_app/3d' })
   const navigate = useNavigate()
   const site = useJangkau((s) => s.sites.find((x) => x.id === lokasi)) ?? null
-  const openStreet = useJangkau((s) => s.openStreet)
   const [aim, setAim] = useState(0)
   const [arrived, setArrived] = useState<string | null>(null)
   const [detail, setDetail] = useState<DetailState>('off')
@@ -444,7 +408,6 @@ export function Medan3DPage() {
           ready={!!site && arrived === site.id}
           onState={setDetail}
         />
-        <HdImagery on={!!site} base={base} />
         <KeepPoseOnResize on={!!site} />
         <MapControls
           position='bottom-right'
@@ -513,7 +476,6 @@ export function Medan3DPage() {
             detail={detail}
             onExit={exit}
             onAim={() => setAim((n) => n + 1)}
-            onStreet={() => openStreet(site.id)}
           />
         ) : (
           <div className='pointer-events-auto flex items-center gap-1.5'>
@@ -554,7 +516,6 @@ export function Medan3DPage() {
         <Attribution className='pointer-events-auto min-w-0 rounded-xl border bg-background/85 px-3 py-2 shadow-sm backdrop-blur md:me-14' />
       </div>
       <PhoneDialog />
-      <StreetViewDialog />
     </div>
   )
 }
@@ -571,16 +532,13 @@ function GroundPanel({
   detail,
   onExit,
   onAim,
-  onStreet,
 }: {
   site: Site
   detail: DetailState
   onExit: () => void
   onAim: () => void
-  onStreet: () => void
 }) {
   const t = towardSummit(site)
-  const pano = panoFor(site.id)
   return (
     <div className='pointer-events-auto w-full max-w-sm rounded-2xl border bg-background/90 p-3 shadow-sm backdrop-blur'>
       <div className='flex items-start gap-2.5'>
@@ -624,16 +582,6 @@ function GroundPanel({
         >
           <Mountain /> Hadap puncak
         </Button>
-        {pano && (
-          <Button
-            size='sm'
-            variant='secondary'
-            className='h-8 flex-1'
-            onClick={onStreet}
-          >
-            <Camera /> Foto jalan
-          </Button>
-        )}
       </div>
       <p className='mt-2 text-[11px] text-muted-foreground' aria-live='polite'>
         Medan dari data elevasi, dilihat ±{EYE} m di atas lokasi.

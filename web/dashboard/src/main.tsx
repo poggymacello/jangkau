@@ -7,6 +7,9 @@ import { ThemeProvider } from './context/theme-provider'
 // Generated Routes
 import { routeTree } from './routeTree.gen'
 // Styles
+// Font disimpan di bundle sendiri (Fontsource, OFL-1.1), tanpa Google Fonts.
+import '@fontsource-variable/inter/opsz.css'
+import '@fontsource-variable/manrope'
 import './styles/index.css'
 import { registerSW } from 'virtual:pwa-register'
 

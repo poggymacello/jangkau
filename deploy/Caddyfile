@@ -34,7 +34,7 @@ jangkau.example.com {
 			X-Frame-Options "DENY"
 			Content-Security-Policy "frame-ancestors 'none'"
 			# Hanya origin yang dikirim ke situs lain, jadi token di path /l/{token} tidak bocor
-			# lewat Referer. Kunci Google Maps yang dibatasi per referrer tetap berfungsi.
+			# lewat Referer.
 			Referrer-Policy "strict-origin-when-cross-origin"
 			X-Robots-Tag "noindex, nofollow"
 			-Server

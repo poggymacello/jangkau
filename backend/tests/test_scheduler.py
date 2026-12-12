@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import sys
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta, timezone
 
 import pytest
 
@@ -157,7 +157,9 @@ def test_live_filter_potong_tanggal(monkeypatch):
     monkeypatch.setattr(SumberLive, "_get", get_palsu)
     s = SumberLive(kode_pantau=[])
     s.riwayat_filter("VEN", "SMR", date(2026, 12, 1), date(2099, 1, 1))
-    assert date.fromisoformat(dipakai["end_date"]) < date.today()
+    # API memakai tanggal WIB: end_date harus sebelum "hari ini" WIB, apa pun zona waktu mesin uji.
+    hari_ini_wib = datetime.now(timezone(timedelta(hours=7))).date()
+    assert date.fromisoformat(dipakai["end_date"]) < hari_ini_wib
 
 
 def test_start_stop(monkeypatch):

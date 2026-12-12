@@ -1,10 +1,12 @@
 # Daftar komponen (SBOM)
 
-Dibuat otomatis oleh `backend/scripts/sbom.py` pada 2026-12-11. Jangan diubah manual; jalankan ulang skripnya setelah dependensi berubah.
+Dibuat otomatis oleh `backend/scripts/sbom.py` pada 2026-12-13. Jangan diubah manual; jalankan ulang skripnya setelah dependensi berubah.
 
 Semua komponen di bawah open source. Layanan luar yang dipakai saat berjalan: API MAGMA (milik PVMBG, lewat backend saja), OpenFreeMap (data OSM, ODbL) untuk peta dasar, dan layanan push peramban (protokol Web Push standar W3C/IETF; jalur alternatif open source: ntfy). Tidak ada SDK Google Maps, Mapbox GL v2+, atau SDK notifikasi proprietary.
 
-Lapisan opsional yang bukan open source dan tidak dibutuhkan alur utama: citra Sentinel-2 cloudless (EOX, CC BY-NC-SA), Esri World Imagery, dan tombol Foto jalan lewat Google Maps Embed API (Street View) yang hanya muncul bila `VITE_GOOGLE_MAPS_KEY` diisi. Tanpa kunci itu tidak ada permintaan ke Google. Rincian dan penggantinya ada di `web/dashboard/README.md`.
+Data terbuka yang dipakai peta: OpenStreetMap lewat OpenFreeMap (ODbL), elevasi Terrain Tiles (AWS Open Data) dan Open-Meteo (CC BY 4.0), citra Sentinel-2 cloudless 2016 dari EOX (CC BY 4.0), dan font Inter serta Manrope yang dibundel sendiri lewat Fontsource (OFL-1.1). Tidak ada citra Esri, Google Street View, atau Google Fonts (dihapus 12 Des 2026 sesuai jawaban panitia: komponen akhir, termasuk runtime, wajib open source).
+
+Hosting: server mana pun yang menjalankan Linux. Stack-nya open source semua: Ubuntu, Python + uvicorn, Caddy (Apache-2.0), SQLite (public domain). Penyedia VM (mis. Azure) hanya tempat menyewa mesin dan bisa diganti VPS lain atau server sendiri tanpa mengubah kode: `deploy/setup.sh` berjalan di Ubuntu biasa.
 
 ## Perlu ditinjau
 
@@ -63,9 +65,9 @@ Ringkasan lisensi: MIT (13), BSD-3-Clause (8), Apache-2.0 (6), MIT; MIT License 
 | websockets | 17.4 | BSD-3-Clause | https://github.com/python-websockets/websockets |
 | yarl | 1.25.1 | Apache-2.0 | https://github.com/aio-libs/yarl |
 
-## Dasbor dan lembar (npm, 156 paket produksi)
+## Dasbor dan lembar (npm, 158 paket produksi)
 
-Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apache-2.0 (3), MPL-2.0 (2), (MIT OR Apache-2.0) (1), BlueOak-1.0.0 (1), Unlicense (1), 0BSD (1).
+Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apache-2.0 (3), OFL-1.1 (2), MPL-2.0 (2), (MIT OR Apache-2.0) (1), BlueOak-1.0.0 (1), Unlicense (1), 0BSD (1).
 
 | Komponen | Versi | Lisensi | Sumber |
 |---|---|---|---|
@@ -73,6 +75,8 @@ Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apac
 | @floating-ui/dom | 1.8.0 | MIT | https://floating-ui.com |
 | @floating-ui/react-dom | 2.1.9 | MIT | https://floating-ui.com/docs/react-dom |
 | @floating-ui/utils | 0.2.12 | MIT | https://floating-ui.com |
+| @fontsource-variable/inter | 5.3.1 | OFL-1.1 | https://fontsource.org/fonts/inter |
+| @fontsource-variable/manrope | 5.3.2 | OFL-1.1 | https://fontsource.org/fonts/manrope |
 | @jridgewell/gen-mapping | 0.3.13 | MIT | https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping |
 | @jridgewell/remapping | 2.3.5 | MIT | https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping |
 | @jridgewell/resolve-uri | 3.1.3 | MIT | https://github.com/jridgewell/resolve-uri#readme |

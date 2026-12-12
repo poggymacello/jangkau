@@ -5,7 +5,10 @@ import { lengkap } from '../api/waktu'
 import { VOLCANO } from '../data'
 import { Fresh } from './fresh'
 
-/** Waktu terbit laporan resmi terbaru (mode api) atau jam skenario (mode simulasi). */
+/**
+ * Waktu terbit laporan resmi terbaru (mode api). Mode simulasi menampilkan jam skenario dengan
+ * label jelas, bukan "Terbit di MAGMA", karena skenario Merapi itu rekaan.
+ */
 function Terbit({ waktu }: { waktu?: string | null }) {
   const dariStore = useApi((s) => s.kejadian?.atribusi.waktu_terbit ?? null)
   const terbit = waktu === undefined ? dariStore : waktu
@@ -13,8 +16,7 @@ function Terbit({ waktu }: { waktu?: string | null }) {
   if (simulasi && waktu === undefined)
     return (
       <span className='tnum'>
-        Terbit di MAGMA: {VOLCANO.publishedDate.replace(/ \d{4}$/, '')}{' '}
-        {VOLCANO.publishedAt} WIB
+        Skenario simulasi, pukul {VOLCANO.publishedAt.replace(':', '.')} WIB
       </span>
     )
   return (

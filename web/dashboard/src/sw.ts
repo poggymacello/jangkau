@@ -82,8 +82,6 @@ registerRoute(
 
 registerRoute(
   ({ url }) =>
-    url.hostname === 'fonts.googleapis.com' ||
-    url.hostname === 'fonts.gstatic.com' ||
     (url.hostname === 'tiles.openfreemap.org' &&
       /^\/(fonts|sprites)\//.test(url.pathname)),
   new CacheFirst({

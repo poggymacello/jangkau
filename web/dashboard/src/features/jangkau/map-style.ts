@@ -22,21 +22,13 @@ const SATELLITE: StyleSpecification = {
     sat: {
       type: 'raster',
       tiles: [
-        'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2023_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',
+        // Edisi 2016 berlisensi terbuka CC BY 4.0 (edisi 2018 ke atas CC BY-NC-SA, tidak dipakai).
+        'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',
       ],
       tileSize: 256,
       maxzoom: 14,
       attribution:
-        '<a href="https://s2maps.eu" target="_blank" rel="noreferrer">Sentinel-2 cloudless 2023</a> © EOX IT Services GmbH (Copernicus Sentinel 2023)',
-    },
-    // Citra tajam (sub-meter) untuk pandangan dekat. Layanan Esri: boleh untuk prototipe
-    // non-komersial dengan atribusi; untuk produksi perlu akun ArcGIS.
-    hd: {
-      type: 'raster',
-      tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],
-      tileSize: 256,
-      maxzoom: 18,
-      attribution: 'Citra detail © Esri, Maxar, Earthstar Geographics',
+        '<a href="https://s2maps.eu" target="_blank" rel="noreferrer">Sentinel-2 cloudless 2016</a> oleh EOX IT Services GmbH, CC BY 4.0 (berisi data Copernicus Sentinel 2016 yang diolah)',
     },
     openmaptiles: {
       type: 'vector',
@@ -52,16 +44,6 @@ const SATELLITE: StyleSpecification = {
       type: 'raster',
       source: 'sat',
       paint: { 'raster-saturation': -0.2, 'raster-contrast': 0.08 },
-    },
-    {
-      id: 'satellite-hd',
-      type: 'raster',
-      source: 'hd',
-      minzoom: 12,
-      paint: {
-        'raster-saturation': -0.1,
-        'raster-opacity': ['interpolate', ['linear'], ['zoom'], 12, 0, 13.5, 1],
-      },
     },
     {
       id: 'roads',

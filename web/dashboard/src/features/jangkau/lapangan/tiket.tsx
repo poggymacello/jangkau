@@ -381,8 +381,8 @@ function Bulletin({ item }: { item: ReturnType<typeof ordered>[number] }) {
         )}
       </figcaption>
       <p className='mt-1 text-xs tnum'>
-        Terbit di MAGMA: {tanggal(item.publishedAt)} 2026{' '}
-        {hhmm(item.publishedAt)} WIB
+        {item.simulated ? 'Skenario simulasi' : 'Terbit di MAGMA'}:{' '}
+        {tanggal(item.publishedAt)} 2026 {hhmm(item.publishedAt)} WIB
       </p>
       {!item.superseded || all ? (
         <blockquote className='mt-2 space-y-2 text-[15px] leading-relaxed'>

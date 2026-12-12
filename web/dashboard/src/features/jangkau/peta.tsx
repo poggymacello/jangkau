@@ -5,7 +5,6 @@ import { BasemapSwitcher, FieldToggle } from './components/basemap-switcher'
 import { FieldLegend } from './lapangan/field-layers'
 import { OpsPanel } from './components/ops-panel'
 import { PhoneDialog } from './components/phone-dialog'
-import { StreetViewDialog } from './components/street-view-dialog'
 import { OpsMap } from './components/zone-map'
 import { useJangkau } from './store'
 import { MODE_API } from './api/sumber'
@@ -70,7 +69,6 @@ export function PetaPage() {
       )}
       <Attribution className='border-t px-5 py-4 md:hidden' />
       <PhoneDialog />
-      <StreetViewDialog />
     </div>
   )
 }
