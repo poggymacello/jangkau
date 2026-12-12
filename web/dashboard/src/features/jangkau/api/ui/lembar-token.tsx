@@ -20,7 +20,7 @@ import {
   pushDidukung,
   type KeadaanPush,
 } from '../push'
-import type { RespLembar } from '../types'
+import type { LinimasaLembar, RespLembar } from '../types'
 import { durasi, jam, lengkap, menitSejak } from '../waktu'
 import { KartuKutipan } from './kutipan'
 
@@ -45,6 +45,56 @@ export function Bingkai({ children }: { children: React.ReactNode }) {
         {children}
       </main>
     </div>
+  )
+}
+
+/**
+ * VEN/VONA/STATUS sejak rekomendasi ini terbit, terbaru dulu. Erupsi kecil berulang (saat zona
+ * tidak berubah) masuk ke sini, bukan menjadi lembar baru. Teks resmi tetap verbatim.
+ */
+function KejadianSejak({ data }: { data: RespLembar['linimasa'] }) {
+  if (!data || data.jumlah === 0) return null
+  const lebih = data.jumlah - data.data.length
+  const baris = (k: LinimasaLembar['data'][number]) => (
+    <span className='tnum'>
+      <span className='font-semibold'>{k.jenis}</span> {lengkap(k.waktu_terbit)}
+      {k.level_teks ? ` · ${k.level_teks}` : ''}
+    </span>
+  )
+  return (
+    <section className='mt-4' aria-labelledby='judul-linimasa'>
+      <h2
+        id='judul-linimasa'
+        className='text-[11px] font-bold tracking-wider text-muted-foreground uppercase'
+      >
+        {data.sampai ? 'Selama' : 'Sejak'} rekomendasi ini · {data.jumlah}{' '}
+        kejadian
+      </h2>
+      <ol className='mt-1.5 divide-y rounded-2xl bg-muted/70 text-xs'>
+        {data.data.map((k) => (
+          <li key={`${k.jenis}:${k.nomor}`} className='px-4 py-2'>
+            {k.teks_ringkas ? (
+              <details>
+                <summary className='cursor-pointer'>{baris(k)}</summary>
+                <p
+                  lang='id'
+                  className='mt-1 whitespace-pre-line text-muted-foreground'
+                >
+                  {k.teks_ringkas}
+                </p>
+              </details>
+            ) : (
+              baris(k)
+            )}
+          </li>
+        ))}
+      </ol>
+      {lebih > 0 && (
+        <p className='mt-1 text-xs text-muted-foreground'>
+          {lebih} kejadian lebih lama tidak ditampilkan.
+        </p>
+      )}
+    </section>
   )
 }
 
@@ -250,6 +300,8 @@ export function LembarToken({ token }: { token: string }) {
           {data.kejadian.level_teks ? ` · ${data.kejadian.level_teks}` : ''}
         </p>
       )}
+
+      <KejadianSejak data={data.linimasa} />
 
       <div className='mt-6'>
         {diterima ? (

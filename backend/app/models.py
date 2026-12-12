@@ -57,7 +57,11 @@ class SektorParser(BaseModel):
 
 
 class SungaiParser(BaseModel):
-    """Alur sungai yang disebut rekomendasi. TIDAK digambar (belum ada geometri sungai)."""
+    """Alur sungai yang disebut rekomendasi.
+
+    Engine menggambar koridornya hanya bila jarak_km/sempadan_m disebut dan
+    data/sungai/{KODE}.geojson punya geometrinya; selain itu hanya teks.
+    """
     nama: str                 # mis. "Besuk Kobokan", "Boyong" (tanpa awalan "Sungai"/"S.")
     jarak_km: Optional[float] = None    # "sejauh 13 km dari puncak"; None bila tidak disebut
     sempadan_m: Optional[float] = None  # "500 meter dari tepi sungai"
@@ -95,7 +99,7 @@ class Zona(BaseModel):
     radius_km: Optional[float] = None
     sektor: Optional[SektorParser] = None
     sektor_semua: list[SektorParser] = Field(default_factory=list)   # aditif: semua sektor yakin
-    sungai: list[SungaiParser] = Field(default_factory=list)         # aditif: hanya teks, tidak digambar
+    sungai: list[SungaiParser] = Field(default_factory=list)         # aditif: koridor bila ada data sungai
     alasan_cek: str = ""      # aditif: alasan perlu_cek dari parser/engine
     perlu_cek: bool = True
     disetujui_oleh: Optional[str] = None

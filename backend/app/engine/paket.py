@@ -17,13 +17,14 @@ def buat_id(*bagian: str) -> str:
 
 def buat_paket(zona: Zona, kejadian: Kejadian, diff: HasilDiff,
                sekarang: datetime | None = None) -> list[Paket]:
-    """Satu paket per lokasi (baru/tetap/keluar). ID stabil per kejadian+zona+lokasi."""
+    """Satu paket per lokasi (baru/tetap/keluar). ID stabil per zona+lokasi: satu lembar per
+    lokasi per zona. `kejadian` = pemicu yang pertama membuat lembar itu."""
     waktu = sekarang or datetime.now(UTC)
     hasil: list[Paket] = []
     for status, daftar in (("baru", diff.baru), ("tetap", diff.tetap), ("keluar", diff.keluar)):
         for lz in daftar:
             hasil.append(Paket(
-                id=f"paket-{buat_id(kejadian.id, zona.id, lz.lokasi.id)}",
+                id=f"paket-{buat_id(zona.id, lz.lokasi.id)}",
                 zona_id=zona.id,
                 lokasi_id=lz.lokasi.id,
                 kejadian_id=kejadian.id,

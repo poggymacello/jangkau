@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+/* Halaman cerita membangun utilitasnya sendiri di chunk lazy (features/cerita/cerita.css). */
+@source not '../features/cerita';
 @import 'tw-animate-css';
 @import './theme.css';
 

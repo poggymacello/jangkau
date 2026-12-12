@@ -1,4 +1,5 @@
 """Tes mesin zona/irisan/diff/paket (tanpa jaringan, DB sementara, lokasi sintetis)."""
+import json
 import math
 import time
 
@@ -90,19 +91,63 @@ def test_diff_baru_tetap_keluar(db):
     assert "uji-dermaga-e" not in st
 
 
-def test_ven_tanpa_perubahan_tetap_buat_paket(db):
-    """Kasus Anak Krakatau Sep 2026: status & rekomendasi sama, VEN/VONA tetap memicu paket."""
+def test_ven_tanpa_perubahan_masuk_linimasa_tanpa_paket_baru(db):
+    """Kasus Anak Krakatau Sep 2026: status & rekomendasi sama. VEN/VONA/STATUS tetap diproses,
+    tetapi cukup masuk linimasa lembar yang sudah ada: satu lembar per lokasi per zona."""
     h1 = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
-    ven = uji.kejadian("VEN", "uuid-ven-1", uji.TEKS_3KM, 5)
-    h2 = engine.proses_kejadian(ven)
-    assert not h2.zona_baru and h2.zona.id == h1.zona.id
-    assert len(h2.paket) == 2 and all(p.kejadian_id == ven.id for p in h2.paket)
-    h3 = engine.proses_kejadian(uji.kejadian("VONA", "vona-1", None, 6))
-    assert h3.zona.id == h1.zona.id and len(h3.paket) == 2
-    # VAR rutin dengan teks sama: zona dipakai ulang, tanpa paket baru
+    assert len(h1.paket) == 2 and h1.linimasa == 0
+    for i, (jenis, teks) in enumerate([("VEN", uji.TEKS_3KM), ("VONA", None), ("STATUS", None),
+                                       ("VEN", uji.TEKS_7KM)], start=1):
+        # VEN dengan teks 7 km pun tidak mengganti zona (hanya VAR yang menetapkan zona)
+        h = engine.proses_kejadian(uji.kejadian(jenis, f"{jenis.lower()}-{i}", teks, 5 + i))
+        assert not h.zona_baru and h.zona.id == h1.zona.id
+        assert h.paket == [] and h.linimasa == 2
+        assert "linimasa 2 lembar" in " ".join(h.catatan)
+    # VAR rutin dengan teks sama: zona dipakai ulang, tanpa paket baru, tidak di linimasa lembar
     h4 = engine.proses_kejadian(uji.kejadian("VAR", "2", uji.TEKS_3KM + "  ", 360))
-    assert not h4.zona_baru and h4.paket == []
-    assert len(store.paket_zona(h1.zona.id)) == 2 + 2 + 2
+    assert not h4.zona_baru and h4.paket == [] and h4.linimasa == 0
+    semua = store.paket_zona(h1.zona.id)
+    assert len(semua) == 2 and len({p.lokasi_id for p in semua}) == 2
+    assert {p.kejadian_id for p in semua} == {"VAR:UJI:1"}   # pemicu tetap kejadian pembuat lembar
+
+
+def test_zona_berubah_satu_paket_per_lokasi_per_zona(db):
+    h1 = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
+    engine.proses_kejadian(uji.kejadian("VEN", "ven-1", None, 5))
+    h2 = engine.proses_kejadian(uji.kejadian("VAR", "2", uji.TEKS_7KM, 10))
+    assert h2.zona_baru and len(h2.paket) == 4 and h2.linimasa == 0
+    h3 = engine.proses_kejadian(uji.kejadian("VEN", "ven-2", None, 15))
+    assert h3.paket == [] and h3.linimasa == 4
+    # memproses ulang kejadian yang sama juga tidak menggandakan lembar
+    assert engine.proses_kejadian(store.kejadian("VAR:UJI:2")).paket == []
+    assert len(store.paket_zona(h1.zona.id)) == 2
+    lembar_z2 = store.paket_zona(h2.zona.id)
+    assert len(lembar_z2) == 4 == len({p.lokasi_id for p in lembar_z2})
+    assert len({p.id for p in lembar_z2} & {p.id for p in store.paket_zona(h1.zona.id)}) == 0
+
+
+def test_lokasi_baru_di_zona_sama_dapat_paket(db, tmp_path, monkeypatch):
+    """Data lokasi bertambah setelah zona dibuat: kejadian berikutnya membuat paket hanya untuk
+    lokasi yang belum punya lembar; lokasi lama tetap satu lembar."""
+    from app.engine import irisan as imod
+    sebagian = tmp_path / "lokasi-sebagian"
+    sebagian.mkdir()
+    lengkap = imod.DIR_LOKASI
+    data = json.loads((lengkap / "UJI.geojson").read_text(encoding="utf-8"))
+    data["features"] = [f for f in data["features"] if f["properties"]["id"] == "uji-desa-a"]
+    (sebagian / "UJI.geojson").write_text(json.dumps(data), encoding="utf-8")
+    monkeypatch.setattr(imod, "DIR_LOKASI", sebagian)
+    imod._cache.clear()
+    h1 = engine.proses_kejadian(uji.kejadian("VAR", "1", uji.TEKS_3KM, 0))
+    assert [p.lokasi_id for p in h1.paket] == ["uji-desa-a"]
+
+    monkeypatch.setattr(imod, "DIR_LOKASI", lengkap)
+    imod._cache.clear()
+    h2 = engine.proses_kejadian(uji.kejadian("VEN", "ven-1", None, 5))
+    assert [p.lokasi_id for p in h2.paket] == ["uji-desa-b"] and h2.linimasa == 1
+    assert h2.paket[0].status == "baru" and h2.paket[0].zona_id == h1.zona.id
+    h3 = engine.proses_kejadian(uji.kejadian("VEN", "ven-2", None, 6))
+    assert h3.paket == [] and h3.linimasa == 2
 
 
 def test_vona_tanpa_zona_tidak_mengarang(db):
