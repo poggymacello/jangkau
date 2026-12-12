@@ -70,7 +70,7 @@ function hitungStatus(kejadian: Kejadian[]): Map<string, string> {
     if (sebelum && lv && lv !== sebelum)
       hasil.set(k.id, `Status berubah dari ${sebelum}`)
     else if (sebelum && (k.jenis === 'VEN' || k.jenis === 'VONA'))
-      hasil.set(k.id, 'Status tidak berubah · paket tetap dibuat')
+      hasil.set(k.id, 'Status tidak berubah · masuk linimasa lembar')
     if (lv) sebelum = lv
   }
   return hasil

@@ -140,6 +140,33 @@ def test_kirim_paket_memicu_webpush(c, vapid, monkeypatch):
     assert "aman" not in (isi["judul"] + isi["isi"]).lower()
 
 
+def test_ven_tanpa_perubahan_tidak_memicu_notifikasi(c, vapid, monkeypatch):
+    """Notifikasi hanya saat operator mengirim. VEN berulang tidak membuat paket baru, jadi
+    tidak ada lembar baru yang menunggu dikirim; kirim ulang memberi judul 'dikirim ulang'."""
+    terkirim = []
+    monkeypatch.setattr(webpush, "kirim", lambda lg, isi: terkirim.append(isi) or "ok")
+    token, lokasi = _kirim(c)
+    c.post(f"/api/lembar/{token}/langganan", json={"endpoint": EP_FCM, "keys": KUNCI})
+    zona = store.zona_aktif("UJI")
+    sebelum = {p.id for p in store.paket_zona(zona.id)}
+    for i in range(5):
+        h = engine.proses_kejadian(uji.kejadian("VEN", f"ven-{i}", None, 10 + i))
+        assert h.paket == []
+    assert {p.id for p in store.paket_zona(zona.id)} == sebelum and terkirim == []
+
+    p = next(x for x in store.paket_zona(zona.id) if x.lokasi_id == lokasi)
+    c.post("/api/paket/kirim", json={"paket_ids": [p.id]})
+    assert len(terkirim) == 1 and "dikirim ulang" in terkirim[0]["judul"]
+    assert "aman" not in terkirim[0]["judul"].lower()
+
+
+def test_judul_lembar_baru_dan_kirim_ulang():
+    baru = notify.ItemPemberitahuan("l1", "Desa Uji A", "Gunung Uji", "/l/x")
+    assert notify.judul(baru) == "Gunung Uji: lembar baru untuk Desa Uji A"
+    ulang = notify.ItemPemberitahuan("l1", "Desa Uji A", "Gunung Uji", "/l/x", ulang=True)
+    assert notify.judul(ulang) == "Gunung Uji: lembar untuk Desa Uji A dikirim ulang"
+
+
 def test_langganan_mati_dihapus(c, vapid, monkeypatch):
     monkeypatch.setattr(webpush, "kirim", lambda lg, isi: "kedaluwarsa")
     token, lokasi = _kirim(c)

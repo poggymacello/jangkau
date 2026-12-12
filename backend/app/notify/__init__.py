@@ -27,6 +27,7 @@ class ItemPemberitahuan:
     lokasi_nama: str
     gunung_nama: str
     tautan: str               # "/l/{token}" (relatif)
+    ulang: bool = False       # operator mengirim ulang lembar yang sama
 
 
 @dataclass
@@ -40,6 +41,8 @@ class Ringkasan:
 
 
 def judul(item: ItemPemberitahuan) -> str:
+    if item.ulang:
+        return f"{item.gunung_nama}: lembar untuk {item.lokasi_nama} dikirim ulang"
     return f"{item.gunung_nama}: lembar baru untuk {item.lokasi_nama}"
 
 

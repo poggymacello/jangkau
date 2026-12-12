@@ -11,12 +11,17 @@ from pydantic import BaseModel, Field, StringConstraints
 from app import auth, notify
 from app.api.kutipan import kutipan_gunung
 from app.api.umum import KET_DALAM, KET_LUAR, POLA_ID, POLA_TOKEN, atribusi, batasi, st
+from app.engine import JENIS_LINIMASA_LEMBAR
 from app.engine.irisan import cari_lokasi, di_dalam_zona, jarak_km
 from app.engine.paket import buat_token, hash_token, kedaluwarsa
-from app.models import Gunung, Lokasi
+from app.models import Gunung, Lokasi, Zona
 
 router = APIRouter(tags=["lembar"])
 log = logging.getLogger(__name__)
+
+MAKS_LINIMASA = 20
+# VAR rutin (laporan berkala tiap 6 jam) tetap ada di linimasa dasbor; di lembar hanya VEN/VONA/
+# STATUS, supaya erupsi tidak tenggelam di antara laporan rutin.
 
 
 def _status_gunung(g: Gunung) -> dict:
@@ -43,6 +48,32 @@ def _posisi(lok: Lokasi | None, g: Gunung) -> dict:
     }
 
 
+def _linimasa(z: Zona) -> dict:
+    """VEN/VONA/STATUS sejak rekomendasi zona ini terbit sampai zona berikutnya (bila ada).
+
+    Kejadian saat zona tidak berubah tidak membuat lembar baru; lembar yang sudah ada
+    menampilkannya di sini.
+    """
+    s = st()
+    sumber = s.kejadian(z.kejadian_id)
+    if sumber is None:
+        return {"sejak": None, "sampai": None, "jumlah": 0, "per_jenis": {}, "data": []}
+    lanjut = s.zona_berikutnya(z.kode_gunung, z.id)
+    sumber_lanjut = s.kejadian(lanjut.kejadian_id) if lanjut else None
+    sampai = sumber_lanjut.waktu_terbit if sumber_lanjut else None
+    data, per_jenis = s.kejadian_rentang(z.kode_gunung, sumber.waktu_terbit, sampai,
+                                         MAKS_LINIMASA, JENIS_LINIMASA_LEMBAR)
+    return {
+        "sejak": sumber.waktu_terbit,
+        "sampai": sampai,
+        "jumlah": sum(per_jenis.values()),
+        "per_jenis": per_jenis,
+        "data": [{"jenis": x.jenis, "nomor": x.nomor, "waktu_terbit": x.waktu_terbit,
+                  "level_teks": x.level_teks, "teks_ringkas": x.teks_ringkas,
+                  "url_resmi": x.url_resmi} for x in data],
+    }
+
+
 class PermintaanKirim(BaseModel):
     paket_ids: list[Annotated[str, StringConstraints(pattern=POLA_ID)]] = Field(
         min_length=1, max_length=500)
@@ -66,17 +97,20 @@ def kirim(body: PermintaanKirim, operator: auth.Operator, latar: BackgroundTasks
     pemberitahuan: list[notify.ItemPemberitahuan] = []
     langganan = 0
     for p in daftar:
+        # paket yang sama dikirim lagi = kirim ulang oleh operator (lembar tetap satu per zona)
+        ulang = bool(s.konfirmasi_paket(p.id))
         token, k = buat_token(p.id)
         s.simpan_konfirmasi(k)
         # token mentah hanya keluar di sini (dan di pesan Web Push terenkripsi), tidak pernah disimpan
         hasil.append({"paket_id": p.id, "lokasi_id": p.lokasi_id, "konfirmasi_id": k.id,
-                      "tautan": f"/l/{token}", "kedaluwarsa": k.kedaluwarsa.isoformat()})
+                      "tautan": f"/l/{token}", "kedaluwarsa": k.kedaluwarsa.isoformat(),
+                      "ulang": ulang})
         z = s.zona(p.zona_id)
         g = s.gunung(z.kode_gunung) if z else None
         lok = cari_lokasi(p.lokasi_id, g) if g else None
         pemberitahuan.append(notify.ItemPemberitahuan(
             lokasi_id=p.lokasi_id, lokasi_nama=lok.nama if lok else p.lokasi_id,
-            gunung_nama=g.nama if g else "Gunung api", tautan=f"/l/{token}"))
+            gunung_nama=g.nama if g else "Gunung api", tautan=f"/l/{token}", ulang=ulang))
         langganan += s.jumlah_langganan(p.lokasi_id)
     if notify.webpush.aktif() or notify.ntfy.aktif():
         latar.add_task(notify.beri_tahu, pemberitahuan)
@@ -115,6 +149,7 @@ def lembar(token: str = Path(pattern=POLA_TOKEN)):
                       "level_teks": kej.level_teks, "teks_ringkas": kej.teks_ringkas}
                      if kej else None),
         "rekomendasi": {"label": z.label, "teks_asli": z.teks_asli},
+        "linimasa": _linimasa(z),
         "kutipan_resmi": kutipan_gunung(g.kode),
         "status_paket": p.status,
         **_posisi(lok, g),

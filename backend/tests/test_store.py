@@ -84,6 +84,34 @@ def test_zona():
     assert store.zona_aktif("LWK").id == "z3"
 
 
+def test_zona_berikutnya():
+    store.simpan_zona(_zona("z1", 0))
+    store.simpan_zona(_zona("z2", 10))
+    store.simpan_zona(_zona("z3", 10))   # waktu sama: urutan simpan menentukan
+    store.simpan_zona(_zona("k1", 5, kode="KRA"))
+    assert store.zona_berikutnya("LWK", "z1").id == "z2"
+    assert store.zona_berikutnya("LWK", "z2").id == "z3"
+    assert store.zona_berikutnya("LWK", "z3") is None
+    assert store.zona_berikutnya("LWK", "tidak-ada") is None
+
+
+def test_kejadian_rentang():
+    store.simpan_kejadian(_kej(1, jenis="VAR", jam=0))
+    store.simpan_kejadian(_kej(2, jam=1))
+    store.simpan_kejadian(_kej(3, jenis="VONA", jam=2))
+    store.simpan_kejadian(_kej(4, jam=3))
+    store.simpan_kejadian(_kej(5, kode="KRA", jam=1))
+    data, jumlah = store.kejadian_rentang("LWK", T0)
+    assert [k.nomor for k in data] == ["4", "3", "2", "1"]
+    assert jumlah == {"VAR": 1, "VEN": 2, "VONA": 1}
+    data, jumlah = store.kejadian_rentang("LWK", T0 + timedelta(hours=1), T0 + timedelta(hours=3))
+    assert [k.nomor for k in data] == ["3", "2"] and jumlah == {"VEN": 1, "VONA": 1}
+    data, jumlah = store.kejadian_rentang("LWK", T0, limit=1)
+    assert [k.nomor for k in data] == ["4"] and sum(jumlah.values()) == 4
+    data, jumlah = store.kejadian_rentang("LWK", T0, jenis=("VEN", "VONA"))
+    assert [k.nomor for k in data] == ["4", "3", "2"] and jumlah == {"VEN": 2, "VONA": 1}
+
+
 def test_paket_dan_konfirmasi():
     p = [Paket(id=f"p{i}", zona_id="z1", lokasi_id=f"l{i}", kejadian_id="VEN:LWK:1",
                status="baru", jarak_km=5.0, dibuat_pada=T0) for i in range(3)]

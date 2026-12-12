@@ -153,6 +153,26 @@ export interface HasilKirim {
   konfirmasi_id: string
   tautan: string
   kedaluwarsa: string
+  /** Paket ini sudah pernah dikirim: kirim ulang lembar yang sama. */
+  ulang?: boolean
+}
+
+/** VEN/VONA/STATUS sejak rekomendasi lembar terbit (VAR rutin tidak). Kejadian saat zona tetap masuk ke sini, bukan lembar baru. */
+export interface LinimasaLembar {
+  sejak: string | null
+  /** Waktu rekomendasi pengganti; null = rekomendasi ini masih berlaku. */
+  sampai: string | null
+  jumlah: number
+  per_jenis: Partial<Record<JenisKejadian, number>>
+  /** Terbaru dulu, paling banyak 20. */
+  data: {
+    jenis: JenisKejadian
+    nomor: string
+    waktu_terbit: string
+    level_teks: string | null
+    teks_ringkas: string | null
+    url_resmi: string | null
+  }[]
 }
 
 export interface Health {
@@ -190,6 +210,8 @@ export interface RespLembar {
     teks_ringkas: string | null
   } | null
   rekomendasi: { label: string; teks_asli: string }
+  /** Opsional: salinan offline lama dari versi sebelum field ini ada. */
+  linimasa?: LinimasaLembar
   kutipan_resmi: KutipanResmi[]
   status_paket: 'baru' | 'tetap' | 'keluar'
   jarak_km: number | null
