@@ -3,6 +3,11 @@
 Geometri dibangun di proyeksi azimuthal equidistant (AEQD) berpusat di puncak:
 jarak dan azimut dari pusat tepat, jadi lingkaran radius dan irisan sektor
 benar secara geodesik. Hasil dikembalikan ke lon/lat.
+
+Alur sungai digambar bila teks menyebut jaraknya dan data/sungai/{KODE}.geojson
+punya geometrinya (lihat `_koridor_sungai`). Semua asumsi yang tidak tertulis di
+teks (lebar koridor, ujung sempadan, garis tengah vs tepi sungai) masuk catatan,
+jadi zona tetap perlu_cek dan menunggu persetujuan operator.
 """
 from __future__ import annotations
 
@@ -18,7 +23,8 @@ from shapely.geometry import Point, Polygon, mapping
 from shapely.geometry.base import BaseGeometry
 from shapely.ops import unary_union
 
-from app.models import Gunung, HasilParser, SektorParser
+from app.engine.sungai import AlurSungai, cari_sungai
+from app.models import Gunung, HasilParser, SektorParser, SungaiParser
 
 # azimut (derajat dari utara, searah jarum jam)
 AZIMUT = {
@@ -27,6 +33,10 @@ AZIMUT = {
 }
 LEBAR_OKTAN = 45.0
 _SEGMEN = 128  # titik per lingkaran penuh
+# Lebar koridor (meter, kiri dan kanan alur) di dalam "sejauh N km" bila teks tidak
+# menyebut sempadan. Bila sempadan disebut, lebar dalam = sempadan: larangan di dalam
+# N km lebih ketat dari sempadan di luarnya, jadi tidak boleh lebih sempit.
+LEBAR_KORIDOR_BAWAAN_M = 500.0
 
 
 def _norm_arah(teks: str) -> str:
@@ -111,11 +121,88 @@ def _sektor_semua(hasil: HasilParser) -> list[SektorParser]:
     return semua
 
 
-def geometri_lokal(hasil: HasilParser) -> tuple[BaseGeometry | None, list[str]]:
-    """Geometri di AEQD (meter): gabungan radius + semua sektor yakin.
+def _angka(x: float) -> str:
+    return f"{round(x, 1):g}"
 
-    Alur sungai dan radius dari pusat lain TIDAK digambar (belum ada geometri
-    sungai/koordinat pusat lain); keduanya masuk catatan agar zona perlu_cek.
+
+def _koridor_sungai(s: SungaiParser, alur: AlurSungai, g: Gunung
+                    ) -> tuple[BaseGeometry | None, list[str]]:
+    """Koridor satu sungai di AEQD (meter) + catatan asumsinya.
+
+    Bentuk teks yang ditangani (Semeru, Des 2026): "di sepanjang Besuk Kobokan, sejauh
+    13 km dari puncak. Di luar jarak tersebut ... 500 meter dari tepi sungai".
+    - jarak_km (jarak lurus dari puncak): koridor di sepanjang alur sampai jarak itu.
+      Lebarnya tidak disebut teks: dipakai sempadan bila ada, selain itu bawaan.
+    - sempadan_m: di luar jarak_km, sempadan dari alur sampai ujung data sungai.
+      Ujungnya tidak disebut teks. Angka "berpotensi ... hingga N km" adalah jangkauan
+      potensi, bukan batas larangan, jadi tidak dipakai sebagai ujung.
+    Sungai tanpa jarak dan tanpa sempadan tidak digambar (tidak ada batas di teks).
+    """
+    lokal = ke_lokal(alur.geom, g)
+    xy = shapely.get_coordinates(lokal)
+    ujung_km = float(np.hypot(xy[:, 0], xy[:, 1]).max()) / 1000 if len(xy) else 0.0
+    # catatan tanpa "; " karena alasan_cek digabung dengan "; " dan dipecah lagi di dasbor
+    catatan: list[str] = []
+    if s.sempadan_m and s.sempadan_m > 0:
+        # lebar dalam jarak_km = sempadan, jadi seluruh alur cukup satu buffer
+        geom = lokal.buffer(s.sempadan_m)
+        if s.jarak_km:
+            catatan.append(f"lebar koridor {s.nama} dalam {_angka(s.jarak_km)} km tidak disebut "
+                           f"teks, dipakai {_angka(s.sempadan_m)} m dari alur (sama dengan sempadan)")
+        catatan.append(f"ujung sempadan {s.nama} tidak disebut teks, digambar sampai ujung "
+                       f"data sungai ({_angka(ujung_km)} km dari puncak)")
+    elif s.jarak_km and s.jarak_km > 0:
+        lingkar = _lingkaran(s.jarak_km)
+        geom = lokal.intersection(lingkar).buffer(LEBAR_KORIDOR_BAWAAN_M).intersection(lingkar)
+        catatan.append(f"lebar koridor {s.nama} dalam {_angka(s.jarak_km)} km tidak disebut "
+                       f"teks, dipakai {_angka(LEBAR_KORIDOR_BAWAAN_M)} m dari alur")
+    else:
+        return None, []
+    if s.jarak_km and ujung_km < s.jarak_km:
+        catatan.append(f"data sungai {s.nama} hanya sampai {_angka(ujung_km)} km dari puncak, "
+                       f"lebih pendek dari {_angka(s.jarak_km)} km di teks")
+    if alur.garis:
+        catatan.append(f"koridor {s.nama} diukur dari garis tengah alur dari {alur.sumber}, "
+                       "bukan dari tepi sungai")
+    return (None if geom.is_empty else geom), catatan
+
+
+def _sungai_lokal(hasil: HasilParser, g: Gunung | None
+                  ) -> tuple[list[BaseGeometry], list[str]]:
+    bagian: list[BaseGeometry] = []
+    catatan: list[str] = []
+    tanpa_geom: list[str] = []
+    tanpa_jarak: list[str] = []
+    for s in hasil.sungai:
+        if not (s.jarak_km or s.sempadan_m):
+            tanpa_jarak.append(s.nama)  # mis. butir "Mewaspadai ...": bukan larangan berjarak
+            continue
+        alur = cari_sungai(s.nama, g.kode) if g is not None else None
+        if alur is None:
+            tanpa_geom.append(s.nama)
+            continue
+        geom, cat = _koridor_sungai(s, alur, g)
+        catatan.extend(cat)
+        if geom is None:
+            tanpa_geom.append(s.nama)
+        else:
+            bagian.append(geom)
+    if tanpa_geom:
+        catatan.append("alur sungai tidak digambar (belum ada geometri sungai): "
+                       + ", ".join(tanpa_geom))
+    if tanpa_jarak:
+        catatan.append("sungai yang disebut tanpa jarak tidak digambar sebagai zona: "
+                       + ", ".join(tanpa_jarak))
+    return bagian, catatan
+
+
+def geometri_lokal(hasil: HasilParser, g: Gunung | None = None
+                   ) -> tuple[BaseGeometry | None, list[str]]:
+    """Geometri di AEQD (meter): gabungan radius + semua sektor yakin + koridor sungai.
+
+    Koridor sungai hanya bila `g` diberikan dan data sungainya ada. Radius dari pusat
+    lain TIDAK digambar (belum ada koordinat pusat lain). Yang tidak digambar dan
+    asumsi koridor masuk catatan agar zona perlu_cek.
     """
     bagian: list[BaseGeometry] = []
     catatan: list[str] = []
@@ -128,8 +215,9 @@ def geometri_lokal(hasil: HasilParser) -> tuple[BaseGeometry | None, list[str]]:
         else:
             bagian.append(w)
     if hasil.sungai:
-        catatan.append("alur sungai hanya ditampilkan sebagai teks, tidak digambar: "
-                       + ", ".join(s.nama for s in hasil.sungai))
+        b, c = _sungai_lokal(hasil, g)
+        bagian.extend(b)
+        catatan.extend(c)
     if hasil.radius_lain:
         catatan.append("radius dari pusat lain tidak digambar: "
                        + ", ".join(f"{r.km:g} km dari {r.pusat}" for r in hasil.radius_lain))
@@ -140,7 +228,7 @@ def geometri_lokal(hasil: HasilParser) -> tuple[BaseGeometry | None, list[str]]:
 
 def buat_geom(hasil: HasilParser, g: Gunung) -> tuple[dict, list[str]]:
     """GeoJSON geometry lon/lat. Kosong (GeometryCollection) bila tidak ada yang terurai."""
-    lokal, catatan = geometri_lokal(hasil)
+    lokal, catatan = geometri_lokal(hasil, g)
     if lokal is None:
         return {"type": "GeometryCollection", "geometries": []}, catatan
     # tuple -> list agar aman di-JSON-kan dan dibandingkan

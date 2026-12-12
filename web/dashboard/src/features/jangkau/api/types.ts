@@ -55,6 +55,8 @@ export interface PropertiZona {
   radius_km: number | null
   sektor: Sektor | null
   perlu_cek: boolean
+  /** Alasan perlu_cek dari parser/engine, dipisah "; ". */
+  alasan_cek?: string
   disetujui_oleh: string | null
   dibuat_pada: string
   catatan: string
