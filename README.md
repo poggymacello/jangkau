@@ -53,6 +53,7 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 | Status dan level semua gunung, tampil persis seperti MAGMA | `backend/app/gateway/sumber.py`, `GET /api/gunung` |
 | Linimasa VAR, VEN, VONA, termasuk kejadian yang tidak mengubah status | `GET /api/gunung/{kode}/kejadian`, rute dasbor `/linimasa` |
 | Teks rekomendasi asli di samping setiap zona | `backend/app/engine/zona.py`, `GET /api/zona/{id}` |
+| Desa beserta perkiraan penduduk, sekolah, faskes, jalur dan pos pendakian, dermaga, tambang, dan objek wisata di dalam zona, untuk lima gunung demo (Awu, Lewotobi Laki-laki, Anak Krakatau, Dukono, Semeru). Data lokasinya dari COD-AB, WorldPop, dan OSM, dihitung sekali dan disimpan di repo; sumber dan lisensi di [data/SUMBER.md](data/SUMBER.md). Gunung lain belum punya data lokasi, jadi irisannya kosong | `data/build.py`, `data/lokasi/{KODE}.geojson`, `GET /api/zona/{id}/lokasi` |
 | Diff zona terhadap rekomendasi sebelumnya | `backend/app/engine/diff.py`, `GET /api/zona/{id}/diff` |
 | Persetujuan zona dan pengiriman paket oleh operator yang login | `POST /api/zona/{id}/setujui`, `POST /api/paket/kirim` |
 | Lembar lokasi bertoken dengan tombol Diterima, juga tanpa sinyal | `backend/app/api/lembar.py`, rute dasbor `/l/{token}` |
@@ -70,7 +71,6 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 - Seluruh dasbor bila dibangun dengan `VITE_JANGKAU_SUMBER=simulasi`.
 
 **Dalam pengerjaan** (belum bisa diklaim jadi):
-- **Data geo lima gunung demo** (Awu, Lewotobi Laki-laki, Anak Krakatau, Dukono, Semeru): batas desa, perkiraan penduduk, jalur, pos, dermaga, tambang, dan objek wisata, disimpan sebagai `data/lokasi/{KODE}.geojson`. Selama berkas ini belum ada, irisan zona di mode data asli kosong dan panel lokasi tidak berisi.
 - **Parser lengkap.** Parser yang ada di `main` adalah versi sementara: hanya satu nilai radius dan pola "sektor <arah> sejauh X km". Teks lain ditandai `perlu_cek`. Parser lengkap (rentang arah, beberapa pusat, alur sungai, sempadan) sedang dikerjakan di branch terpisah dengan tanda tangan fungsi yang sama.
 - **Kit deploy HTTPS** di [docs/DEPLOY.md](docs/DEPLOY.md).
 
@@ -189,7 +189,7 @@ backend/app/engine    zona, irisan, diff, paket per lokasi
 backend/app/api       REST untuk dasbor, lembar, dan halaman info
 backend/app/notify    Web Push (VAPID) dan ntfy untuk penanggung jawab lokasi
 backend/scripts       akun operator, kunci VAPID, ambil fixture, SBOM, ekspor OpenAPI
-data/                 data lokasi pra-hitung per gunung (dalam pengerjaan)
+data/                 data lokasi pra-hitung lima gunung demo, skrip build.py, SUMBER.md
 fixtures/             respons asli API MAGMA untuk replay: Lewotobi, Anak Krakatau, Dukono, Semeru, Awu
 web/dashboard         dasbor BPBD (React, Vite, TS, MapLibre), lembar /l/{token}, halaman /info/{lokasi}
 docs/                 dokumentasi wajib lomba
