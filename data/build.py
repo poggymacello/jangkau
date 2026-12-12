@@ -6,6 +6,8 @@ backend/app/engine/irisan.py (muat_lokasi). Isinya:
   - desa: batas desa COD-AB (BPS/OCHA) yang bersinggungan dengan lingkaran 25 km dari puncak,
     ditambah perkiraan penduduk = jumlah piksel WorldPop 2025 (100 m) di dalam batas desa;
   - sekolah, faskes, jalur, pos, pelabuhan, tambang, wisata: objek OSM dalam radius 25 km.
+Untuk gunung yang ada di SUNGAI, juga data/sungai/{KODE}.geojson: alur sungai yang disebut
+rekomendasi (waterway OSM), untuk koridor sempadan di backend/app/engine/zona.py.
 
 Berkas mentah diunduh ke data/raw/ (diabaikan git). Catatan unduhan (URL, waktu, ukuran, sha256)
 disimpan di data/raw/_unduh.json dan disalin ke metadata tiap GeoJSON. Sumber dan lisensi:
@@ -16,7 +18,7 @@ Pakai (dari akar repo):
   python data/build.py                 # unduh berkas yang belum ada, lalu bangun lima gunung
   python data/build.py --kode SMR      # satu gunung saja
   python data/build.py --tanpa-unduh   # berhenti bila berkas mentah belum ada
-  python data/build.py --osm-ulang     # ambil ulang OSM walau cache data/raw/osm_*.json sudah ada
+  python data/build.py --osm-ulang     # ambil ulang OSM walau cache data/raw/{osm,sungai}_*.json ada
 """
 from __future__ import annotations
 
@@ -106,6 +108,35 @@ LABEL_TOURISM = {
 # tourism=* yang hanya papan atau penanda, bukan tempat orang berkumpul
 TOURISM_ABAIKAN = {"information"}
 INFORMATION_DIPAKAI = {"office", "visitor_centre"}
+
+# Perkemahan sedekat ini ke puncak adalah pos pendaki (Kalimati, Ranu Kumbolo), bukan objek wisata.
+# Jalan setapak dalam radius yang sama yang lewat di dekat pos itu dianggap jalur pendakian,
+# walau di OSM tidak bertanda sac_scale dan tidak bernama.
+RADIUS_POS_KAMP_KM = 10.0
+KAMP_TOURISM = {"camp_site", "camp_pitch", "alpine_hut", "wilderness_hut"}
+JARAK_JALUR_KE_POS_M = 150.0
+DEKAT_PUNCAK_M = 500.0
+# Pos bernama umum diberi nama desanya supaya bisa dikenali ("Base Camp Pendakian, desa Ranupane")
+POS_GENERIK_RE = re.compile(r"^(pos\b|base\s?camp|pondok pendaki|shelter)", re.IGNORECASE)
+
+# Sungai yang disebut rekomendasi, untuk koridor di zona.py. Way OSM-nya dicari lewat jembatan
+# bernama yang memotongnya, lalu ditelusuri ke hulu dan ke hilir. Sungai yang tidak bisa dikenali
+# di OSM dicatat di SUNGAI_TANPA_DATA dan tidak digambar.
+# disebut_sebagai: butir terkuat yang menyebut sungai itu di rekomendasi Semeru (fixtures/semeru_des2026).
+# "larangan" = butir 1 (tidak beraktivitas, sempadan 500 m); "waspada" = butir 3 (mewaspadai) saja.
+# Sungai "waspada" tidak boleh dijadikan zona larangan oleh mesin zona.
+OUT_SUNGAI = ROOT / "data" / "sungai"
+SUNGAI = {
+    "SMR": [
+        {"nama": "Besuk Kobokan", "disebut_sebagai": "larangan",
+         "jembatan": ["Besuk Kobo'an", "Jembatan Gantung Gladak Perak"]},
+    ],
+}
+SUNGAI_TANPA_DATA = {
+    "SMR": [{"nama": n, "disebut_sebagai": "waspada"} for n in ("Besuk Bang", "Besuk Kembar", "Besuk Sat")],
+}
+SAMBUNG_HULU_M = 1.0     # way hulu harus berbagi titik dengan way di bawahnya
+CELAH_HILIR_M = 500.0    # celah pemetaan terbesar yang masih disambung ke hilir
 
 PRESISI = 1e-5          # grid koordinat keluaran (derajat), kira-kira 1 m
 TOLERANSI_DESA_M = 10.0  # penyederhanaan batas desa
@@ -428,12 +459,14 @@ def fitur_desa(kode: str, d: dict, lokal: Lokal) -> dict:
 def kueri_overpass(lat: float, lon: float) -> str:
     r = int(RADIUS_KM * 1000)
     a = f"(around:{r},{lat},{lon})"
+    dekat = f"(around:{int(RADIUS_POS_KAMP_KM * 1000)},{lat},{lon})"
     return f"""[out:json][timeout:240];
 (
   nwr{a}["amenity"~"^(school|hospital|clinic|ferry_terminal|ranger_station)$"];
   nwr{a}["healthcare"~"^(hospital|clinic|centre)$"];
   way{a}["highway"="path"]["sac_scale"];
   way{a}["highway"~"^(path|footway|track)$"]["name"~"pendakian|jalur",i];
+  way{dekat}["highway"~"^(path|footway)$"];
   relation{a}["route"="hiking"];
   nwr{a}["amenity"="shelter"]["name"];
   nwr{a}["highway"="trailhead"];
@@ -446,19 +479,32 @@ def kueri_overpass(lat: float, lon: float) -> str:
 out tags geom;"""
 
 
+def kueri_sungai(lat: float, lon: float) -> str:
+    a = f"(around:{int(RADIUS_KM * 1000)},{lat},{lon})"
+    return f"""[out:json][timeout:240];
+(
+  way{a}["waterway"~"^(river|stream)$"];
+  way{a}["bridge"]["name"];
+);
+out tags geom;"""
+
+
 def ambil_osm(kode: str, lat: float, lon: float, ulang: bool, boleh_unduh: bool) -> dict:
-    cache = RAW / f"osm_{kode}.json"
-    kunci = f"osm_{kode}"
+    return ambil_overpass(f"osm_{kode}", kueri_overpass(lat, lon), ulang, boleh_unduh)
+
+
+def ambil_overpass(kunci: str, kueri: str, ulang: bool, boleh_unduh: bool) -> dict:
+    """Jalankan kueri Overpass, simpan hasilnya di data/raw/{kunci}.json, dan catat unduhannya."""
+    cache = RAW / f"{kunci}.json"
     if cache.exists() and not ulang:
         return json.loads(cache.read_text(encoding="utf-8"))
     if not boleh_unduh:
         sys.exit(f"Cache OSM belum ada: {cache}. Jalankan tanpa --tanpa-unduh.")
-    kueri = kueri_overpass(lat, lon)
     body = urllib.parse.urlencode({"data": kueri}).encode()
     for coba in range(5):
         req = urllib.request.Request(OVERPASS_URL, data=body, headers={"User-Agent": UA})
         try:
-            log(f"Overpass {kode} (percobaan {coba + 1}) ...")
+            log(f"Overpass {kunci} (percobaan {coba + 1}) ...")
             with urllib.request.urlopen(req, timeout=300) as resp:
                 isi = resp.read()
             break
@@ -470,7 +516,7 @@ def ambil_osm(kode: str, lat: float, lon: float, ulang: bool, boleh_unduh: bool)
         except (urllib.error.URLError, TimeoutError):
             time.sleep(30 * (coba + 1))
     else:
-        sys.exit(f"Overpass gagal untuk {kode} setelah 5 percobaan")
+        sys.exit(f"Overpass gagal untuk {kunci} setelah 5 percobaan")
     data = json.loads(isi)
     RAW.mkdir(parents=True, exist_ok=True)
     cache.write_bytes(isi)
@@ -548,8 +594,10 @@ def nama_osm(tags: dict, jenis: str) -> tuple[str, bool]:
     label = LABEL_JENIS[jenis]
     if jenis == "wisata":
         label = LABEL_TOURISM.get(tags.get("tourism", ""), label)
-    elif jenis == "pos" and tags.get("tourism") == "wilderness_hut":
+    elif jenis == "pos" and tags.get("tourism") in ("wilderness_hut", "alpine_hut"):
         label = "Pondok pendaki"
+    elif jenis == "pos" and tags.get("tourism") in KAMP_TOURISM:
+        label = "Area kemah pendaki"
     elif jenis == "jalur" and "sac_scale" in tags:
         label = "Jalan setapak gunung"
     return f"{label} tanpa nama (OSM)", False
@@ -557,42 +605,83 @@ def nama_osm(tags: dict, jenis: str) -> tuple[str, bool]:
 
 def fitur_osm(kode: str, data: dict, lokal: Lokal, desa: list[dict]) -> tuple[list[dict], dict]:
     lingkaran = Point(0, 0).buffer(RADIUS_KM * 1000, quad_segs=64)
+    puncak = Point(0, 0)
+    batas_kamp = RADIUS_POS_KAMP_KM * 1000
     pohon_desa = shapely.STRtree([d["lokal"] for d in desa]) if desa else None
     hasil: dict[str, dict] = {}
     jalur_bernama: dict[str, list[tuple[int, BaseGeometry]]] = {}
     statistik = {"elemen": 0, "tanpa_jenis": 0, "di_luar": 0, "tanpa_nama_dibuang": 0}
 
+    def _desa_di(gl: BaseGeometry) -> dict | None:
+        if pohon_desa is None:
+            return None
+        acuan = gl if gl.geom_type == "Point" else gl.representative_point()
+        for idx in pohon_desa.query(acuan, predicate="intersects"):
+            return desa[int(idx)]
+        return None
+
     def _fitur_osm(fid: str, jenis: str, nama: str, gl: BaseGeometry, osm: str) -> dict:
-        kode_desa = None
-        if pohon_desa is not None:
-            acuan = gl if gl.geom_type == "Point" else gl.representative_point()
-            for idx in pohon_desa.query(acuan, predicate="intersects"):
-                kode_desa = desa[int(idx)]["pcode"]
-                break
+        d = _desa_di(gl)
+        if jenis == "pos" and d and POS_GENERIK_RE.match(nama) and d["nama"].lower() not in nama.lower():
+            nama = f"{nama}, desa {d['nama']}"
         return {
             "type": "Feature",
             "geometry": mapping(rapikan(lokal.dari(gl))),
             "properties": {
                 "id": fid, "jenis": jenis, "nama": nama, "sumber": SUMBER_OSM,
-                "kode_desa": kode_desa, "penduduk": None, "osm": osm,
+                "kode_desa": d["pcode"] if d else None, "penduduk": None, "osm": osm,
             },
         }
 
+    # langkah 1: jenis dan geometri lokal tiap elemen. Jalan setapak biasa (jenis None) disimpan dulu:
+    # baru jadi jalur bila lewat di dekat pos pendaki, dan pos itu baru diketahui setelah langkah ini.
+    calon: list[tuple[dict, dict, str | None, BaseGeometry]] = []
     for el in data.get("elements", []):
         statistik["elemen"] += 1
         tags = el.get("tags") or {}
         jenis = jenis_osm(tags)
-        if jenis is None:
+        setapak = jenis is None and el["type"] == "way" and tags.get("highway") in ("path", "footway")
+        if jenis is None and not setapak:
             statistik["tanpa_jenis"] += 1
             continue
-        g = geom_osm(el, sebagai_garis=(jenis == "jalur"))
+        g = geom_osm(el, sebagai_garis=(jenis == "jalur" or setapak))
         if g is None or g.is_empty:
             continue
         gl = lokal.ke(g)
         if not gl.intersects(lingkaran):
             statistik["di_luar"] += 1
             continue
+        if jenis in ("wisata", "pos") and tags.get("tourism") in KAMP_TOURISM and gl.distance(puncak) <= batas_kamp:
+            jenis = "pos"
+        calon.append((el, tags, jenis, gl))
+
+    pos_dekat = []
+    for _el, tags, jenis, gl in calon:
+        nama, bernama = nama_osm(tags, "pos")
+        if jenis == "pos" and bernama and gl.distance(puncak) <= batas_kamp:
+            pos_dekat.append((gl if gl.geom_type == "Point" else gl.representative_point(), nama))
+
+    def _pos_dilewati(gl: BaseGeometry) -> list[str]:
+        """Nama pos pendaki yang dilewati garis, urut menurut arah garis."""
+        if gl.distance(puncak) > batas_kamp:
+            return []
+        kena = sorted((gl.project(p), nama) for p, nama in pos_dekat if gl.distance(p) <= JARAK_JALUR_KE_POS_M)
+        return list(dict.fromkeys(nama for _, nama in kena))
+
+    # langkah 2: fitur keluaran
+    for el, tags, jenis, gl in calon:
+        if jenis is None:
+            if not _pos_dilewati(gl):
+                statistik["tanpa_jenis"] += 1
+                continue
+            jenis = "jalur"
         nama, bernama = nama_osm(tags, jenis)
+        if jenis == "jalur" and not bernama:
+            lewat = _pos_dilewati(gl)
+            if lewat:
+                nama = "Jalur pendakian tanpa nama (OSM): " + " - ".join(lewat)
+                if gl.distance(puncak) <= DEKAT_PUNCAK_M:
+                    nama += " - dekat puncak"
         # jalur tanpa nama berupa potongan pendek jalan setapak: tidak berguna di panel
         if jenis == "jalur" and not bernama and gl.length < 500:
             statistik["tanpa_nama_dibuang"] += 1
@@ -621,6 +710,122 @@ def fitur_osm(kode: str, data: dict, lokal: Lokal, desa: list[dict]) -> tuple[li
         osm = f"way/{id_min}" + (f" (+{len(bagian) - 1} way bernama sama)" if len(bagian) > 1 else "")
         hasil[fid] = _fitur_osm(fid, "jalur", nama, gl.simplify(TOLERANSI_JALUR_M), osm)
     return list(hasil.values()), statistik
+
+
+# ---------------------------------------------------------------- sungai (OSM waterway)
+
+def _slug(teks: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", teks.lower()).strip("-")
+
+
+def telusuri_sungai(kode: str, defn: dict, data: dict, lokal: Lokal) -> dict | None:
+    """Rangkai way waterway satu sungai, dari hulu ke hilir, dipotong di lingkaran RADIUS_KM.
+
+    Jangkar: way waterway yang dipotong jembatan bernama di defn["jembatan"]. Ke hulu: way yang ujung
+    bawahnya berbagi titik dengan awal rantai (bila bercabang, pilih yang hulunya paling dekat puncak).
+    Ke hilir: way yang awalnya paling dekat dengan ujung rantai, selama celahnya <= CELAH_HILIR_M.
+    """
+    puncak = Point(0, 0)
+    air: dict[int, tuple[dict, LineString]] = {}
+    jembatan: list[tuple[int, str, LineString]] = []
+    for el in data.get("elements", []):
+        tags = el.get("tags") or {}
+        g = _garis(el.get("geometry") or []) if el["type"] == "way" else None
+        if g is None:
+            continue
+        if tags.get("waterway") in ("river", "stream"):
+            air[el["id"]] = (tags, lokal.ke(g))
+        elif tags.get("name") in defn["jembatan"]:
+            jembatan.append((el["id"], tags["name"], lokal.ke(g)))
+    dipotong: dict[int, list[str]] = {}
+    for jid, jnama, jg in jembatan:
+        for i, (_, g) in air.items():
+            if g.intersects(jg):
+                dipotong.setdefault(i, []).append(f"{jnama} (way/{jid})")
+    if not dipotong:
+        log(f"[{kode}]   sungai {defn['nama']}: tidak ada waterway yang dipotong jembatan jangkar, dilewati")
+        return None
+    jangkar = max(dipotong, key=lambda i: (len(dipotong[i]), air[i][0].get("waterway") == "river"))
+
+    rantai = [jangkar]
+    while True:
+        awal = Point(air[rantai[0]][1].coords[0])
+        hulu = [i for i, (_, g) in air.items()
+                if i not in rantai and Point(g.coords[-1]).distance(awal) <= SAMBUNG_HULU_M]
+        if not hulu:
+            break
+        rantai.insert(0, min(hulu, key=lambda i: Point(air[i][1].coords[0]).distance(puncak)))
+    celah = 0.0
+    while True:
+        akhir = Point(air[rantai[-1]][1].coords[-1])
+        if akhir.distance(puncak) > RADIUS_KM * 1000:
+            break
+        hilir = [(Point(g.coords[0]).distance(akhir), i) for i, (_, g) in air.items() if i not in rantai]
+        hilir = [h for h in hilir if h[0] <= CELAH_HILIR_M]
+        if not hilir:
+            break
+        jarak, i = min(hilir)
+        celah = max(celah, jarak)
+        rantai.append(i)
+
+    lingkaran = puncak.buffer(RADIUS_KM * 1000, quad_segs=64)
+    potong = MultiLineString([air[i][1] for i in rantai]).intersection(lingkaran)
+    bagian = [x for x in shapely.get_parts(potong) if x.geom_type == "LineString" and not x.is_empty]
+    gabung = shapely.line_merge(MultiLineString(bagian), directed=True).simplify(TOLERANSI_JALUR_M)
+    ruas = sorted(shapely.get_parts(gabung), key=lambda x: Point(x.coords[0]).distance(puncak))
+    gl = ruas[0] if len(ruas) == 1 else MultiLineString(ruas)
+    alias = list(dict.fromkeys(n for i in rantai if (n := air[i][0].get("name")) and n != defn["nama"]))
+    return {
+        "type": "Feature",
+        "geometry": mapping(rapikan(lokal.dari(gl))),
+        "properties": {
+            "id": f"{kode}-sungai-{_slug(defn['nama'])}",
+            "nama": defn["nama"],
+            "disebut_sebagai": defn["disebut_sebagai"],
+            "alias": alias,
+            "sumber": SUMBER_OSM,
+            "osm": [f"way/{i}" for i in rantai],
+            "jangkar": dipotong[jangkar],
+            "hulu_km": round(Point(ruas[0].coords[0]).distance(puncak) / 1000, 1),
+            "hilir_km": round(Point(ruas[-1].coords[-1]).distance(puncak) / 1000, 1),
+            "panjang_km": round(gl.length / 1000, 1),
+            "celah_terbesar_m": round(celah),
+        },
+    }
+
+
+def bangun_sungai(kode: str, v: dict, lokal: Lokal, args) -> int:
+    """Tulis data/sungai/{KODE}.geojson bila gunung ini punya sungai di SUNGAI. Mengembalikan ukuran berkas."""
+    if kode not in SUNGAI:
+        return 0
+    lat, lon = float(v["ga_lat_gapi"]), float(v["ga_lon_gapi"])
+    data = ambil_overpass(f"sungai_{kode}", kueri_sungai(lat, lon), args.osm_ulang, not args.tanpa_unduh)
+    fitur = [f for f in (telusuri_sungai(kode, d, data, lokal) for d in SUNGAI[kode]) if f]
+    catatan = baca_catatan().get(f"sungai_{kode}") or {}
+    fc = {
+        "type": "FeatureCollection",
+        "jangkau": {
+            "kode": kode,
+            "nama": v["ga_nama_gapi"],
+            "puncak": [lon, lat],
+            "radius_km": RADIUS_KM,
+            "tidak_ada_di_osm": SUNGAI_TANPA_DATA.get(kode, []),
+            "dibangun_dengan": "data/build.py",
+            "sumber": {"osm": {"nama": "OpenStreetMap lewat Overpass API", "url": OVERPASS_URL,
+                               "lisensi": "ODbL 1.0, (c) kontributor OpenStreetMap",
+                               "diunduh_pada": catatan.get("diunduh_pada"),
+                               "osm_base": catatan.get("osm_base")}},
+        },
+        "features": fitur,
+    }
+    OUT_SUNGAI.mkdir(parents=True, exist_ok=True)
+    path = OUT_SUNGAI / f"{kode}.geojson"
+    path.write_text(json.dumps(fc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for f in fitur:
+        p = f["properties"]
+        log(f"[{kode}]   sungai {p['nama']}: {p['hulu_km']}-{p['hilir_km']} km, {len(p['osm'])} way, "
+            f"alias {p['alias']}, celah {p['celah_terbesar_m']} m")
+    return path.stat().st_size
 
 
 # ---------------------------------------------------------------- utama
@@ -671,7 +876,8 @@ def bangun(kode: str, v: dict, gdb: str, lapisan: str, tif: Path, args) -> dict:
     path = OUT / f"{kode}.geojson"
     path.write_text(json.dumps(fc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log(f"[{kode}]   {jumlah} | OSM {stat} | {path.stat().st_size / 1e6:.2f} MB")
-    return {"kode": kode, "jumlah": jumlah, "bytes": path.stat().st_size,
+    bytes_sungai = bangun_sungai(kode, v, lokal, args)
+    return {"kode": kode, "jumlah": jumlah, "bytes": path.stat().st_size + bytes_sungai,
             "penduduk": sum(d["penduduk"] for d in desa)}
 
 
