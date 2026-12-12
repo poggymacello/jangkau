@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as AppRouteRouteImport } from './routes/_app/route'
+import { Route as CeritaRouteImport } from './routes/cerita'
 import { Route as AppIndexRouteImport } from './routes/_app/index'
 import { Route as App3dRouteImport } from './routes/_app/3d'
 import { Route as AppLinimasaRouteImport } from './routes/_app/linimasa'
@@ -24,6 +25,11 @@ import { Route as TiketTicketIdRouteImport } from './routes/tiket/$ticketId'
 
 const AppRouteRoute = AppRouteRouteImport.update({
   id: '/_app',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CeritaRoute = CeritaRouteImport.update({
+  id: '/cerita',
+  path: '/cerita',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
@@ -84,6 +90,7 @@ const TiketTicketIdRoute = TiketTicketIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof AppIndexRoute
+  '/cerita': typeof CeritaRoute
   '/3d': typeof App3dRoute
   '/linimasa': typeof AppLinimasaRoute
   '/lokasi': typeof AppLokasiRoute
@@ -96,6 +103,7 @@ export interface FileRoutesByFullPath {
   '/tiket/$ticketId': typeof TiketTicketIdRoute
 }
 export interface FileRoutesByTo {
+  '/cerita': typeof CeritaRoute
   '/3d': typeof App3dRoute
   '/linimasa': typeof AppLinimasaRoute
   '/lokasi': typeof AppLokasiRoute
@@ -111,6 +119,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/_app': typeof AppRouteRouteWithChildren
+  '/cerita': typeof CeritaRoute
   '/_app/3d': typeof App3dRoute
   '/_app/linimasa': typeof AppLinimasaRoute
   '/_app/lokasi': typeof AppLokasiRoute
@@ -127,6 +136,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/cerita'
     | '/3d'
     | '/linimasa'
     | '/lokasi'
@@ -139,6 +149,7 @@ export interface FileRouteTypes {
     | '/tiket/$ticketId'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/cerita'
     | '/3d'
     | '/linimasa'
     | '/lokasi'
@@ -153,6 +164,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/_app'
+    | '/cerita'
     | '/_app/3d'
     | '/_app/linimasa'
     | '/_app/lokasi'
@@ -168,6 +180,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   AppRouteRoute: typeof AppRouteRouteWithChildren
+  CeritaRoute: typeof CeritaRoute
   DaftarTrailIdRoute: typeof DaftarTrailIdRoute
   InfoLokasiIdRoute: typeof InfoLokasiIdRoute
   LTokenRoute: typeof LTokenRoute
@@ -182,6 +195,13 @@ declare module '@tanstack/react-router' {
       path: ''
       fullPath: '/'
       preLoaderRoute: typeof AppRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cerita': {
+      id: '/cerita'
+      path: '/cerita'
+      fullPath: '/cerita'
+      preLoaderRoute: typeof CeritaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_app/': {
@@ -288,6 +308,7 @@ const AppRouteRouteWithChildren = AppRouteRoute._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   AppRouteRoute: AppRouteRouteWithChildren,
+  CeritaRoute: CeritaRoute,
   DaftarTrailIdRoute: DaftarTrailIdRoute,
   InfoLokasiIdRoute: InfoLokasiIdRoute,
   LTokenRoute: LTokenRoute,
