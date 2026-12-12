@@ -134,6 +134,13 @@ function Zona() {
               Bentuk zona di peta belum tentu sesuai teks. Bandingkan dengan
               teks asli. Lembar baru bisa dikirim setelah zona disetujui.
             </p>
+            {p.alasan_cek ? (
+              <ul className='mt-1.5 list-disc space-y-0.5 pl-4 text-muted-foreground'>
+                {p.alasan_cek.split('; ').map((a) => (
+                  <li key={a}>{a}</li>
+                ))}
+              </ul>
+            ) : null}
             <div className='mt-2'>
               {sesi ? (
                 <Button
