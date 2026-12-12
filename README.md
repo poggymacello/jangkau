@@ -36,7 +36,7 @@ Pengguna utama adalah operator Pusdalops BPBD kabupaten/kota. Pengguna kedua ada
 
 ### Alur
 1. **Ambil.** Poller backend memanggil API MAGMA paling cepat sekali per 60 detik dan menyimpan setiap VAR, VEN, VONA, dan perubahan status yang baru.
-2. **Urai.** Parser membaca teks rekomendasi. Bila polanya jelas, parser menghasilkan pusat, radius, dan sektor. Bila ragu, hasilnya ditandai `perlu_cek` dan zona tidak digambar; yang tampil hanya teks asli.
+2. **Urai.** Parser membaca teks rekomendasi: radius, beberapa sektor, rentang arah, radius dari pusat lain, dan alur sungai beserta jarak sempadannya. Bagian yang yakin digambar. Bila ada bagian yang ragu, hasilnya ditandai `perlu_cek`: bagian itu tampil sebagai teks asli, dan zona menunggu persetujuan operator sebelum paket bisa dikirim.
 3. **Iris dan bandingkan.** Mesin zona mengiris zona dengan data lokasi yang sudah dipra-hitung, lalu membandingkannya dengan zona dari rekomendasi sebelumnya: lokasi mana yang baru masuk, tetap, atau keluar.
 4. **Setujui dan kirim.** Operator memeriksa zona dan teks asli, menyetujui, lalu mengirim paket. Setiap lokasi mendapat tautan lembar `/l/{token}` (lewat Web Push, ntfy, atau disalin ke WhatsApp).
 5. **Diterima.** Penanggung jawab membuka lembar di HP dan menekan "Diterima". Lembar tetap bisa dibuka tanpa sinyal setelah sekali dimuat.
@@ -54,13 +54,15 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 | Linimasa VAR, VEN, VONA, termasuk kejadian yang tidak mengubah status | `GET /api/gunung/{kode}/kejadian`, rute dasbor `/linimasa` |
 | Teks rekomendasi asli di samping setiap zona | `backend/app/engine/zona.py`, `GET /api/zona/{id}` |
 | Desa beserta perkiraan penduduk, sekolah, faskes, jalur dan pos pendakian, dermaga, tambang, dan objek wisata di dalam zona, untuk lima gunung demo (Awu, Lewotobi Laki-laki, Anak Krakatau, Dukono, Semeru). Data lokasinya dari COD-AB, WorldPop, dan OSM, dihitung sekali dan disimpan di repo; sumber dan lisensi di [data/SUMBER.md](data/SUMBER.md). Gunung lain belum punya data lokasi, jadi irisannya kosong | `data/build.py`, `data/lokasi/{KODE}.geojson`, `GET /api/zona/{id}/lokasi` |
+| Parser rekomendasi: radius, beberapa sektor, rentang arah, radius dari pusat lain, alur sungai dan sempadan. Hasil uji dan batasannya di [LAPORAN.md](backend/app/parser/LAPORAN.md) | `backend/app/parser/` |
 | Diff zona terhadap rekomendasi sebelumnya | `backend/app/engine/diff.py`, `GET /api/zona/{id}/diff` |
 | Persetujuan zona dan pengiriman paket oleh operator yang login | `POST /api/zona/{id}/setujui`, `POST /api/paket/kirim` |
 | Lembar lokasi bertoken dengan tombol Diterima, juga tanpa sinyal | `backend/app/api/lembar.py`, rute dasbor `/l/{token}` |
 | Notifikasi Web Push (VAPID) dan ntfy | `backend/app/notify/` |
 | Kartu kutipan resmi bertanggal: operator menyalin kalimat resmi apa adanya beserta tautan sumber | `backend/app/api/kutipan.py` |
 | Halaman info untuk QR di lokasi | `GET /api/info/{lokasi_id}`, rute dasbor `/info/{lokasi}` |
-| Atribusi tiga baris, waktu terbit, umur data, dan penanda data usang di setiap tampilan | komponen `Attribution`, objek `atribusi` di setiap respons |
+| Baris atribusi di setiap tampilan: sumber, waktu terbit, umur data dengan penanda data usang, dan keterangan bukan kanal resmi PVMBG | komponen `Attribution`, objek `atribusi` di setiap respons |
+| Cek kecocokan level dan status semua gunung dengan MAGMA | `backend/scripts/cek_akurasi.py` |
 | Mode replay untuk demo dan pengembangan tanpa kredensial | `SumberReplay`, `POST /api/replay/langkah` |
 
 **Simulasi berlabel.** Bagian berikut memakai skenario Gunung Merapi rekaan dan selalu berlabel SIMULASI di layar. Posisi puncak, alur sungai, dan lokasi diambil dari OpenStreetMap, dan teks rekomendasinya teks BPPTKG 2026; perubahan rekomendasi, jam terbit, penanggung jawab, dan status konfirmasinya rekaan. Rinciannya di [web/dashboard/README.md](web/dashboard/README.md).
@@ -71,8 +73,7 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 - Seluruh dasbor bila dibangun dengan `VITE_JANGKAU_SUMBER=simulasi`.
 
 **Dalam pengerjaan** (belum bisa diklaim jadi):
-- **Parser lengkap.** Parser yang ada di `main` adalah versi sementara: hanya satu nilai radius dan pola "sektor <arah> sejauh X km". Teks lain ditandai `perlu_cek`. Parser lengkap (rentang arah, beberapa pusat, alur sungai, sempadan) sedang dikerjakan di branch terpisah dengan tanda tangan fungsi yang sama.
-- **Kit deploy HTTPS** di [docs/DEPLOY.md](docs/DEPLOY.md).
+- **Server produksi.** Kit deploy (Caddy untuk HTTPS, unit systemd, `deploy/setup.sh`) sudah ada di [docs/DEPLOY.md](docs/DEPLOY.md). Backend belum online, dan cek akurasi status di server belum dijalankan.
 
 ## Pemanfaatan API MAGMA
 
@@ -177,21 +178,24 @@ Semua pemeriksaan ini juga berjalan di CI ([.github/workflows/ci.yml](.github/wo
 - [docs/KOMPONEN.md](docs/KOMPONEN.md): daftar komponen dan lisensi (SBOM, dibuat `backend/scripts/sbom.py`).
 - [docs/AI.md](docs/AI.md): asisten AI yang dipakai dan kegunaannya.
 - [docs/CATATAN_TIM.md](docs/CATATAN_TIM.md): hasil cek API, aturan kerja tim, pembeda Jangkau.
-- [docs/DEPLOY.md](docs/DEPLOY.md): menjalankan Jangkau di server dengan HTTPS (sedang disusun).
+- [docs/DEPLOY.md](docs/DEPLOY.md): menjalankan Jangkau di VPS dengan HTTPS (Caddy, systemd, `deploy/setup.sh`) dan cek akurasi status terhadap MAGMA.
+- [backend/app/parser/LAPORAN.md](backend/app/parser/LAPORAN.md): hasil uji parser pada korpus berlabel dan batasannya.
+- [docs/LORA_DAN_PENDAKI.md](docs/LORA_DAN_PENDAKI.md): rancangan modul pendaki dan lapisan LoRa (simulasi).
 - [docs/USULAN_PVMBG.md](docs/USULAN_PVMBG.md): usulan rekomendasi terstruktur dan cara PVMBG mengadopsi Jangkau.
 - [docs/MEGA_PROMPT.md](docs/MEGA_PROMPT.md): aturan keras dan kontrak antar-modul.
 
 ## Struktur repo
 ```
 backend/app/gateway   klien MAGMA: token (login paling banyak 1x/jam), cache, jeda 3 dtk, mode replay
-backend/app/parser    parser teks rekomendasi (versi sementara; parser lengkap dalam pengerjaan)
+backend/app/parser    parser teks rekomendasi, korpus berlabel, laporan uji
 backend/app/engine    zona, irisan, diff, paket per lokasi
 backend/app/api       REST untuk dasbor, lembar, dan halaman info
 backend/app/notify    Web Push (VAPID) dan ntfy untuk penanggung jawab lokasi
-backend/scripts       akun operator, kunci VAPID, ambil fixture, SBOM, ekspor OpenAPI
+backend/scripts       akun operator, kunci VAPID, ambil fixture, laporan parser, cek akurasi, SBOM, ekspor OpenAPI
 data/                 data lokasi pra-hitung lima gunung demo, skrip build.py, SUMBER.md
 fixtures/             respons asli API MAGMA untuk replay: Lewotobi, Anak Krakatau, Dukono, Semeru, Awu
 web/dashboard         dasbor BPBD (React, Vite, TS, MapLibre), lembar /l/{token}, halaman /info/{lokasi}
+deploy/               Caddyfile, unit systemd, setup.sh, templat env server
 docs/                 dokumentasi wajib lomba
 ```
 
