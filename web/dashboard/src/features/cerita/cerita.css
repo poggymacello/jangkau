@@ -1,0 +1,156 @@
+/* Utilitas Tailwind khusus halaman ini, ikut chunk lazy supaya CSS dasbor tidak bertambah. */
+@import 'tailwindcss/theme.css' layer(theme);
+@reference '../../styles/theme.css';
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@source './';
+
+@utility tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/*
+ * Halaman cerita (/cerita). Visibilitas teks diatur loop animasi lewat variabel CSS:
+ * --v (0..1) untuk opacity, geser, dan blur; --d (-1..1) untuk arah geser.
+ */
+.cerita {
+  overscroll-behavior: none;
+}
+
+.cerita-teks {
+  opacity: var(--v, 0);
+  transform: translate3d(0, calc(var(--d, 0) * -40px), 0);
+  filter: blur(calc((1 - var(--v, 0)) * 8px));
+  visibility: hidden;
+  pointer-events: none;
+  will-change: opacity, transform, filter;
+}
+.cerita-teks a,
+.cerita-teks button {
+  pointer-events: auto;
+}
+
+.cerita-kolom {
+  position: fixed;
+  z-index: 20;
+  inset: 0 auto 0 0;
+  width: min(500px, 40vw);
+  padding: 4.5rem 1.5rem 3.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (max-width: 767px) {
+  .cerita-kolom {
+    inset: auto 0 0 0;
+    width: auto;
+    padding: 0 0.75rem 3.25rem;
+    justify-content: flex-end;
+  }
+  .cerita-kartu {
+    padding: 0.85rem 0.95rem 0.95rem;
+  }
+}
+
+.cerita-bayang {
+  background: linear-gradient(90deg, rgb(20 18 16 / 0.78) 0%, rgb(20 18 16 / 0.4) 32%, transparent 52%);
+}
+@media (max-width: 767px) {
+  .cerita-bayang {
+    background: linear-gradient(0deg, rgb(20 18 16 / 0.85) 0%, rgb(20 18 16 / 0.35) 38%, transparent 55%);
+  }
+}
+
+.cerita-kartu {
+  background: rgb(24 22 20 / 0.88);
+  border: 1px solid rgb(255 255 255 / 0.08);
+  border-radius: 1.1rem;
+  padding: 1.1rem 1.2rem 1.2rem;
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.45);
+}
+
+.cerita-tahap {
+  grid-area: 1 / 1;
+  opacity: var(--t, 0);
+  visibility: hidden;
+}
+.cerita-tahap mark,
+.cerita-kartu mark {
+  color: inherit;
+  background: rgb(240 138 28 / calc(var(--s, 1) * 0.32));
+  box-shadow: inset 0 -2px 0 rgb(240 138 28 / var(--s, 1));
+  border-radius: 3px;
+  padding: 0 1px;
+  opacity: var(--o, 1);
+}
+[data-tahap='0'] mark {
+  --s: 0;
+}
+
+/* elemen HTML yang diproyeksikan dari posisi 3D di peta */
+.cerita-proyeksi {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 15;
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform, opacity;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.8);
+}
+.cerita-frasa {
+  z-index: 25;
+  border-radius: 6px;
+  padding: 2px 8px;
+  background: #f08a1c;
+  color: #1c1205;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-shadow: none;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.45);
+}
+
+.cerita-busur {
+  fill: none;
+  stroke: #f5b266;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+}
+
+.cerita-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-shadow: none;
+}
+.cerita-terima {
+  width: 20px;
+  background: var(--received);
+  color: #0c1f13;
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 0.35);
+}
+.cerita-chip-belum {
+  z-index: 16;
+  padding: 0 8px;
+  background: var(--waiting);
+  color: #251a04;
+}
+.cerita-denyut {
+  animation: cerita-denyut 1.6s ease-out infinite;
+}
+@keyframes cerita-denyut {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--waiting) 70%, transparent);
+  }
+  80%,
+  100% {
+    box-shadow: 0 0 0 10px transparent;
+  }
+}
