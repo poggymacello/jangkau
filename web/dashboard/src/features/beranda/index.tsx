@@ -44,6 +44,9 @@ export function BerandaPage() {
 
   return (
     <main className='beranda relative flex min-h-svh flex-col items-center overflow-hidden bg-background px-6 text-center text-foreground'>
+      {/* gambar diam adegan pembuka (8 KB): tampil seketika selama tile peta dimuat, dan tetap
+          jadi latar bila WebGL tidak tersedia */}
+      <div className='beranda-poster' aria-hidden />
       <div ref={peta} className='beranda-peta' data-siap={siap} aria-hidden />
       <div className='beranda-tabir' aria-hidden />
       <div ref={kawahEl} className='beranda-kawah' data-siap={siap} aria-hidden>

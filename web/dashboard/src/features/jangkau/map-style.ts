@@ -1,4 +1,5 @@
 import type { SkySpecification, StyleSpecification } from 'maplibre-gl'
+import { MODE_API } from './api/sumber'
 
 export type Basemap = 'peta' | 'topo' | 'satelit'
 
@@ -8,8 +9,23 @@ export const BASEMAPS: { id: Basemap; label: string }[] = [
   { id: 'satelit', label: 'Satelit' },
 ]
 
+/**
+ * Tile elevasi dan citra. Di mode api keduanya lewat proksi backend (/api/ubin, cache di server):
+ * dari Indonesia, AWS (Amerika) dan EOX (Eropa) butuh 1-5 detik per tile, padahal peta 3D butuh
+ * ratusan tile. Demo simulasi (tanpa backend) tetap mengambil langsung dari sumbernya.
+ * URL dibuat absolut karena maplibre-contour mengambil tile dari web worker.
+ */
+const PROKSI = MODE_API && typeof location !== 'undefined' ? `${location.origin}/api/ubin` : null
+
 /** Elevasi global, format terrarium, tanpa API key (AWS Open Data). */
-export const DEM_URL = 'https://elevation-tiles-prod.s3.amazonaws.com/terrarium/{z}/{x}/{y}.png'
+export const DEM_URL = PROKSI
+  ? `${PROKSI}/dem/{z}/{x}/{y}.png`
+  : 'https://elevation-tiles-prod.s3.amazonaws.com/terrarium/{z}/{x}/{y}.png'
+
+/** Citra Sentinel-2 cloudless edisi 2016 (EOX), berlisensi terbuka CC BY 4.0. */
+export const CITRA_URL = PROKSI
+  ? `${PROKSI}/citra/{z}/{y}/{x}.jpg`
+  : 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg'
 export const DEM_ATTRIBUTION =
   '<a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Elevasi: Terrain Tiles</a>'
 
@@ -23,7 +39,7 @@ const SATELLITE: StyleSpecification = {
       type: 'raster',
       tiles: [
         // Edisi 2016 berlisensi terbuka CC BY 4.0 (edisi 2018 ke atas CC BY-NC-SA, tidak dipakai).
-        'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',
+        CITRA_URL,
       ],
       tileSize: 256,
       maxzoom: 14,

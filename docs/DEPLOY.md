@@ -11,6 +11,8 @@ HP / laptop ──HTTPS──> Caddy (443) ──┬── /api/*  ──> uvico
                                       └── lainnya ──> web/dashboard/dist (PWA, SPA fallback ke index.html)
 ```
 
+**Tile peta lewat server.** Tile elevasi (AWS Terrain Tiles, Amerika) dan citra satelit (EOX, Eropa) dari Indonesia butuh 1 sampai 5 detik per tile, padahal peta 3D beranda dan relief dasbor butuh ratusan tile. Karena itu dasbor mode `api` mengambilnya lewat `/api/ubin/dem/{z}/{x}/{y}.png` dan `/api/ubin/citra/{z}/{y}/{x}.jpg` (`backend/app/api/ubin.py`). Tiap tile diambil sekali dari sumbernya, disimpan di `/opt/jangkau/.cache/ubin` (sudah ada di `ReadWritePaths` unit), lalu disajikan dengan `Cache-Control: immutable`. Saat backend menyala, tile beranda dan lima gunung demo dipanaskan di latar belakang (sekitar 800 tile, kurang dari 30 MB, beberapa menit). Endpoint hanya menerima z/x/y bilangan bulat dalam rentang dan hanya meneruskan ke dua sumber tetap itu. Penyimpanan berhenti bila sisa disk di bawah 1 GB. Demo simulasi (tanpa backend) tetap mengambil langsung dari sumbernya.
+
 Berkas yang dipakai, semuanya di `deploy/`:
 
 | Berkas | Isi |

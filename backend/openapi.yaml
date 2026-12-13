@@ -602,6 +602,86 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/HTTPValidationError'
+  /api/ubin/dem/{z}/{x}/{y}.png:
+    get:
+      tags:
+      - ubin
+      summary: Ubin Dem
+      description: Tile elevasi AWS Terrain Tiles (terrarium), disajikan dari cache
+        server.
+      operationId: ubin_dem_api_ubin_dem__z___x___y__png_get
+      parameters:
+      - name: z
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Z
+      - name: x
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: X
+      - name: y
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Y
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ubin/citra/{z}/{y}/{x}.jpg:
+    get:
+      tags:
+      - ubin
+      summary: Ubin Citra
+      description: 'Tile citra Sentinel-2 cloudless 2016 (EOX, CC BY 4.0), disajikan
+        dari cache server.
+
+        Urutan z/y/x mengikuti WMTS EOX.'
+      operationId: ubin_citra_api_ubin_citra__z___y___x__jpg_get
+      parameters:
+      - name: z
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Z
+      - name: y
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Y
+      - name: x
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: X
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
   /api/health:
     get:
       summary: Health

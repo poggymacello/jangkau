@@ -1,3 +1,4 @@
+import asyncio
 import logging
 import os
 from contextlib import asynccontextmanager
@@ -15,13 +16,21 @@ async def lifespan(_app: FastAPI):
     from app import store
     store.init_db()
     jalan = os.getenv("JANGKAU_SCHEDULER", "1") != "0"
+    panas = None
     if jalan:
         from app import scheduler
+        from app.api import ubin
         scheduler.start()
+        # tile peta beranda dan gunung demo diambil sekali ke cache server, di latar belakang
+        panas = asyncio.create_task(ubin.panaskan())
     yield
     if jalan:
         from app import scheduler
+        from app.api import ubin
         scheduler.stop()
+        if panas is not None:
+            panas.cancel()
+        await ubin.tutup()
 
 
 app = FastAPI(title="Jangkau API", version="0.1.0", lifespan=lifespan)
