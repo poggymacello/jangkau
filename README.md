@@ -12,7 +12,47 @@ Setiap kali PVMBG menerbitkan laporan aktivitas (VAR), laporan erupsi (VEN), ata
 - **Demo simulasi:** <https://jangkau-prototype.vercel.app>. Skenario Merapi yang berjalan di peramban, alur operator bisa dicoba tanpa login.
 - **Repo:** <https://github.com/poggymacello/jangkau>
 
+## Untuk juri
+
+Ringkasan untuk mencoba dan memeriksa Jangkau dalam beberapa menit.
+
+**1. Buka demo live: <https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com>**
+- Server di Azure (Jakarta), mode live: status 69 gunung, VAR, VEN, dan VONA diambil dari API MAGMA lewat backend dan diperbarui otomatis.
+- Tanpa login bisa dilihat: [peta status dan zona](https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com/dasbor), [linimasa VAR/VEN/VONA](https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com/linimasa), [daftar lokasi di dalam zona](https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com/lokasi), dan [cerita singkat](https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com/cerita).
+- Contoh halaman info ber-QR untuk warga: [SD Supiturang 3, Semeru](https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com/info/SMR-osm-w195365145). Sekolah ini 11,6 km dari puncak, di luar radius lingkaran, tetapi masuk zona karena berada di alur Besuk Kobokan yang disebut teks rekomendasi.
+- Spesifikasi API backend: [backend/openapi.yaml](backend/openapi.yaml).
+
+**2. Coba alur operator (setujui zona, kirim lembar, tekan "Diterima")**
+- Alur ini butuh akun operator. Tanpa akun, alur yang sama bisa dicoba di [demo simulasi](https://jangkau-prototype.vercel.app) (skenario Merapi rekaan, berlabel SIMULASI) atau di mode replay lokal (bagian 4 di bawah).
+
+**3. Periksa kepatuhan**
+
+| Yang diperiksa | Bukti |
+|---|---|
+| Status gunung sama persis dengan MAGMA | [docs/AKURASI_2026-12-12.md](docs/AKURASI_2026-12-12.md): 69 gunung dibandingkan dengan `/api/v2/volcano/list/status-date`, 0 selisih, termasuk lewat URL publik. Skrip: `backend/scripts/cek_akurasi.py` |
+| Pemakaian API MAGMA: login maks. sekali per jam, token dipakai ulang, cache, jeda ≥ 3 detik, hanya endpoint terdokumentasi | [Pemanfaatan API MAGMA](#pemanfaatan-api-magma), `backend/app/gateway/`, `GET /api/kuota` |
+| Semua komponen open source, termasuk runtime | [docs/KOMPONEN.md](docs/KOMPONEN.md) (daftar lisensi semua dependensi) |
+| Keamanan: kredensial hanya di server, HTTPS, header keamanan, audit dependensi | [docs/KEAMANAN.md](docs/KEAMANAN.md), [docs/DEPLOY.md](docs/DEPLOY.md) |
+| Atribusi wajib dan pemisahan data asli dari simulasi | Baris atribusi di setiap tampilan; [Status setiap fitur](#status-setiap-fitur) |
+| Daftar AI yang dipakai dan kegunaannya | [docs/AI.md](docs/AI.md) |
+| Uji alur penuh | [docs/UJI_ASAP_2026-12-13.md](docs/UJI_ASAP_2026-12-13.md) |
+
+**4. Setelah akses API berakhir (Senin 14 Des 2026, 07.00 WIB)**
+
+Kredensial MAGMA dari panitia hanya berlaku selama acara. Setelah itu server tetap berjalan dan menampilkan data terakhir dengan label umur data berwarna merah ("mungkin usang"), tanpa mengarang data baru. Alur lengkap tetap bisa dicoba tanpa kredensial lewat mode replay, yang memutar ulang respons asli API MAGMA yang disimpan di `fixtures/` (Lewotobi Nov 2024, Semeru, Anak Krakatau, Awu, Dukono):
+
+```bash
+git clone https://github.com/poggymacello/jangkau.git && cd jangkau
+cp .env.example .env                        # JANGKAU_MODE=replay, tanpa kredensial
+cd backend && pip install -r requirements.txt
+python -m scripts.buat_operator juri        # tempel barisnya ke OPERATOR_AKUN di .env
+uvicorn app.main:app                        # terminal lain: cd web/dashboard && pnpm install && pnpm dev
+```
+
+Lalu buka <http://localhost:5173/dasbor>, masuk sebagai operator, dan majukan skenario dari panel replay. Rincian di [Instalasi](#instalasi).
+
 ## Daftar isi
+0. [Untuk juri](#untuk-juri)
 1. [Masalah](#masalah)
 2. [Fitur dan cara kerja](#fitur-dan-cara-kerja)
 3. [Pemanfaatan API MAGMA](#pemanfaatan-api-magma)
@@ -93,8 +133,7 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 - Pratinjau lembar `/lembar/:id`.
 - Seluruh dasbor bila dibangun dengan `VITE_JANGKAU_SUMBER=simulasi`.
 
-**Dalam pengerjaan** (belum bisa diklaim jadi):
-- **Server produksi.** Kit deploy (Caddy untuk HTTPS, unit systemd, `deploy/setup.sh`) sudah ada di [docs/DEPLOY.md](docs/DEPLOY.md). Backend belum online, dan cek akurasi status di server belum dijalankan.
+**Server produksi:** berjalan di <https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com> (Azure, Jakarta) dengan Caddy untuk HTTPS, unit systemd, dan cadangan harian, sesuai [docs/DEPLOY.md](docs/DEPLOY.md). Cek akurasi status: [docs/AKURASI_2026-12-12.md](docs/AKURASI_2026-12-12.md).
 
 ## Pemanfaatan API MAGMA
 
