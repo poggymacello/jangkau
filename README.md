@@ -31,6 +31,7 @@ Rekomendasi PVMBG terbit sebagai teks bebas. Penerjemahan teks itu menjadi dafta
 | Korban banyak yang bukan penduduk desa: pendaki, jurnalis, penambang | Marapi 3 Des 2023, 24 pendaki tewas ([mongabay](https://www.mongabay.co.id/2023/12/15/izin-pendakian-saat-marapi-status-waspada-ombudsman-nilai-ada-maladministrasi/)); Semeru 19 Nov 2025, 187 orang tertahan di Ranu Kumbolo (detikJatim, artikel d-8218673) |
 | Dampak besar bisa terjadi tanpa perubahan status | Anak Krakatau, 4 sampai 9 Sep 2026: semua VAR tetap Level III dengan radius 3 km, sementara VEN dan VONA terus terbit (`fixtures/krakatau_sep2026/`) |
 | Tidak ada bukti siapa yang sudah menerima peringatan | Semeru 2021: Bupati mengaku menerima surat, warga mengaku tidak ([bisnis.com](https://kabar24.bisnis.com/read/20211207/15/1474722)) |
+| Laporan harian untuk atasan dan rencana lapangan (evakuasi, logistik) masih disusun manual setiap hari, padahal datanya sudah ada | Wawancara tim dengan seorang staf ahli BNPB: staf menyusun laporan untuk atasan setiap hari secara manual, begitu juga rencana lapangan untuk petugas yang turun (BPBD, TNI, atau pihak lain). Pekerjaan itu perlu diotomasi, dengan petugas tetap memeriksa dan menyunting hasilnya |
 
 Pengguna utama adalah operator Pusdalops BPBD kabupaten/kota. Pengguna kedua adalah penanggung jawab lokasi: kepala desa, petugas pos pendakian, pengelola dermaga, tambang, dan objek wisata. Rinciannya di [PRD.md](PRD.md) §1 dan §2.
 
@@ -81,6 +82,7 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 | Baris atribusi di setiap tampilan: sumber, waktu terbit, umur data dengan penanda data usang, dan keterangan bukan kanal resmi PVMBG | komponen `Attribution`, objek `atribusi` di setiap respons |
 | Cek kecocokan level dan status semua gunung dengan MAGMA | `backend/scripts/cek_akurasi.py` |
 | Mode replay untuk demo dan pengembangan tanpa kredensial | `SumberReplay`, `POST /api/replay/langkah` |
+| Draf DOCX laporan harian untuk atasan dan rencana lapangan untuk petugas yang turun (BPBD, TNI, atau instansi lain), tombol "Buat laporan" di halaman Lokasi. Status, teks rekomendasi resmi, daftar lokasi, dan status penerimaan ditulis apa adanya dari data; titik kumpul, jalur, dan pembagian tim dikosongkan untuk diisi BPBD. Ringkasan opsional ditulis model bahasa Qwen3.8-27B (Apache-2.0), lalu diperiksa: kata "aman"/"KRB", level yang berbeda dari data, dan angka yang tidak ada di data membuat draf ditolak dan diganti kalimat templat | `backend/app/api/laporan.py`, `backend/app/llm.py`, `web/dashboard/src/features/jangkau/laporan/` |
 
 **Simulasi berlabel.** Bagian berikut memakai skenario Gunung Merapi rekaan dan selalu berlabel SIMULASI di layar. Posisi puncak, alur sungai, dan lokasi diambil dari OpenStreetMap, dan teks rekomendasinya teks BPPTKG 2026; perubahan rekomendasi, jam terbit, penanggung jawab, dan status konfirmasinya rekaan. Rinciannya di [web/dashboard/README.md](web/dashboard/README.md).
 - Modul pendaki: `/pendaki`, form check-in `/daftar/:trailId`, tiket `/tiket/:ticketId`.
@@ -128,11 +130,12 @@ Endpoint CAP publik (`/api/public/cap/*`) belum dipanggil kode. Usulan cara reko
 | Lapisan | Komponen |
 |---|---|
 | Backend | Python, FastAPI, Uvicorn, httpx, APScheduler, Shapely, pyproj, SQLite (pustaka standar), pywebpush, python-dotenv |
-| Dasbor dan lembar | React, Vite, TypeScript, TanStack Router, Tailwind CSS, komponen shadcn/ui, MapLibre GL JS dengan peta dasar OpenFreeMap, PMTiles untuk peta tanpa sinyal, Workbox (service worker), idb-keyval |
+| Dasbor dan lembar | React, Vite, TypeScript, TanStack Router, Tailwind CSS, komponen shadcn/ui, MapLibre GL JS dengan peta dasar OpenFreeMap, PMTiles untuk peta tanpa sinyal, Workbox (service worker), idb-keyval, docx (DOCX di peramban) |
+| Model bahasa (opsional) | Qwen3.8-27B (Apache-2.0) lewat format OpenAI Chat Completions; bisa dijalankan sendiri dengan llama.cpp, Ollama, atau vLLM |
 | Notifikasi | Web Push standar (VAPID) dan ntfy (open source, bisa dipasang sendiri) |
 | CI | GitHub Actions: ruff, pytest, pip-audit, pnpm audit, osv-scanner, gitleaks |
 
-Versi dan lisensi setiap paket ada di [docs/KOMPONEN.md](docs/KOMPONEN.md). Semua komponen yang ikut berjalan open source, termasuk runtime: peta MapLibre dengan OpenFreeMap, citra satelit Sentinel-2 cloudless 2016 (CC BY 4.0), dan font yang dibundel sendiri (OFL). Citra Esri, Google Street View, dan Google Fonts sudah dihapus. Server bisa dijalankan di VPS Linux mana pun.
+Versi dan lisensi setiap paket ada di [docs/KOMPONEN.md](docs/KOMPONEN.md). Semua pustaka dan model open source: peta MapLibre dengan OpenFreeMap, citra satelit Sentinel-2 cloudless 2016 (CC BY 4.0), font yang dibundel sendiri (OFL), dan model Qwen3.8-27B (Apache-2.0). Citra Esri, Google Street View, dan Google Fonts sudah dihapus. Layanan runtime yang dipakai demo beserta pengganti open source-nya tercatat di KOMPONEN.md. Server bisa dijalankan di VPS Linux mana pun.
 
 ## Instalasi
 

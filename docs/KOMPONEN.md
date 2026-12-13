@@ -4,7 +4,9 @@ Dibuat otomatis oleh `backend/scripts/sbom.py` pada 2026-12-13. Jangan diubah ma
 
 Semua komponen di bawah open source. Layanan luar yang dipakai saat berjalan: API MAGMA (milik PVMBG, lewat backend saja), OpenFreeMap (data OSM, ODbL) untuk peta dasar, dan layanan push peramban (protokol Web Push standar W3C/IETF; jalur alternatif open source: ntfy). Tidak ada SDK Google Maps, Mapbox GL v2+, atau SDK notifikasi proprietary.
 
-Data terbuka yang dipakai peta: OpenStreetMap lewat OpenFreeMap (ODbL), elevasi Terrain Tiles (AWS Open Data) dan Open-Meteo (CC BY 4.0), citra Sentinel-2 cloudless 2016 dari EOX (CC BY 4.0), dan font Inter serta Manrope yang dibundel sendiri lewat Fontsource (OFL-1.1). Tidak ada citra Esri, Google Street View, atau Google Fonts (dihapus 12 Des 2026 sesuai jawaban panitia: komponen akhir, termasuk runtime, wajib open source).
+Data terbuka yang dipakai peta: OpenStreetMap lewat OpenFreeMap (ODbL), elevasi Terrain Tiles (AWS Open Data) dan Open-Meteo (CC BY 4.0), citra Sentinel-2 cloudless 2016 dari EOX (CC BY 4.0), dan font Inter serta Manrope yang dibundel sendiri lewat Fontsource (OFL-1.1). Tidak ada citra Esri, Google Street View, atau Google Fonts (dihapus 12 Des 2026 untuk menekan jumlah komponen proprietary).
+
+Model bahasa (opsional, hanya untuk draf ringkasan laporan DOCX): Qwen3.8-27B dari Qwen, bobot terbuka berlisensi Apache-2.0 (https://huggingface.co/Qwen/Qwen3.8-27B). Backend memanggilnya lewat format OpenAI Chat Completions, jadi server inferensinya diganti lewat env `LLM_BASE_URL` tanpa mengubah kode. Runtime open source untuk menjalankannya sendiri: llama.cpp (MIT), Ollama (MIT), atau vLLM (Apache-2.0). Demo daring memanggil model yang sama lewat penyedia inferensi OpenScale (layanan proprietary berformat OpenAI) karena VM demo tidak punya GPU; penggantinya salah satu runtime open source di atas (Ketentuan Teknis 10.5). Tanpa model, laporan tetap dibuat dari templat.
 
 Hosting: server mana pun yang menjalankan Linux. Stack-nya open source semua: Ubuntu, Python + uvicorn, Caddy (Apache-2.0), SQLite (public domain). Penyedia VM (mis. Azure) hanya tempat menyewa mesin dan bisa diganti VPS lain atau server sendiri tanpa mengubah kode: `deploy/setup.sh` berjalan di Ubuntu biasa.
 
@@ -65,9 +67,9 @@ Ringkasan lisensi: MIT (13), BSD-3-Clause (8), Apache-2.0 (6), MIT; MIT License 
 | websockets | 17.4 | BSD-3-Clause | https://github.com/python-websockets/websockets |
 | yarl | 1.25.1 | Apache-2.0 | https://github.com/aio-libs/yarl |
 
-## Dasbor dan lembar (npm, 158 paket produksi)
+## Dasbor dan lembar (npm, 162 paket produksi)
 
-Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apache-2.0 (3), OFL-1.1 (2), MPL-2.0 (2), (MIT OR Apache-2.0) (1), BlueOak-1.0.0 (1), Unlicense (1), 0BSD (1).
+Ringkasan lisensi: MIT (130), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apache-2.0 (3), OFL-1.1 (2), MPL-2.0 (2), (MIT OR Apache-2.0) (1), BlueOak-1.0.0 (1), Unlicense (1), 0BSD (1).
 
 | Komponen | Versi | Lisensi | Sumber |
 |---|---|---|---|
@@ -148,6 +150,7 @@ Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apac
 | @tanstack/store | 0.11.3 | MIT | https://tanstack.com/store |
 | @tanstack/table-core | 8.21.3 | MIT | https://tanstack.com/table |
 | @types/geojson | 7946.0.16 | MIT | https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/geojson |
+| @types/node | 26.6.12 | MIT | https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node |
 | @types/trusted-types | 2.0.7 | MIT | https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/trusted-types |
 | acorn | 8.19.0 | MIT | https://github.com/acornjs/acorn |
 | bidi-js | 1.1.0 | MIT | https://github.com/lojjic/bidi-js#readme |
@@ -159,6 +162,7 @@ Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apac
 | cookie-es | 3.1.1 | MIT | https://github.com/unjs/cookie-es#readme |
 | detect-libc | 2.1.2 | Apache-2.0 | https://github.com/lovell/detect-libc#readme |
 | detect-node-es | 1.1.0 | MIT | https://github.com/thekashey/detect-node |
+| docx | 9.16.2 | MIT | https://docx.js.org |
 | earcut | 3.2.4 | ISC | https://github.com/mapbox/earcut#readme |
 | enhanced-resolve | 5.27.2 | MIT | https://github.com/webpack/enhanced-resolve#readme |
 | fdir | 6.5.0 | MIT | https://github.com/thecodrr/fdir#readme |
@@ -181,6 +185,7 @@ Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apac
 | minimist | 1.2.8 | MIT | https://github.com/minimistjs/minimist |
 | murmurhash-js | 1.0.0 | MIT | https://github.com/mikolalysenko/murmurhash-js#readme |
 | nanoid | 3.3.20 | MIT | https://github.com/ai/nanoid#readme |
+| nanoid | 6.0.2 | MIT | https://github.com/ai/nanoid#readme |
 | napi-windows-process-start-time | 0.1.0 | MIT | https://github.com/sapphi-red/napi-windows-process-start-time#readme |
 | pbf | 5.2.1 | BSD-3-Clause | https://github.com/mapbox/pbf |
 | picocolors | 1.1.1 | ISC | https://github.com/alexeyraspopov/picocolors#readme |
@@ -214,6 +219,7 @@ Ringkasan lisensi: MIT (126), ISC (11), BSD-3-Clause (7), BSD-2-Clause (3), Apac
 | tinyqueue | 3.0.0 | ISC | https://github.com/mourner/tinyqueue |
 | tslib | 2.9.1 | 0BSD | https://www.typescriptlang.org/ |
 | tw-animate-css | 1.4.0 | MIT | https://github.com/Wombosvideo/tw-animate-css#readme |
+| undici-types | 8.9.0 | MIT | https://undici.nodejs.org |
 | uqr | 0.1.3 | MIT | https://github.com/unjs/uqr#readme |
 | use-callback-ref | 1.3.3 | MIT | https://www.npmjs.com/package/use-callback-ref |
 | use-sidecar | 1.1.3 | MIT | https://github.com/theKashey/use-sidecar |

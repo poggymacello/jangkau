@@ -578,6 +578,30 @@ paths:
                 $ref: '#/components/schemas/HTTPValidationError'
       security:
       - HTTPBearer: []
+  /api/laporan/narasi:
+    post:
+      tags:
+      - laporan
+      summary: Narasi
+      operationId: narasi_api_laporan_narasi_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PermintaanNarasi'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
   /api/health:
     get:
       summary: Health
@@ -644,6 +668,53 @@ components:
       - p256dh
       - auth
       title: KunciLangganan
+    LokasiLaporan:
+      properties:
+        nama:
+          type: string
+          maxLength: 120
+          title: Nama
+        jenis:
+          type: string
+          maxLength: 30
+          title: Jenis
+        desa:
+          type: string
+          maxLength: 120
+          title: Desa
+          default: ''
+        jarak_km:
+          anyOf:
+          - type: number
+            maximum: 500.0
+            minimum: 0.0
+          - type: 'null'
+          title: Jarak Km
+        status:
+          type: string
+          enum:
+          - menerima
+          - menunggu
+          - tanpa_respons
+          - dieskalasi
+          - belum_dikirim
+          title: Status
+        baru_masuk:
+          type: boolean
+          title: Baru Masuk
+          default: false
+        catatan:
+          type: string
+          maxLength: 300
+          title: Catatan
+          default: ''
+      additionalProperties: false
+      type: object
+      required:
+      - nama
+      - jenis
+      - status
+      title: LokasiLaporan
     PermintaanHapus:
       properties:
         endpoint:
@@ -755,6 +826,49 @@ components:
       - nama
       - sandi
       title: PermintaanMasuk
+    PermintaanNarasi:
+      properties:
+        jenis:
+          type: string
+          enum:
+          - harian
+          - lapangan
+          title: Jenis
+        gunung:
+          type: string
+          maxLength: 80
+          title: Gunung
+        level_teks:
+          type: string
+          maxLength: 80
+          title: Level Teks
+        waktu:
+          type: string
+          maxLength: 60
+          title: Waktu
+        rekomendasi:
+          items:
+            type: string
+            maxLength: 2000
+          type: array
+          maxItems: 8
+          title: Rekomendasi
+        lokasi:
+          items:
+            $ref: '#/components/schemas/LokasiLaporan'
+          type: array
+          maxItems: 300
+          title: Lokasi
+      additionalProperties: false
+      type: object
+      required:
+      - jenis
+      - gunung
+      - level_teks
+      - waktu
+      - rekomendasi
+      - lokasi
+      title: PermintaanNarasi
     ValidationError:
       properties:
         loc:

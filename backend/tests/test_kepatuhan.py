@@ -137,7 +137,7 @@ def test_header_keamanan_api(c):
 
 def test_env_example_tanpa_rahasia():
     teks = (ROOT / ".env.example").read_text(encoding="utf-8")
-    for kunci in ("MAGMA_APP_ID", "MAGMA_SECRET_KEY", "VAPID_PRIVATE_KEY", "NTFY_TOKEN", "OPERATOR_AKUN"):
+    for kunci in ("MAGMA_APP_ID", "MAGMA_SECRET_KEY", "VAPID_PRIVATE_KEY", "NTFY_TOKEN", "OPERATOR_AKUN", "LLM_API_KEY"):
         m = re.search(rf"^{kunci}=(.*)$", teks, re.MULTILINE)
         assert m is not None, f"{kunci} tidak ada di .env.example"
         assert m.group(1).strip() == "", f"{kunci} di .env.example harus kosong"
