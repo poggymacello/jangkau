@@ -106,7 +106,7 @@ Hanya endpoint di tabel ini yang benar-benar dipanggil. Daftar prefiks yang diiz
 
 | Endpoint | Untuk apa | Seberapa sering / TTL cache | Modul pemanggil |
 |---|---|---|---|
-| `POST /api/login/stakeholder` | Meminta token Bearer | Hanya bila belum ada token, token tersisa kurang dari 5 menit, atau API menjawab 401. Token disimpan di `.cache/token.json` dan dipakai ulang sampai 00:00 UTC setelah `expired_at` | `client.py`, `_login()` |
+| `POST /api/login/stakeholder` | Meminta token Bearer | Hanya bila belum ada token, token tersisa kurang dari 5 menit, atau API menjawab 401. Token disimpan di `.cache/token.json` dan dipakai ulang sampai 00:00 UTC setelah `expired_at`. Jam login terakhir ikut disimpan: login berikutnya, termasuk setelah login gagal atau restart, paling cepat satu jam kemudian | `client.py`, `_login()` |
 | `GET /api/v2/volcano/list` | Daftar gunung: kode, nama, koordinat puncak (pusat zona), zona waktu | Setiap siklus poller, cache 3600 dtk | `sumber.py`, `SumberLive.daftar_gunung()`, dipanggil `scheduler.run_once()` |
 | `GET /api/v2/volcano/list/status-date` | Level dan tanggal berlaku semua gunung | Setiap siklus poller, cache 600 dtk. Bila gagal, daftar lama di store dipertahankan dengan jam ambilnya | `SumberLive.daftar_gunung()` |
 | `GET /api/v2/volcano/ven?page=1` | VEN terbaru: pemicu setiap letusan, berisi teks rekomendasi | Setiap siklus poller, cache 170 dtk | `SumberLive.kejadian_baru()` |

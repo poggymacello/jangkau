@@ -2,7 +2,10 @@
 
 Aturan lomba yang ditegakkan di sini:
 - Login maks 1x/jam per app_id -> token disimpan di .cache/token.json dan dipakai ulang
-  sampai kedaluwarsa; login hanya jika belum ada token atau API membalas 401.
+  sampai kedaluwarsa; login hanya jika belum ada token atau API membalas 401. Jam login
+  terakhir ikut disimpan (juga untuk login yang gagal), jadi kredensial yang ditolak atau
+  sudah berakhir tidak memicu login berulang, juga setelah restart. 429 saat login menahan
+  semua permintaan sampai Retry-After lewat.
 - Wajib cache, tidak boleh polling < 3 detik -> cache TTL per path + jeda minimum antar-panggilan.
 - Batas per hari per app_id -> setiap permintaan jaringan dihitung (.cache/kuota.json, reset 00:00 UTC).
   Di atas config.MAGMA_BATAS_LUNAK sumber berhemat (lihat hemat()); di config.MAGMA_BATAS_KERAS
@@ -39,6 +42,7 @@ TOKEN_FILE = config.CACHE_DIR / "token.json"
 KUOTA_FILE = config.CACHE_DIR / "kuota.json"
 RETRY_AFTER_BAWAAN = 60.0     # bila 429 datang tanpa Retry-After yang terbaca
 RETRY_AFTER_MAKS = 86400.0
+LOGIN_JEDA_DETIK = 3600.0     # aturan lomba: login maks 1x/jam per kredensial, termasuk yang gagal
 
 
 class MagmaError(RuntimeError):
@@ -81,6 +85,7 @@ class MagmaClient:
         self._last_call = 0.0
         self._token: str | None = None
         self._token_exp: float = 0.0
+        self._login_terakhir: float = 0.0
         self._kuota: dict = {"hari": _hari_utc(time.time()), "total": 0, "per_endpoint": {}}
         self._tahan_sampai = 0.0
         self._load_token()
@@ -91,19 +96,31 @@ class MagmaClient:
         if TOKEN_FILE.exists():
             data = json.loads(TOKEN_FILE.read_text(encoding="utf-8"))
             self._token, self._token_exp = data.get("token"), float(data.get("exp", 0))
+            self._login_terakhir = float(data.get("login_terakhir") or 0)
 
     def _save_token(self) -> None:
         config.CACHE_DIR.mkdir(exist_ok=True)
-        TOKEN_FILE.write_text(json.dumps({"token": self._token, "exp": self._token_exp}), encoding="utf-8")
+        TOKEN_FILE.write_text(json.dumps({"token": self._token, "exp": self._token_exp,
+                                          "login_terakhir": self._login_terakhir}), encoding="utf-8")
 
     def _login(self) -> None:
         if not (config.MAGMA_APP_ID and config.MAGMA_SECRET_KEY):
             raise MagmaError("MAGMA_APP_ID / MAGMA_SECRET_KEY belum diisi di .env")
+        berikutnya = self._login_terakhir + LOGIN_JEDA_DETIK
+        if time.time() < berikutnya:
+            raise MagmaDitahan(f"login MAGMA berikutnya paling cepat {_iso(berikutnya)} (maks 1x/jam)")
+        # Dicatat sebelum dikirim: login yang gagal juga dihitung, dan tetap berlaku setelah restart.
+        self._login_terakhir = time.time()
+        self._save_token()
         self._catat("/api/login/stakeholder")
         r = self._http.post("/api/login/stakeholder",
                             params={"app_id": config.MAGMA_APP_ID, "secret_key": config.MAGMA_SECRET_KEY})
         if r.status_code == 429:
-            raise MagmaError(f"Batas login tercapai, tunggu {r.headers.get('Retry-After')} detik")
+            detik = baca_retry_after(r.headers.get("Retry-After"), time.time())
+            self._tahan_sampai = time.time() + detik
+            self._save_kuota()
+            log.warning("MAGMA 429 saat login: semua permintaan ditahan %.0f dtk", detik)
+            raise MagmaDitahan(f"login: HTTP 429, ditahan {detik:.0f} dtk")
         if r.status_code != 200:
             raise MagmaError(f"Login gagal: HTTP {r.status_code}")
         body = r.json()
