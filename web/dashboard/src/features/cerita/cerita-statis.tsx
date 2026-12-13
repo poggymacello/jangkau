@@ -42,7 +42,7 @@ export function CeritaStatis({ c }: { c: Cerita }) {
     <div className='dark min-h-svh bg-[#141210] text-foreground'>
       <header className='flex items-center justify-between px-4 py-3 md:px-6'>
         <span className='text-sm font-extrabold tracking-tight'>Jangkau</span>
-        <Link to='/' className='rounded-full px-3 py-1.5 text-xs font-semibold text-white/80 hover:bg-white/10'>
+        <Link to='/dasbor' className='rounded-full px-3 py-1.5 text-xs font-semibold text-white/80 hover:bg-white/10'>
           Buka dasbor
         </Link>
       </header>
@@ -91,7 +91,7 @@ export function CeritaStatis({ c }: { c: Cerita }) {
             Dari satu kalimat, sampai ke setiap desa.
           </h2>
           <Link
-            to='/'
+            to='/dasbor'
             className='mt-8 inline-flex h-12 items-center rounded-full bg-white px-7 text-base font-bold text-[#141210] hover:bg-white/90'
           >
             Buka dasbor

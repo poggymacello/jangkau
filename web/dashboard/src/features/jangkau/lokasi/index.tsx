@@ -226,7 +226,7 @@ function useColumns(): ColumnDef<Site>[] {
                 aria-label={`Lihat ${s.name} di peta`}
                 onClick={() => {
                   focusSite(s.id)
-                  navigate({ to: '/' })
+                  navigate({ to: '/dasbor' })
                 }}
               >
                 <MapPin />

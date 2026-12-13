@@ -9,10 +9,11 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppRouteRouteImport } from './routes/_app/route'
 import { Route as CeritaRouteImport } from './routes/cerita'
-import { Route as AppIndexRouteImport } from './routes/_app/index'
 import { Route as App3dRouteImport } from './routes/_app/3d'
+import { Route as AppDasborRouteImport } from './routes/_app/dasbor'
 import { Route as AppLinimasaRouteImport } from './routes/_app/linimasa'
 import { Route as AppLokasiRouteImport } from './routes/_app/lokasi'
 import { Route as AppPendakiRouteImport } from './routes/_app/pendaki'
@@ -23,6 +24,11 @@ import { Route as LTokenRouteImport } from './routes/l/$token'
 import { Route as LembarSiteIdRouteImport } from './routes/lembar/$siteId'
 import { Route as TiketTicketIdRouteImport } from './routes/tiket/$ticketId'
 
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AppRouteRoute = AppRouteRouteImport.update({
   id: '/_app',
   getParentRoute: () => rootRouteImport,
@@ -32,14 +38,14 @@ const CeritaRoute = CeritaRouteImport.update({
   path: '/cerita',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AppIndexRoute = AppIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => AppRouteRoute,
-} as any)
 const App3dRoute = App3dRouteImport.update({
   id: '/3d',
   path: '/3d',
+  getParentRoute: () => AppRouteRoute,
+} as any)
+const AppDasborRoute = AppDasborRouteImport.update({
+  id: '/dasbor',
+  path: '/dasbor',
   getParentRoute: () => AppRouteRoute,
 } as any)
 const AppLinimasaRoute = AppLinimasaRouteImport.update({
@@ -89,9 +95,10 @@ const TiketTicketIdRoute = TiketTicketIdRouteImport.update({
 } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof AppIndexRoute
+  '/': typeof IndexRoute
   '/cerita': typeof CeritaRoute
   '/3d': typeof App3dRoute
+  '/dasbor': typeof AppDasborRoute
   '/linimasa': typeof AppLinimasaRoute
   '/lokasi': typeof AppLokasiRoute
   '/pendaki': typeof AppPendakiRoute
@@ -103,8 +110,10 @@ export interface FileRoutesByFullPath {
   '/tiket/$ticketId': typeof TiketTicketIdRoute
 }
 export interface FileRoutesByTo {
+  '/': typeof IndexRoute
   '/cerita': typeof CeritaRoute
   '/3d': typeof App3dRoute
+  '/dasbor': typeof AppDasborRoute
   '/linimasa': typeof AppLinimasaRoute
   '/lokasi': typeof AppLokasiRoute
   '/pendaki': typeof AppPendakiRoute
@@ -114,13 +123,14 @@ export interface FileRoutesByTo {
   '/l/$token': typeof LTokenRoute
   '/lembar/$siteId': typeof LembarSiteIdRoute
   '/tiket/$ticketId': typeof TiketTicketIdRoute
-  '/': typeof AppIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
+  '/': typeof IndexRoute
   '/_app': typeof AppRouteRouteWithChildren
   '/cerita': typeof CeritaRoute
   '/_app/3d': typeof App3dRoute
+  '/_app/dasbor': typeof AppDasborRoute
   '/_app/linimasa': typeof AppLinimasaRoute
   '/_app/lokasi': typeof AppLokasiRoute
   '/_app/pendaki': typeof AppPendakiRoute
@@ -130,7 +140,6 @@ export interface FileRoutesById {
   '/l/$token': typeof LTokenRoute
   '/lembar/$siteId': typeof LembarSiteIdRoute
   '/tiket/$ticketId': typeof TiketTicketIdRoute
-  '/_app/': typeof AppIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -138,6 +147,7 @@ export interface FileRouteTypes {
     | '/'
     | '/cerita'
     | '/3d'
+    | '/dasbor'
     | '/linimasa'
     | '/lokasi'
     | '/pendaki'
@@ -149,8 +159,10 @@ export interface FileRouteTypes {
     | '/tiket/$ticketId'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/'
     | '/cerita'
     | '/3d'
+    | '/dasbor'
     | '/linimasa'
     | '/lokasi'
     | '/pendaki'
@@ -160,12 +172,13 @@ export interface FileRouteTypes {
     | '/l/$token'
     | '/lembar/$siteId'
     | '/tiket/$ticketId'
-    | '/'
   id:
     | '__root__'
+    | '/'
     | '/_app'
     | '/cerita'
     | '/_app/3d'
+    | '/_app/dasbor'
     | '/_app/linimasa'
     | '/_app/lokasi'
     | '/_app/pendaki'
@@ -175,10 +188,10 @@ export interface FileRouteTypes {
     | '/l/$token'
     | '/lembar/$siteId'
     | '/tiket/$ticketId'
-    | '/_app/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  IndexRoute: typeof IndexRoute
   AppRouteRoute: typeof AppRouteRouteWithChildren
   CeritaRoute: typeof CeritaRoute
   DaftarTrailIdRoute: typeof DaftarTrailIdRoute
@@ -190,6 +203,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/_app': {
       id: '/_app'
       path: ''
@@ -204,18 +224,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CeritaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_app/': {
-      id: '/_app/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof AppIndexRouteImport
-      parentRoute: typeof AppRouteRoute
-    }
     '/_app/3d': {
       id: '/_app/3d'
       path: '/3d'
       fullPath: '/3d'
       preLoaderRoute: typeof App3dRouteImport
+      parentRoute: typeof AppRouteRoute
+    }
+    '/_app/dasbor': {
+      id: '/_app/dasbor'
+      path: '/dasbor'
+      fullPath: '/dasbor'
+      preLoaderRoute: typeof AppDasborRouteImport
       parentRoute: typeof AppRouteRoute
     }
     '/_app/linimasa': {
@@ -286,20 +306,20 @@ declare module '@tanstack/react-router' {
 
 interface AppRouteRouteChildren {
   App3dRoute: typeof App3dRoute
+  AppDasborRoute: typeof AppDasborRoute
   AppLinimasaRoute: typeof AppLinimasaRoute
   AppLokasiRoute: typeof AppLokasiRoute
   AppPendakiRoute: typeof AppPendakiRoute
   AppPerangkatRoute: typeof AppPerangkatRoute
-  AppIndexRoute: typeof AppIndexRoute
 }
 
 const AppRouteRouteChildren: AppRouteRouteChildren = {
   App3dRoute: App3dRoute,
+  AppDasborRoute: AppDasborRoute,
   AppLinimasaRoute: AppLinimasaRoute,
   AppLokasiRoute: AppLokasiRoute,
   AppPendakiRoute: AppPendakiRoute,
   AppPerangkatRoute: AppPerangkatRoute,
-  AppIndexRoute: AppIndexRoute,
 }
 
 const AppRouteRouteWithChildren = AppRouteRoute._addFileChildren(
@@ -307,6 +327,7 @@ const AppRouteRouteWithChildren = AppRouteRoute._addFileChildren(
 )
 
 const rootRouteChildren: RootRouteChildren = {
+  IndexRoute: IndexRoute,
   AppRouteRoute: AppRouteRouteWithChildren,
   CeritaRoute: CeritaRoute,
   DaftarTrailIdRoute: DaftarTrailIdRoute,

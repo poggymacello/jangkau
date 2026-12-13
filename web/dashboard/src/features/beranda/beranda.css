@@ -1,0 +1,156 @@
+/* Halaman depan (/). Peta 3D di dasar, tabir gelap untuk keterbacaan, bara di atasnya, teks paling atas. */
+.beranda-peta {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 2.6s ease;
+}
+.beranda-peta[data-siap='true'] {
+  opacity: 1;
+}
+
+.beranda-tabir {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    /* gelap lembut di belakang teks */
+    radial-gradient(
+      ellipse 60% 38% at 50% 30%,
+      rgb(8 4 3 / 0.62),
+      transparent 72%
+    ),
+    /* panas dari bawah */
+    radial-gradient(
+        ellipse 90% 45% at 50% 108%,
+        rgb(255 84 20 / 0.2),
+        transparent 70%
+      ),
+    /* atas dan bawah meredup */
+    linear-gradient(
+        to bottom,
+        rgb(6 3 2 / 0.75),
+        transparent 34%,
+        transparent 78%,
+        rgb(6 3 2 / 0.7)
+      ),
+    /* vinyet */
+    radial-gradient(
+        ellipse 120% 95% at 50% 55%,
+        transparent 52%,
+        rgb(4 2 1 / 0.92)
+      );
+}
+
+.beranda-bara {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.beranda-judul {
+  background: linear-gradient(180deg, #fff9f0 25%, #ffd2a0 78%, #ff9a52);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 42px rgb(255 108 32 / 0.28));
+}
+
+/* pijar dan label yang mengikuti kawah di layar */
+.beranda-kawah {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  will-change: transform;
+  opacity: 0;
+  transition: opacity 2.6s ease;
+}
+.beranda-kawah[data-siap='true'] {
+  opacity: 1;
+}
+/* cahaya lava memantul ke kolom asap di atas kawah */
+.beranda-pijar {
+  position: absolute;
+  left: -40vmin;
+  top: -62vmin;
+  width: 80vmin;
+  height: 100vmin;
+  background: radial-gradient(
+    ellipse 46% 52% at 50% 62%,
+    rgb(255 104 28 / 0.3),
+    rgb(255 64 12 / 0.1) 42%,
+    transparent 70%
+  );
+  mix-blend-mode: screen;
+  animation: beranda-pijar 3.7s ease-in-out infinite alternate;
+}
+@keyframes beranda-pijar {
+  from {
+    opacity: 0.75;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.beranda-label {
+  position: absolute;
+  left: 14px;
+  bottom: 18px;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgb(255 222 192 / 0.6);
+  text-shadow: 0 1px 8px rgb(0 0 0 / 0.8);
+  opacity: 0;
+  transition: opacity 1.5s ease 3s;
+}
+.beranda-kawah[data-siap='true'] .beranda-label {
+  opacity: 1;
+}
+
+.beranda-sumber {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.75rem;
+  z-index: 10;
+  max-width: calc(100vw - 2rem);
+  font-size: 10px;
+  color: rgb(255 236 220 / 0.32);
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+.beranda-sumber[data-siap='true'] {
+  opacity: 1;
+}
+
+.beranda-muncul {
+  animation: beranda-muncul 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--t, 0ms);
+}
+@keyframes beranda-muncul {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    filter: blur(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .beranda-muncul {
+    animation: none;
+  }
+  .beranda-peta,
+  .beranda-kawah,
+  .beranda-label,
+  .beranda-sumber {
+    transition: none;
+  }
+  .beranda-pijar {
+    animation: none;
+  }
+}

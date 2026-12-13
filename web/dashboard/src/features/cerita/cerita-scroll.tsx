@@ -413,7 +413,7 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
       </div>
       <header className='fixed inset-x-0 top-0 z-30 flex items-center justify-between px-4 py-3 md:px-6'>
         <span className='text-sm font-extrabold tracking-tight'>Jangkau</span>
-        <Link to='/' className='rounded-full px-3 py-1.5 text-xs font-semibold text-white/80 hover:bg-white/10 hover:text-white'>
+        <Link to='/dasbor' className='rounded-full px-3 py-1.5 text-xs font-semibold text-white/80 hover:bg-white/10 hover:text-white'>
           Buka dasbor
         </Link>
       </header>
@@ -516,7 +516,7 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
           Dari satu kalimat, sampai ke setiap desa.
         </h2>
         <Link
-          to='/'
+          to='/dasbor'
           className='pointer-events-auto mt-10 inline-flex h-12 items-center rounded-full bg-white px-7 text-base font-bold text-[#141210] shadow-lg hover:bg-white/90'
         >
           Buka dasbor
