@@ -224,14 +224,19 @@ function pusat(bearing: number, d: number): [number, number] {
 }
 
 const TINGGI_PANDANG = 2000 // m, di bawah puncak yang dibesarkan 1,7x (sekitar 2.700 m)
+/** Kawah dijaga di 66% tinggi layar, di bawah blok teks, apa pun ukuran layarnya. */
+const SASARAN_Y = 0.66
+const PENGUAT = 0.003 // km per px selisih, kecil supaya mendekat halus tanpa berayun
+
+const majuKe = (t: number) => keluar(Math.min(1, t / 9))
 
 /** Kamera pada detik t sejak peta tampil. Awal: turun dari atas, lalu mengorbit pelan. */
-function kamera(t: number, lebar: number) {
+function kamera(t: number, lebar: number, d: number) {
   const hp = lebar < 640
-  const k = keluar(Math.min(1, t / 9))
+  const k = majuKe(t)
   const bearing = -70 + t * 2.2 + 35 * (1 - k)
   return {
-    center: pusat(bearing, (hp ? 5.2 : 4.4) * k),
+    center: pusat(bearing, d * k),
     elevation: TINGGI_PANDANG * k,
     zoom: (hp ? 11.6 : 12.1) - 1.3 * (1 - k) + 0.1 * Math.sin(t * 0.07),
     pitch: 28 + (72 - 28) * k + 2.5 * Math.sin(t * 0.11),
@@ -240,7 +245,6 @@ function kamera(t: number, lebar: number) {
 }
 
 const KAMERA_DIAM = {
-  center: pusat(18, 4.4),
   elevation: TINGGI_PANDANG,
   zoom: 12,
   pitch: 72,
@@ -260,7 +264,10 @@ export async function mulaiLatar(
 ): Promise<() => void> {
   const lib = await import('maplibre-gl')
   if (!lib.getWorkerUrl()) lib.setWorkerUrl(maplibreWorkerUrl)
-  const awal = o.reduce ? KAMERA_DIAM : kamera(0, el.clientWidth)
+  let d = 4.4 // km titik pandang di depan puncak, disetel terus supaya kawah di SASARAN_Y
+  const awal = o.reduce
+    ? { ...KAMERA_DIAM, center: pusat(KAMERA_DIAM.bearing, d) }
+    : kamera(0, el.clientWidth, d)
   const map = new lib.Map({
     container: el,
     style: GAYA,
@@ -281,12 +288,27 @@ export async function mulaiLatar(
   const kawahKeLayar = () => {
     const p = map.project(PUNCAK)
     o.onKawah(p.x, p.y)
+    return p.y
+  }
+  const setel = (y: number, bobot: number) => {
+    d = Math.min(
+      14,
+      Math.max(0, d + (el.clientHeight * SASARAN_Y - y) * PENGUAT * bobot)
+    )
+  }
+  /** kamera diam: cari d sekali (dan saat ukuran berubah) */
+  const setelDiam = () => {
+    for (let i = 0; i < 60; i++) {
+      map.jumpTo({ ...KAMERA_DIAM, center: pusat(KAMERA_DIAM.bearing, d) })
+      setel(map.project(PUNCAK).y, 1)
+    }
+    kawahKeLayar()
   }
 
   const bingkai = (now: number) => {
     if (mati) return
     const t = (now - t0) / 1000
-    map.jumpTo(kamera(t, el.clientWidth))
+    map.jumpTo(kamera(t, el.clientWidth, d))
 
     // gelombang jangkauan, mulai setelah kamera hampir selesai turun
     const tg = t - 5
@@ -334,7 +356,10 @@ export async function mulaiLatar(
       64 + 10 * Math.sin(t * 1.7)
     )
 
-    kawahKeLayar()
+    // selama kamera masih turun, d baru berpengaruh sebagian (d * k), jadi penyetelan ikut ditahan
+    const k = majuKe(t)
+    const y = kawahKeLayar()
+    if (k > 0.5) setel(y, k)
     raf = requestAnimationFrame(bingkai)
   }
 
@@ -353,8 +378,8 @@ export async function mulaiLatar(
       o.onSiap()
       if (o.reduce) {
         map.setPaintProperty('desa', 'circle-opacity', 0.6)
-        kawahKeLayar()
-        map.on('resize', kawahKeLayar)
+        setelDiam()
+        map.on('resize', setelDiam)
         return
       }
       t0 = performance.now()
