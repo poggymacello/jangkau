@@ -155,7 +155,8 @@ def _koridor_sungai(s: SungaiParser, alur: AlurSungai, g: Gunung
         lingkar = _lingkaran(s.jarak_km)
         geom = lokal.intersection(lingkar).buffer(LEBAR_KORIDOR_BAWAAN_M).intersection(lingkar)
         catatan.append(f"lebar koridor {s.nama} dalam {_angka(s.jarak_km)} km tidak disebut "
-                       f"teks, dipakai {_angka(LEBAR_KORIDOR_BAWAAN_M)} m dari alur")
+                       f"teks, dipakai {_angka(LEBAR_KORIDOR_BAWAAN_M)} m dari alur "
+                       "(bawaan Jangkau, bukan angka PVMBG)")
     else:
         return None, []
     if s.jarak_km and ujung_km < s.jarak_km:

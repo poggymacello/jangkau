@@ -306,7 +306,7 @@ Jangan menjalankan `setup.sh` untuk rollback: skrip itu selalu menarik ujung bra
 
 Bila dasbor harus tetap di Vercel, backend tetap dipasang di VPS dengan bagian 1 sampai 9 (domain backend mis. `api-jangkau.domaintim.id`; `JANGKAU_DIST` boleh dilewati). Lalu:
 
-1. Di `web/dashboard/vercel.json`, ganti `https://ganti-domain-backend.example` pada rewrite `/api/:path*` dengan `https://api-jangkau.domaintim.id`. Rewrite ini sudah berada sebelum fallback SPA, jadi `/api/...` tidak jatuh ke `index.html`. Commit lewat PR; Vercel men-deploy ulang.
+1. Di `web/dashboard/vercel.json`, isi tujuan rewrite `/api/:path*` dengan domain backend, mis. `https://api-jangkau.domaintim.id`. Repo ini sudah menunjuk ke server Azure tim (`https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com`). Rewrite ini sudah berada sebelum fallback SPA, jadi `/api/...` tidak jatuh ke `index.html`. Commit lewat PR; Vercel men-deploy ulang.
 2. Di `/etc/jangkau/jangkau.env`: `PUBLIC_BASE_URL` diisi alamat Vercel (dipakai untuk tautan di pesan ntfy). `CORS_ORIGINS` tetap kosong, karena peramban memanggil `/api` di origin Vercel sendiri dan Vercel yang meneruskannya ke VPS.
 
 Web Push tetap jalan dengan cara ini. Service worker dan halaman berada di origin Vercel, jadi langganan push dibuat dan disimpan dari origin itu. Backend mengirim pesan langsung ke layanan push peramban (Google, Mozilla, Apple) memakai kunci VAPID, dan pengiriman itu tidak bergantung pada origin dasbor. Klik notifikasi membuka `/l/{token}` di origin Vercel, yang dilayani SPA yang sama.

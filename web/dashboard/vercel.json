@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://ganti-domain-backend.example/api/:path*"
+      "destination": "https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com/api/:path*"
     },
     { "source": "/(.*)", "destination": "/index.html" }
   ],

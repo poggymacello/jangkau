@@ -8,7 +8,9 @@ Aplikasi untuk BPBD agar informasi resmi MAGMA Indonesia sampai ke orang yang ha
 
 Setiap kali PVMBG menerbitkan laporan aktivitas (VAR), laporan erupsi (VEN), atau VONA, Jangkau mengambilnya lewat API MAGMA, menampilkan teks rekomendasinya apa adanya, menggambar zona yang disebut teks itu bila bisa dipetakan, lalu menyiapkan lembar satu halaman untuk setiap lokasi di dalam zona. Penanggung jawab lokasi membuka lembar itu dan menekan "Diterima". Operator BPBD melihat lokasi mana yang sudah menerima dan mana yang belum.
 
-Repo: <https://github.com/poggymacello/jangkau> (privat sampai pengumpulan).
+- **Demo live:** <https://jangkau-tangkuban.indonesiacentral.cloudapp.azure.com>. Server di Azure (Jakarta) dengan mode live: data diambil dari API MAGMA dan diperbarui otomatis. Peta, zona, dan lokasi bisa dilihat tanpa login; menyetujui zona dan mengirim lembar butuh akun operator.
+- **Demo simulasi:** <https://jangkau-prototype.vercel.app>. Skenario Merapi yang berjalan di peramban, alur operator bisa dicoba tanpa login.
+- **Repo:** <https://github.com/poggymacello/jangkau>
 
 ## Daftar isi
 1. [Masalah](#masalah)
@@ -251,3 +253,5 @@ docs/                 dokumentasi wajib lomba
 Sesuai Peraturan MAGMA API Hackathon 2026 (Bagian 9), hak ekonomi atas hasil karya ini
 dialihkan kepada PVMBG – Badan Geologi – Kementerian ESDM. Hak moral tetap pada tim pengembang.
 Komponen pihak ketiga tetap tunduk pada lisensinya masing-masing (lihat daftar komponen).
+
+Kode sumber dirilis dengan lisensi [Apache-2.0](LICENSE) agar BPBD atau instansi lain bisa memakai, mengubah, dan menjalankannya di server sendiri. Lisensi ini tidak mengubah pengalihan hak ekonomi di atas.
