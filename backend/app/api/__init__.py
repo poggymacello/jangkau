@@ -1,7 +1,7 @@
 """Router REST Jangkau (prefix /api)."""
 from fastapi import APIRouter
 
-from app.api import gunung, kutipan, lembar, notifikasi, operator, replay, zona
+from app.api import gunung, kutipan, laporan, lembar, notifikasi, operator, replay, zona
 
 router = APIRouter(prefix="/api")
 router.include_router(gunung.router)
@@ -11,3 +11,4 @@ router.include_router(kutipan.router)
 router.include_router(notifikasi.router)
 router.include_router(operator.router)
 router.include_router(replay.router)
+router.include_router(laporan.router)

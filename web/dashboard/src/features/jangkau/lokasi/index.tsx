@@ -39,6 +39,7 @@ import { PageHeader } from '../page-header'
 import { countSites, useJangkau } from '../store'
 import { useApi } from '../api/store'
 import { MODE_API } from '../api/sumber'
+import { TombolLaporan } from '../laporan/tombol'
 
 const statusOptions = (Object.keys(STATUS) as Site['status'][]).map((s) => ({
   value: s,
@@ -349,9 +350,12 @@ export function LokasiPage() {
               </div>
             ))}
           </div>
-          <Button variant='outline' onClick={exportCsv}>
-            <Download /> Ekspor CSV
-          </Button>
+          <div className='flex flex-wrap gap-2'>
+            <TombolLaporan />
+            <Button variant='outline' onClick={exportCsv}>
+              <Download /> Ekspor CSV
+            </Button>
+          </div>
         </div>
 
         <DataTableToolbar
