@@ -118,7 +118,7 @@ export function AppSidebar() {
         <SidebarMenu>
           <SidebarMenuItem>
             <SidebarMenuButton size='lg' asChild tooltip='Jangkau'>
-              <Link to='/'>
+              <Link to='/dasbor'>
                 <Logo className='size-8 shrink-0' />
                 <span className='grid leading-tight group-data-[collapsible=icon]:hidden'>
                   <span className='text-sm font-extrabold tracking-tight'>Jangkau</span>

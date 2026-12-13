@@ -6,7 +6,7 @@ export const sidebarData: SidebarData = {
     {
       title: 'Pantau',
       items: [
-        { title: 'Peta', url: '/', icon: Map },
+        { title: 'Peta', url: '/dasbor', icon: Map },
         { title: 'Medan 3D', url: '/3d', icon: Rotate3d },
         { title: 'Lokasi', url: '/lokasi', icon: List },
         { title: 'Pendaki', url: '/pendaki', icon: Mountain },

@@ -1,0 +1,61 @@
+/* Halaman depan (/). Cincin zona melebar pelan dari tengah; teks muncul sekali saat dibuka. */
+.beranda-cincin {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  /* cincin baru tampak di luar blok teks, jadi tidak pernah melintasi huruf */
+  mask-image: radial-gradient(
+    ellipse 46% 34% at 50% 50%,
+    transparent 72%,
+    #000 100%
+  );
+}
+.beranda-cincin circle {
+  fill: none;
+  stroke: #f08a1c;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transform-box: view-box;
+  transform-origin: 0 0;
+  opacity: 0;
+  animation: beranda-cincin 15s cubic-bezier(0.25, 0.6, 0.3, 1) infinite;
+  animation-delay: calc(var(--i) * -3s);
+}
+@keyframes beranda-cincin {
+  0% {
+    transform: scale(0.06);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.32;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+.beranda-muncul {
+  animation: beranda-muncul 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--t, 0ms);
+}
+@keyframes beranda-muncul {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    filter: blur(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .beranda-muncul {
+    animation: none;
+  }
+  .beranda-cincin circle {
+    animation: none;
+    opacity: 0.12;
+    transform: scale(calc(0.2 + var(--i) * 0.18));
+  }
+}

@@ -25,7 +25,7 @@ export default defineConfig({
         short_name: 'Jangkau',
         description: 'Prototipe Jangkau: lokasi terdampak dari rekomendasi MAGMA Indonesia, PVMBG. Data rekaan.',
         lang: 'id',
-        start_url: '/',
+        start_url: '/dasbor',
         scope: '/',
         display: 'standalone',
         background_color: '#fbfaf8',
