@@ -104,6 +104,31 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 
 <sub>Tangkapan layar dari skenario simulasi Merapi (data penerimaan rekaan). Sumber data: MAGMA Indonesia, PVMBG. Bukan kanal peringatan resmi PVMBG.</sub>
 
+Tangkapan layar berikut memakai data asli: server live di Azure (13 Des 2026) dan mode replay Lewotobi Laki-laki November 2024.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/img/semeru-live.jpg" alt="Dasbor live Semeru: zona radius dan koridor alur Besuk Kobokan dari teks rekomendasi PVMBG"></td>
+    <td width="50%"><img src="docs/img/dasbor-3d.jpg" alt="Dasbor live Semeru dalam mode 3D: zona dan koridor sungai di atas medan"></td>
+  </tr>
+  <tr>
+    <td><b>Semeru, data live</b>: radius dan koridor alur Besuk Kobokan digambar dari teks rekomendasi, dengan teks aslinya di panel kiri. Bagian yang ragu ditandai "Perlu dicek operator".</td>
+    <td><b>Mode 3D di dasbor</b>: zona dan koridor sungai yang sama di atas medan, dari tombol 3D di peta.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/img/laporan-docx.jpg" alt="Halaman pertama draf DOCX Laporan Harian dan Rencana Lapangan untuk Lewotobi Laki-laki"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Laporan Harian dan Rencana Lapangan</b> (draf DOCX, mode replay Lewotobi): status dan teks rekomendasi dikutip apa adanya, rekap penyampaian dari data lembar, ringkasan dari model bahasa yang sudah diperiksa, dan kolom kuning untuk diisi BPBD.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/img/merapi-3d-simulasi.jpg" alt="Medan 3D Merapi berlabel simulasi: zona, alur sungai, dan posisi rombongan pendaki"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Medan 3D Merapi dengan posisi pendaki</b> (SIMULASI, bukan data MAGMA): zona, alur sungai, jalur pendakian, dan posisi rombongan dari modul pendaki dan LoRa.</td>
+  </tr>
+</table>
+
 ### Status setiap fitur
 
 **Memakai data asli MAGMA** (langsung dari API di mode live, atau dari respons API asli yang disimpan di `fixtures/` pada mode replay):
@@ -121,6 +146,7 @@ Zona di Jangkau selalu diberi label "berdasarkan rekomendasi PVMBG nomor X, tang
 | Notifikasi Web Push (VAPID) dan ntfy | `backend/app/notify/` |
 | Kartu kutipan resmi bertanggal: operator menyalin kalimat resmi apa adanya beserta tautan sumber | `backend/app/api/kutipan.py` |
 | Halaman info untuk QR di lokasi | `GET /api/info/{lokasi_id}`, rute dasbor `/info/{lokasi}` |
+| Mode 3D di peta dasbor: zona dan koridor sungai di atas medan (Terrain Tiles AWS) | `web/dashboard/src/features/jangkau/components/relief.tsx` |
 | Baris atribusi di setiap tampilan: sumber, waktu terbit, umur data dengan penanda data usang, dan keterangan bukan kanal resmi PVMBG | komponen `Attribution`, objek `atribusi` di setiap respons |
 | Cek kecocokan level dan status semua gunung dengan MAGMA | `backend/scripts/cek_akurasi.py` |
 | Mode replay untuk demo dan pengembangan tanpa kredensial | `SumberReplay`, `POST /api/replay/langkah` |
