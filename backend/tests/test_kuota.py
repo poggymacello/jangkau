@@ -186,6 +186,96 @@ def test_status_date_gagal_tidak_menimpa_daftar_lama(jam, tmp_path):
     assert {g.kode: g.status_teks for g in store.daftar_gunung()} == sebelum
 
 
+LOGIN = "/api/login/stakeholder"
+
+
+@pytest.fixture
+def kredensial(monkeypatch):
+    monkeypatch.setattr(config, "MAGMA_APP_ID", "id-uji")
+    monkeypatch.setattr(config, "MAGMA_SECRET_KEY", "rahasia-uji")
+
+
+def klien_baru(handler) -> MagmaClient:
+    """Seperti proses yang baru di-restart: token dan jam login dibaca dari token.json."""
+    c = MagmaClient()
+    c._http = httpx.Client(base_url="https://magma.uji", transport=httpx.MockTransport(handler))
+    client_mod._client = c
+    return c
+
+
+def siklus(jam: Jam, mulai: float, n: int) -> None:
+    s = SumberLive(kode_pantau=["LWK", "KRA", "DUK", "SMR", "AWU"])
+    for i in range(n):
+        jam.t = max(jam.t, mulai + i * config.POLL_INTERVAL_SECONDS)
+        try:
+            s.daftar_gunung()
+        except Exception:  # noqa: BLE001 - gagal adalah yang diuji
+            pass
+        s.kejadian_baru()
+
+
+def test_kredensial_ditolak_login_maks_sekali_per_jam(jam, kredensial):
+    """Setelah akses API berakhir MAGMA menolak token dan login. Jangkau tidak boleh login
+    di setiap panggilan: paling sering sekali per jam, juga setelah restart."""
+    panggil: list[str] = []
+
+    def tolak(req):
+        panggil.append(req.url.path)
+        return httpx.Response(401, json={"message": "Unauthenticated"})
+
+    buat_klien(tolak)
+    siklus(jam, AWAL, 3000 // config.POLL_INTERVAL_SECONDS)       # 50 menit poller
+    assert panggil.count(LOGIN) == 1, panggil.count(LOGIN)
+    assert len(panggil) <= 2                                      # token ditolak sekali + satu login
+
+    klien_baru(tolak)                                             # restart di menit ke-50
+    siklus(jam, jam.t, 2)
+    assert panggil.count(LOGIN) == 1
+
+    siklus(jam, AWAL + client_mod.LOGIN_JEDA_DETIK + 1, 1)        # satu jam lewat: boleh coba lagi
+    assert panggil.count(LOGIN) == 2
+
+
+def test_login_429_menahan_semua_panggilan(jam, kredensial):
+    panggil: list[str] = []
+
+    def handler(req):
+        panggil.append(req.url.path)
+        if req.url.path == LOGIN:
+            return httpx.Response(429, headers={"Retry-After": "120"})
+        return httpx.Response(200, json={"data": []})
+
+    c = buat_klien(handler)
+    c._token = None
+    with pytest.raises(MagmaDitahan, match="429"):
+        c.get(sumber.EP_VEN, {"page": 1}, ttl=170)
+    assert panggil == [LOGIN]
+    assert c.ringkasan_kuota()["ditahan_sampai"] is not None
+    jam.t += 60
+    with pytest.raises(MagmaDitahan):
+        c.get(sumber.EP_VONA, {"page": 1}, ttl=170)
+    assert panggil == [LOGIN]                                     # tidak ada yang dikirim selama ditahan
+
+
+def test_token_json_lama_tetap_boleh_login(jam, kredensial):
+    """token.json dari versi sebelumnya belum punya login_terakhir: login pertama tetap jalan
+    dan jamnya ikut disimpan."""
+    client_mod.TOKEN_FILE.write_text(json.dumps({"token": "kedaluwarsa", "exp": 0}), encoding="utf-8")
+    panggil: list[str] = []
+
+    def handler(req):
+        panggil.append(req.url.path)
+        if req.url.path == LOGIN:
+            return httpx.Response(200, json={"token": "token-baru", "expired_at": "2026-12-13 00:00:00"})
+        return httpx.Response(200, json={"data": []})
+
+    c = klien_baru(handler)
+    assert c.get(sumber.EP_VEN, {"page": 1}, ttl=170) == {"data": []}
+    assert panggil == [LOGIN, sumber.EP_VEN]
+    tersimpan = json.loads(client_mod.TOKEN_FILE.read_text(encoding="utf-8"))
+    assert tersimpan["token"] == "token-baru" and tersimpan["login_terakhir"] == AWAL
+
+
 def test_api_kuota(jam):
     c = buat_klien(api_palsu([]))
     c.get(sumber.EP_VEN, {"page": 1}, ttl=170)
