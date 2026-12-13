@@ -23,7 +23,7 @@ Semua pemeriksaan di atas berjalan otomatis di `.github/workflows/ci.yml` pada s
 |---|---|---|
 | 1. Secret tidak di kode, repo, riwayat, atau klien | Secret hanya dari env (`backend/app/config.py`), `.env` di-ignore, `.env.example` kosong. Klien tidak pernah memegang kredensial MAGMA | `test_env_example_tanpa_rahasia`, `test_env_diabaikan_git`, job `gitleaks` |
 | 1. Semua panggilan MAGMA lewat backend | Dasbor hanya memanggil `/api/*` Jangkau | `test_ui_tidak_memanggil_magma_langsung` (memindai seluruh `web/dashboard/src`) |
-| 2. Login maks 1x/jam | Token disimpan di `.cache/token.json` dan dipakai ulang sampai kedaluwarsa | `backend/app/gateway/client.py`, `test_scheduler.py` |
+| 2. Login maks 1x/jam | Token disimpan di `.cache/token.json` dan dipakai ulang sampai kedaluwarsa. Jam login terakhir ikut disimpan, jadi login berikutnya paling cepat satu jam kemudian, juga bila kredensial ditolak atau server di-restart. 429 saat login menahan semua permintaan | `backend/app/gateway/client.py`, `test_scheduler.py`, `test_kuota.py` |
 | 3. Wajib cache, polling tidak < 3 dtk | Cache per endpoint (VEN/VONA 170 dtk, VAR 1800 dtk, status 600 dtk), jeda minimal 3 dtk antarpanggilan, poller 180 dtk (minimal 60) | `MIN_GAP_SECONDS`, `POLL_INTERVAL_SECONDS`, `TTL_*` di `sumber.py` |
 | 3b. Batas per menit dan per hari | Penghitung harian di `.cache/kuota.json`, batas lunak 3.500 dan keras 4.500, 429 ditahan sampai `Retry-After` lewat, `GET /api/kuota` | `client.py`, `test_kuota.py` (simulasi 24 jam) |
 | 4. Hanya endpoint terdokumentasi | Daftar prefiks yang diizinkan; panggilan lain ditolak sebelum keluar | `ALLOWED_PREFIXES` di `client.py` |
