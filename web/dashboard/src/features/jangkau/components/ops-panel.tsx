@@ -215,6 +215,10 @@ export function OpsPanel({ className }: { className?: string }) {
         >
           {more ? 'Ringkas' : 'Baca lengkap'}
         </button>
+        <p className='mt-2 text-[11px] text-muted-foreground'>
+          Lebar koridor sungai tidak disebut teks. Peta memakai 1,2 km di kiri dan kanan alur,
+          angka bawaan Jangkau, bukan dari PVMBG.
+        </p>
       </footer>
     </aside>
   )
