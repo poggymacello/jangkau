@@ -1,9 +1,12 @@
 /**
- * Latar halaman depan: medan asli Lewotobi Laki-laki (DEM Terrain Tiles) di MapLibre, diwarnai
- * seperti bara. Kamera mengorbit pelan; gelombang jangkauan dari kawah menyalakan titik desa yang
- * dilewatinya. Titik desa dari public/data/cerita-lewotobi.json, berkas yang sama dengan halaman cerita.
+ * Latar halaman depan: medan asli Lewotobi Laki-laki (DEM Terrain Tiles) di MapLibre dengan gaya
+ * peta dasbor: citra Sentinel-2 seperti gaya Satelit, dilembutkan, dengan bayangan dan garis kontur. Kamera mengorbit pelan; gelombang
+ * jingga dari kawah melewati desa, dan tiap desa yang dilewati berubah hijau seperti status
+ * "Diterima" di dasbor. Titik desa dari public/data/cerita-lewotobi.json (data halaman cerita).
+ * Gelombang hanya ilustrasi jangkauan, bukan zona rekomendasi, jadi tidak memuat data MAGMA.
  */
-import type { FeatureCollection, LineString, Point } from 'geojson'
+import type { FeatureCollection, Point, Polygon } from 'geojson'
+import mlcontour from 'maplibre-contour'
 import type {
   ExpressionSpecification,
   GeoJSONSource,
@@ -16,9 +19,16 @@ import { DEM_ATTRIBUTION, DEM_URL } from '../jangkau/map-style'
 /** Puncak Lewotobi Laki-laki, sama dengan pusat peta halaman cerita. */
 export const PUNCAK: [number, number] = [122.7682, -8.5389]
 
+// warna dari token dasbor (styles/theme.css dan zone-map.tsx)
+const JINGGA = '#F08A1C'
+const HIJAU = '#249057' // --received
+const ABU = '#a39b91'
+const KONTUR = '#8a5a2b'
+
 const R_MAKS = 26 // km, sedikit di atas radius data cerita (25 km)
-const PERIODE = 11 // detik per gelombang
-const TUMBUH = 7.5 // detik gelombang melebar, sisanya jeda
+const PERIODE = 14 // detik per gelombang
+const TUMBUH = 9 // gelombang melebar, hampir rata supaya terlihat melewati desa satu per satu
+const TAHAN = 2.5 // semua desa hijau, lalu memudar kembali
 
 const dem = (): StyleSpecification['sources'][string] => ({
   type: 'raster-dem',
@@ -32,23 +42,37 @@ const dem = (): StyleSpecification['sources'][string] => ({
 const GAYA: StyleSpecification = {
   version: 8,
   // dua sumber DEM: MapLibre menyarankan medan 3D dan bayangan tidak berbagi sumber
-  sources: { 'dem-medan': dem(), 'dem-warna': dem() },
+  sources: {
+    'dem-medan': dem(),
+    'dem-warna': dem(),
+    // citra sama dengan gaya Satelit dasbor; edisi 2016 karena berlisensi CC BY 4.0
+    citra: {
+      type: 'raster',
+      tiles: [
+        'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',
+      ],
+      tileSize: 256,
+      maxzoom: 14,
+      attribution:
+        'Citra: Sentinel-2 cloudless 2016 oleh EOX IT Services GmbH, CC BY 4.0 (berisi data Copernicus Sentinel 2016 yang diolah)',
+    },
+  },
   terrain: { source: 'dem-medan', exaggeration: 1.7 },
   sky: {
-    // medan jauh larut ke kabut hangat, langit gelap di atasnya
-    'sky-color': '#060303',
-    'horizon-color': '#3a1509',
-    'fog-color': '#3a1509',
-    'sky-horizon-blend': 0.7,
-    'horizon-fog-blend': 1,
-    'fog-ground-blend': 0.2,
+    // langit dan kabut senada latar dasbor, medan jauh larut ke putih hangat
+    'sky-color': '#f6f4f0',
+    'horizon-color': '#efebe4',
+    'fog-color': '#f2efe9',
+    'sky-horizon-blend': 0.8,
+    'horizon-fog-blend': 0.9,
+    'fog-ground-blend': 0.3,
     'atmosphere-blend': 0,
   },
   layers: [
     {
       id: 'dasar',
       type: 'background',
-      paint: { 'background-color': '#0a0605' },
+      paint: { 'background-color': '#f3f1ed' },
     },
     {
       id: 'warna',
@@ -59,26 +83,34 @@ const GAYA: StyleSpecification = {
           'interpolate',
           ['linear'],
           ['elevation'],
-          // laut gelap hangat, memantulkan pijar; darat mulai di 1 m
           -400,
-          '#0b0605',
+          '#d6dee2',
           0,
-          '#130a07',
+          '#dfe6e9',
           1,
-          '#120b07',
-          250,
-          '#170d08',
-          700,
-          '#24130a',
-          1100,
-          '#3a1b0c',
-          1350,
-          '#5e2710',
-          1500,
-          '#8c3c13',
-          1600,
-          '#b8541a',
+          '#f5f3ef',
+          400,
+          '#f0ece5',
+          900,
+          '#eae4da',
+          1400,
+          '#e3dacd',
+          1700,
+          '#dbcfbf',
         ],
+      },
+    },
+    {
+      // tekstur warna asli (hutan, lereng, aliran lava), dilembutkan supaya senada halaman terang
+      id: 'citra',
+      type: 'raster',
+      source: 'citra',
+      paint: {
+        'raster-saturation': -0.05,
+        'raster-contrast': 0.08,
+        'raster-brightness-min': 0.18,
+        'raster-brightness-max': 1,
+        'raster-fade-duration': 0,
       },
     },
     {
@@ -86,13 +118,14 @@ const GAYA: StyleSpecification = {
       type: 'hillshade',
       source: 'dem-warna',
       paint: {
+        // cahaya sore dari barat laut, warna bayangan sama dengan relief dasbor
         'hillshade-method': 'igor',
         'hillshade-illumination-anchor': 'map',
         'hillshade-illumination-direction': 300,
-        'hillshade-exaggeration': 0.85,
-        'hillshade-shadow-color': '#020101',
-        'hillshade-highlight-color': 'rgba(255, 168, 96, 0.38)',
-        'hillshade-accent-color': '#1a0c06',
+        'hillshade-exaggeration': 0.45,
+        'hillshade-shadow-color': '#3a3027',
+        'hillshade-highlight-color': 'rgba(255,250,240,0.5)',
+        'hillshade-accent-color': '#6f6257',
       },
     },
   ],
@@ -100,7 +133,7 @@ const GAYA: StyleSpecification = {
 
 const KOSONG: FeatureCollection = { type: 'FeatureCollection', features: [] }
 
-function cincin(km: number, n = 120): LineString {
+function lingkar(km: number, n = 120): [number, number][] {
   const [lon, lat] = PUNCAK
   const dx = km / (111.32 * Math.cos((lat * Math.PI) / 180))
   const dy = km / 110.574
@@ -109,7 +142,7 @@ function cincin(km: number, n = 120): LineString {
     const a = (i / n) * Math.PI * 2
     c.push([lon + dx * Math.cos(a), lat + dy * Math.sin(a)])
   }
-  return { type: 'LineString', coordinates: c }
+  return c
 }
 
 async function muatDesa(
@@ -132,83 +165,132 @@ async function muatDesa(
   }
 }
 
-function pasang(map: MlMap) {
+type MapLib = Parameters<
+  InstanceType<typeof mlcontour.DemSource>['setupMaplibre']
+>[0]
+let demKontur: InstanceType<typeof mlcontour.DemSource> | null = null
+
+/** Garis kontur dibuat di browser dari tile elevasi yang sama, seperti gaya Kontur dasbor. */
+function ubinKontur(lib: MapLib) {
+  if (!demKontur) {
+    demKontur = new mlcontour.DemSource({
+      url: DEM_URL,
+      encoding: 'terrarium',
+      maxzoom: 13,
+      worker: true,
+      id: 'beranda-dem',
+    })
+    demKontur.setupMaplibre(lib)
+  }
+  return demKontur.contourProtocolUrl({
+    thresholds: {
+      10: [200, 1000],
+      11: [100, 500],
+      12: [100, 500],
+      13: [50, 250],
+      14: [50, 250],
+    },
+    elevationKey: 'ele',
+    levelKey: 'level',
+    contourLayer: 'contours',
+    overzoom: 1,
+  })
+}
+
+function pasang(map: MlMap, lib: MapLib) {
+  map.addSource('kontur', {
+    type: 'vector',
+    tiles: [ubinKontur(lib)],
+    maxzoom: 15,
+  })
+  map.addLayer({
+    id: 'kontur',
+    type: 'line',
+    source: 'kontur',
+    'source-layer': 'contours',
+    paint: {
+      'line-color': KONTUR,
+      'line-opacity': ['match', ['get', 'level'], 1, 0.4, 0.16],
+      'line-width': ['match', ['get', 'level'], 1, 0.9, 0.5],
+    },
+  })
+
   map.addSource('gelombang', { type: 'geojson', data: KOSONG })
   map.addSource('desa', {
     type: 'geojson',
     data: KOSONG,
     attribution: 'Desa: COD-AB Indonesia (BPS, lewat OCHA ROAP)',
   })
-  map.addSource('kawah', {
-    type: 'geojson',
-    data: { type: 'Point', coordinates: PUNCAK },
-  })
 
   map.addLayer({
-    id: 'gelombang-pendar',
-    type: 'line',
+    id: 'gelombang-isi',
+    type: 'fill',
     source: 'gelombang',
-    paint: {
-      'line-color': '#ff5a1a',
-      'line-width': 16,
-      'line-blur': 12,
-      'line-opacity': 0,
-    },
+    paint: { 'fill-color': JINGGA, 'fill-opacity': 0 },
   })
   map.addLayer({
     id: 'gelombang',
     type: 'line',
     source: 'gelombang',
-    paint: { 'line-color': '#ffc27a', 'line-width': 1.6, 'line-opacity': 0 },
+    paint: { 'line-color': JINGGA, 'line-width': 2.5, 'line-opacity': 0 },
   })
+  map.addLayer(
+    {
+      id: 'gelombang-pendar',
+      type: 'line',
+      source: 'gelombang',
+      paint: {
+        'line-color': JINGGA,
+        'line-width': 12,
+        'line-blur': 8,
+        'line-opacity': 0,
+      },
+    },
+    'gelombang'
+  )
   map.addLayer({
-    id: 'desa-pendar',
+    id: 'desa-abu',
     type: 'circle',
     source: 'desa',
     paint: {
-      'circle-color': '#ff7a1f',
-      'circle-radius': 0,
-      'circle-blur': 1,
-      'circle-opacity': 0.75,
-    },
-  })
-  map.addLayer({
-    id: 'desa',
-    type: 'circle',
-    source: 'desa',
-    paint: {
-      'circle-color': '#ffe2bd',
-      'circle-radius': 2.2,
-      'circle-opacity': 0.25,
-    },
-  })
-  map.addLayer({
-    id: 'kawah-pendar',
-    type: 'circle',
-    source: 'kawah',
-    paint: {
-      'circle-color': '#ff4d12',
-      'circle-radius': 70,
-      'circle-blur': 1,
-      'circle-opacity': 0.5,
+      'circle-color': ABU,
+      'circle-radius': 3.6,
+      'circle-stroke-color': '#ffffff',
+      'circle-stroke-width': 1.5,
       'circle-pitch-alignment': 'viewport',
     },
   })
   map.addLayer({
-    id: 'kawah-inti',
+    id: 'desa-denyut',
     type: 'circle',
-    source: 'kawah',
+    source: 'desa',
     paint: {
-      'circle-color': '#ffd99a',
-      'circle-radius': 4,
-      'circle-blur': 0.6,
+      'circle-color': 'rgba(0,0,0,0)',
+      'circle-radius': 0,
+      'circle-stroke-color': '#ffffff',
+      'circle-stroke-width': 1.5,
+      'circle-stroke-opacity': 0,
+      'circle-pitch-alignment': 'viewport',
+    },
+  })
+  map.addLayer({
+    id: 'desa-hijau',
+    type: 'circle',
+    source: 'desa',
+    paint: {
+      'circle-color': HIJAU,
+      'circle-radius': 4.4,
+      'circle-stroke-color': '#ffffff',
+      'circle-stroke-width': 1.8,
+      'circle-opacity': 0,
+      'circle-stroke-opacity': 0,
       'circle-pitch-alignment': 'viewport',
     },
   })
 }
 
-const halus = (x: number) => x * x * (3 - 2 * x)
 const keluar = (x: number) => 1 - Math.pow(1 - x, 3)
+const halus = (x: number) => x * x * (3 - 2 * x)
 
 /**
  * Titik pandang d km di depan puncak (searah pandangan) pada ketinggian tetap, supaya kerucut
@@ -251,10 +333,26 @@ const KAMERA_DIAM = {
   bearing: 18,
 }
 
+/** Keadaan gelombang pada detik siklus: radius, kekuatan garis, dan kehadiran warna hijau. */
+function gelombangPada(tc: number) {
+  if (tc < TUMBUH) {
+    const p = tc / TUMBUH
+    return {
+      r: R_MAKS * (1 - Math.pow(1 - p, 1.4)),
+      garis: 1 - 0.5 * p,
+      hijau: 1,
+    }
+  }
+  const sisa = PERIODE - TUMBUH - TAHAN
+  if (tc < TUMBUH + TAHAN) return { r: R_MAKS, garis: 0.4, hijau: 1 }
+  const u = halus((tc - TUMBUH - TAHAN) / sisa)
+  return { r: R_MAKS, garis: 0.4 * (1 - u), hijau: 1 - u }
+}
+
 type Opsi = {
   reduce: boolean
   onSiap: () => void
-  /** posisi kawah di layar (px) tiap bingkai, untuk asal bara dan label */
+  /** posisi kawah di layar (px) tiap bingkai, untuk penanda gunung */
   onKawah: (x: number, y: number) => void
 }
 
@@ -310,51 +408,50 @@ export async function mulaiLatar(
     const t = (now - t0) / 1000
     map.jumpTo(kamera(t, el.clientWidth, d))
 
-    // gelombang jangkauan, mulai setelah kamera hampir selesai turun
-    const tg = t - 5
-    let r = -10
-    let terang = 0.22
-    let lineOp = 0
-    if (tg > 0) {
-      const tc = tg % PERIODE
-      if (tc < TUMBUH) {
-        const p = tc / TUMBUH
-        r = R_MAKS * keluar(p)
-        lineOp = 1 - p * p
-        terang = 0.8
-      } else {
-        r = 999
-        terang = 0.8 - 0.58 * halus((tc - TUMBUH) / (PERIODE - TUMBUH))
-      }
-    }
+    // gelombang mulai setelah kamera hampir selesai turun
+    const tg = t - 4.5
+    const g =
+      tg > 0 ? gelombangPada(tg % PERIODE) : { r: -1, garis: 0, hijau: 0 }
     const src = map.getSource('gelombang') as GeoJSONSource | undefined
-    if (src) src.setData(r > 0 && r < R_MAKS ? cincin(r) : KOSONG)
-    map.setPaintProperty('gelombang', 'line-opacity', lineOp)
-    map.setPaintProperty('gelombang-pendar', 'line-opacity', lineOp * 0.55)
-    const jarak: ExpressionSpecification = ['abs', ['-', ['get', 'km'], r]]
-    map.setPaintProperty('desa', 'circle-opacity', [
-      'max',
-      ['case', ['<', ['get', 'km'], r], terang, 0.22],
-      ['interpolate', ['linear'], jarak, 0, 1, 1.4, 0],
+    if (src) {
+      const isi: Polygon | FeatureCollection =
+        g.r > 0 ? { type: 'Polygon', coordinates: [lingkar(g.r)] } : KOSONG
+      src.setData(isi)
+    }
+    map.setPaintProperty('gelombang', 'line-opacity', g.garis)
+    map.setPaintProperty('gelombang-pendar', 'line-opacity', 0.35 * g.garis)
+    map.setPaintProperty('gelombang-isi', 'fill-opacity', 0.07 * g.garis)
+
+    // desa hijau begitu gelombang lewat; cincin denyut sesaat setelahnya
+    const lewat: ExpressionSpecification = ['-', g.r, ['get', 'km']]
+    const sudah: ExpressionSpecification = ['>=', lewat, 0]
+    map.setPaintProperty('desa-hijau', 'circle-opacity', [
+      'case',
+      sudah,
+      g.hijau,
+      0,
     ])
-    map.setPaintProperty('desa-pendar', 'circle-radius', [
+    map.setPaintProperty('desa-hijau', 'circle-stroke-opacity', [
+      'case',
+      sudah,
+      g.hijau,
+      0,
+    ])
+    map.setPaintProperty('desa-denyut', 'circle-radius', [
       'interpolate',
       ['linear'],
-      jarak,
+      ['max', lewat, 0],
       0,
+      4,
+      2,
       18,
-      1.4,
+    ])
+    map.setPaintProperty('desa-denyut', 'circle-stroke-opacity', [
+      'case',
+      sudah,
+      ['interpolate', ['linear'], lewat, 0, 0.8, 2, 0],
       0,
     ])
-
-    // kawah berdenyut tidak teratur
-    const f = 0.5 + 0.12 * Math.sin(t * 6.1) + 0.08 * Math.sin(t * 13.7 + 1.3)
-    map.setPaintProperty('kawah-pendar', 'circle-opacity', f)
-    map.setPaintProperty(
-      'kawah-pendar',
-      'circle-radius',
-      64 + 10 * Math.sin(t * 1.7)
-    )
 
     // selama kamera masih turun, d baru berpengaruh sebagian (d * k), jadi penyetelan ikut ditahan
     const k = majuKe(t)
@@ -365,7 +462,7 @@ export async function mulaiLatar(
 
   map.on('load', () => {
     if (mati) return
-    pasang(map)
+    pasang(map, lib as unknown as MapLib)
     muatDesa(ac.signal)
       .then((fc) =>
         (map.getSource('desa') as GeoJSONSource | undefined)?.setData(fc)
@@ -377,7 +474,6 @@ export async function mulaiLatar(
       tampil = true
       o.onSiap()
       if (o.reduce) {
-        map.setPaintProperty('desa', 'circle-opacity', 0.6)
         setelDiam()
         map.on('resize', setelDiam)
         return
