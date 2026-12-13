@@ -9,10 +9,7 @@ import { SkipToMain } from '@/components/skip-to-main'
 import { mulaiApi } from '@/features/jangkau/api/store'
 import { MODE_API } from '@/features/jangkau/api/sumber'
 import { OperatorDialog } from '@/features/jangkau/api/ui/operator'
-import {
-  SimulasiScope,
-  SimulasiStrip,
-} from '@/features/jangkau/components/sumber-label'
+import { SimulasiScope } from '@/features/jangkau/components/sumber-label'
 import { startLapangan } from '@/features/jangkau/lapangan/store'
 
 /** Halaman yang tetap memakai skenario Merapi walau dasbor di mode api (tidak ada backend-nya). */
@@ -24,15 +21,13 @@ const HALAMAN_SIMULASI: Record<string, string> = {
 
 function Isi() {
   const path = useRouterState({ select: (s) => s.location.pathname })
-  // Mode simulasi: seluruh dasbor memakai skenario Merapi, pita permanen di atas.
+  // Mode simulasi: seluruh dasbor memakai skenario Merapi. Tanpa pita global; labelnya sudah
+  // ada di tiap tampilan (chip Simulasi di peta dan 3D, "Data skenario rekaan", atribusi).
   if (!MODE_API)
     return (
-      <>
-        <SimulasiStrip />
-        <div className='flex min-h-0 flex-1 flex-col'>
-          <Outlet />
-        </div>
-      </>
+      <div className='flex min-h-0 flex-1 flex-col'>
+        <Outlet />
+      </div>
     )
   const teks = HALAMAN_SIMULASI[path.replace(/\/$/, '')]
   if (teks)
