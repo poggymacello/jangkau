@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { Link } from '@tanstack/react-router'
-import { Check, ChevronDown } from 'lucide-react'
+import { Check } from 'lucide-react'
 import type { Map as MlMap } from 'maplibre-gl'
 import { type Cerita, belumMenerima, fmtAngka, rentangTanggal, waktuWita } from './data'
 import { arah, B2, BABAK, clamp, kameraPada, lerp, local, smoothstep, tahapPada } from './linimasa'
@@ -457,7 +457,12 @@ export function CeritaScroll({ c, awalP }: { c: Cerita; awalP?: number }) {
         </p>
         <div className='mt-12 grid place-items-center'>
           <div data-muat className='cerita-muat' aria-hidden />
-          <ChevronDown className='cerita-isyarat size-5 text-white/60' aria-label='Gulir' />
+          <div className='cerita-isyarat flex flex-col items-center gap-2 text-white/80'>
+            <span className='cerita-mouse' aria-hidden>
+              <span className='cerita-roda' />
+            </span>
+            <span className='text-xs font-semibold tracking-[0.25em] uppercase'>Scroll</span>
+          </div>
         </div>
       </section>
 

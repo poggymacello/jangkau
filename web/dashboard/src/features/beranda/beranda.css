@@ -17,25 +17,25 @@
   background:
     /* terang di belakang judul, kalimat, dan tombol */
     radial-gradient(
-      ellipse 52% 34% at 50% 30%,
-      rgb(250 249 247 / 0.94),
-      rgb(250 249 247 / 0.7) 55%,
-      transparent 82%
+      ellipse 46% 30% at 50% 30%,
+      rgb(250 249 247 / 0.72),
+      rgb(250 249 247 / 0.4) 55%,
+      transparent 80%
     ),
     /* atas dan bawah melebur ke latar */
     linear-gradient(
         to bottom,
-        rgb(250 249 247 / 0.96),
-        rgb(250 249 247 / 0.5) 26%,
-        transparent 46%,
+        rgb(250 249 247 / 0.75),
+        rgb(250 249 247 / 0.25) 15%,
+        transparent 30%,
         transparent 84%,
         rgb(250 249 247 / 0.8)
       ),
     /* tepi kiri dan kanan */
     radial-gradient(
         ellipse 125% 100% at 50% 55%,
-        transparent 62%,
-        rgb(250 249 247 / 0.6)
+        transparent 66%,
+        rgb(250 249 247 / 0.35)
       );
 }
 

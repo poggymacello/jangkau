@@ -223,3 +223,43 @@
     box-shadow: 0 0 0 10px transparent;
   }
 }
+
+/* petunjuk scroll: mouse dengan roda yang turun */
+.cerita-isyarat:has(.cerita-mouse) {
+  animation: none;
+}
+.cerita-mouse {
+  display: flex;
+  justify-content: center;
+  width: 22px;
+  height: 34px;
+  padding-top: 6px;
+  border: 2px solid currentColor;
+  border-radius: 12px;
+}
+.cerita-roda {
+  width: 3px;
+  height: 7px;
+  border-radius: 2px;
+  background: currentColor;
+  animation: cerita-roda 1.6s ease-in-out infinite;
+}
+@keyframes cerita-roda {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cerita-roda {
+    animation: none;
+  }
+}
