@@ -38,6 +38,16 @@ EP_VONA = "/api/v2/volcano/vona"
 EP_FILTER = {"VAR": "/api/v2/volcano/var/filter", "VEN": "/api/v2/volcano/ven/filter",
              "VONA": "/api/v2/volcano/vona/filter"}
 
+# TTL cache per endpoint (detik). Anggaran sehari dengan poller 180 dtk dan 10 gunung VAR:
+# VEN + VONA 2 x 480, VAR 10 x ~45, status-date ~120, list ~24 -> sekitar 1.550 panggilan,
+# jauh di bawah batas keras client (config.MAGMA_BATAS_KERAS). TTL juga membatasi laju bila
+# POLL_INTERVAL_SECONDS diperkecil: VEN/VONA tetap paling sering sekali per 170 dtk.
+TTL_DAFTAR = 3600       # koordinat dan nama gunung jarang berubah
+TTL_STATUS = 600        # level semua gunung
+TTL_VEN_VONA = 170      # pemicu letusan: sekali per putaran poller 180 dtk
+TTL_VAR = 1800          # VAR terbit per 6 jam (00, 06, 12, 18); 30 menit cukup
+TTL_FILTER = 600
+
 
 def _utcnow() -> datetime:
     return datetime.now(UTC)
@@ -59,18 +69,33 @@ class SumberLive:
         return client().get(path, params=params, ttl=ttl)
 
     def daftar_gunung(self) -> list[Gunung]:
-        daftar = self._get(EP_LIST, ttl=3600)
+        daftar = self._get(EP_LIST, ttl=TTL_DAFTAR)
         try:
-            status = self._get(EP_STATUS, ttl=300)
+            status = self._get(EP_STATUS, ttl=TTL_STATUS)
         except Exception as e:  # noqa: BLE001
-            log.warning("status-date gagal: %s", e)
+            if self._gunung:
+                # Jangan timpa level dan teks status yang sudah ada dengan data tanpa status-date:
+                # store mempertahankan daftar lama beserta jam ambilnya sendiri.
+                raise RuntimeError(f"status-date gagal, daftar gunung lama dipertahankan: {e}") from e
+            log.warning("status-date gagal, level dari volcano/list saja: %s", e)
             status = None
         self._gunung = adapter.gunung_dari_api(daftar, status)
         return self._gunung
 
+    def _hemat(self) -> bool:
+        from app.gateway.client import client
+        try:
+            return client().hemat()
+        except Exception as e:  # noqa: BLE001 - penghitung rusak tidak boleh menghentikan poller
+            log.warning("Status kuota tidak terbaca: %s", e)
+            return False
+
     def _pantau(self) -> list[str]:
-        # gunung demo + semua gunung Level III/IV yang diketahui
+        # gunung demo + semua gunung Level III/IV yang diketahui.
+        # Di atas batas lunak kuota harian: hanya gunung demo.
         kode = list(self.kode_pantau)
+        if self._hemat():
+            return kode
         for g in self._gunung:
             if (g.level or 0) >= 3 and g.kode not in kode:
                 kode.append(g.kode)
@@ -79,13 +104,13 @@ class SumberLive:
     def kejadian_baru(self) -> list[Kejadian]:
         hasil: list[Kejadian] = []
         sekarang = _utcnow()
-        panggilan: list[tuple[str, str, dict | None]] = [
-            ("VEN", EP_VEN, {"page": 1}),
-            ("VONA", EP_VONA, {"page": 1}),
-        ] + [("VAR", EP_VAR.format(kode=k), None) for k in self._pantau()]
-        for jenis, path, params in panggilan:
+        panggilan: list[tuple[str, str, dict | None, float]] = [
+            ("VEN", EP_VEN, {"page": 1}, TTL_VEN_VONA),
+            ("VONA", EP_VONA, {"page": 1}, TTL_VEN_VONA),
+        ] + [("VAR", EP_VAR.format(kode=k), None, TTL_VAR) for k in self._pantau()]
+        for jenis, path, params, ttl in panggilan:
             try:
-                data = self._get(path, params=params, ttl=55)
+                data = self._get(path, params=params, ttl=ttl)
             except Exception as e:  # noqa: BLE001 - satu endpoint gagal tidak menghentikan yang lain
                 log.warning("Ambil %s %s gagal: %s", jenis, path, e)
                 continue
@@ -119,12 +144,12 @@ class SumberLive:
         if mulai > akhir:
             return []
         params = {"code": kode, "start_date": mulai.isoformat(), "end_date": akhir.isoformat()}
-        data = self._semua_halaman(EP_FILTER[jenis.upper()], params, ttl=600)
+        data = self._semua_halaman(EP_FILTER[jenis.upper()], params, ttl=TTL_FILTER)
         return adapter.urut_waktu(adapter.kejadian_dari_api(jenis, data, _utcnow()))
 
     def riwayat(self, kode: str) -> list[Kejadian]:
         try:
-            data = self._get(EP_VAR.format(kode=kode), ttl=300)
+            data = self._get(EP_VAR.format(kode=kode), ttl=TTL_VAR)
         except Exception as e:  # noqa: BLE001
             log.warning("Riwayat VAR %s gagal: %s", kode, e)
             return []

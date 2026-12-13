@@ -65,3 +65,12 @@ def health():
     except Exception as e:  # noqa: BLE001 - store belum siap tidak boleh membuat health gagal
         log.warning("umur_data tidak tersedia: %s", e)
     return hasil
+
+
+@app.get("/api/kuota")
+def kuota():
+    """Jumlah permintaan Jangkau ke API MAGMA hari ini (hari UTC), per endpoint, dan batasnya.
+    Hanya membaca penghitung di server; tidak memanggil MAGMA."""
+    from app import config
+    from app.gateway.client import client
+    return {"mode": config.JANGKAU_MODE, **client().ringkasan_kuota()}

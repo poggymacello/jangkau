@@ -37,7 +37,7 @@ INFO_BENCANA = {
     "/api/info/{lokasi_id}",
 }
 # GET teknis: tidak memuat status/rekomendasi/kejadian
-TEKNIS = {"/api/health", "/api/operator/saya", "/api/replay/status", "/api/notifikasi/kunci"}
+TEKNIS = {"/api/health", "/api/kuota", "/api/operator/saya", "/api/replay/status", "/api/notifikasi/kunci"}
 
 
 @pytest.fixture

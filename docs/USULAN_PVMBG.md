@@ -299,7 +299,7 @@ Bila `<area>` sudah berisi bentuk, penerima CAP apa pun bisa menggambar zona yan
 
 ### 3.2 Kebutuhan hosting
 - Satu server Linux untuk backend Python (FastAPI) dengan basis data SQLite, di belakang proksi HTTPS. Dasbor berupa berkas statis yang bisa disajikan server yang sama atau layanan hosting statis. Tidak perlu GPU dan tidak ada panggilan ke layanan AI.
-- Beban ke API MAGMA tetap kecil: satu siklus paling cepat per 60 detik, jeda 3 detik antarpanggilan, login dengan token yang dipakai ulang (README, bagian Pemanfaatan API MAGMA).
+- Beban ke API MAGMA tetap kecil: satu siklus per 180 detik, sekitar 1.550 panggilan per hari dengan batas keras 4.500, jeda 3 detik antarpanggilan, login dengan token yang dipakai ulang (README, bagian Pemanfaatan API MAGMA).
 - Langkah pemasangan HTTPS disusun di [docs/DEPLOY.md](DEPLOY.md).
 - Kami tidak mencantumkan angka biaya. Biaya bergantung pada apakah PVMBG memakai server yang sudah ada di lingkungan Badan Geologi atau ESDM, atau menyewa server awan; kebutuhan di atas termasuk kelas server kecil.
 
