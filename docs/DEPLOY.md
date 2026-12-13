@@ -182,6 +182,14 @@ Aturan lomba: hanya satu mesin tim yang boleh memanggil API MAGMA. Server ini me
    journalctl -u jangkau -n 50 --no-pager | grep -iE 'login|gagal|error' || true
    ```
 
+6. Cek pemakaian kuota MAGMA hari ini. Targetnya sekitar 1.550 panggilan per hari; `hemat: true` berarti batas lunak 3.500 sudah lewat, `ditahan_sampai` terisi berarti MAGMA menjawab 429:
+
+   ```bash
+   curl -s https://jangkau.domaintim.id/api/kuota
+   ```
+
+   Pastikan `/etc/jangkau/jangkau.env` tidak lagi berisi `POLL_INTERVAL_SECONDS=60` dari contoh lama (bawaan sekarang 180). Jangan hapus `.cache/kuota.json`: isinya penghitung hari ini.
+
 Untuk menghentikan semua panggilan ke MAGMA seketika (mis. ternyata ada mesin lain yang live): `sudo systemctl stop jangkau`.
 
 ## 8. Cek akurasi status sekali di server

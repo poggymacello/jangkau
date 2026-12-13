@@ -282,6 +282,14 @@ paths:
           type: string
           pattern: ^[A-Za-z0-9_\-]{16,64}$
           title: Token
+      requestBody:
+        content:
+          application/json:
+            schema:
+              anyOf:
+              - $ref: '#/components/schemas/BadanDiterima'
+              - type: 'null'
+              title: Body
       responses:
         '200':
           description: Successful Response
@@ -580,8 +588,34 @@ paths:
           content:
             application/json:
               schema: {}
+  /api/kuota:
+    get:
+      summary: Kuota
+      description: 'Jumlah permintaan Jangkau ke API MAGMA hari ini (hari UTC), per
+        endpoint, dan batasnya.
+
+        Hanya membaca penghitung di server; tidak memanggil MAGMA.'
+      operationId: kuota_api_kuota_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
 components:
   schemas:
+    BadanDiterima:
+      properties:
+        ditekan_pada:
+          anyOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+          title: Ditekan Pada
+      type: object
+      title: BadanDiterima
+      description: 'Opsional: jam tombol ditekan di HP. Dipakai bila konfirmasi tertunda
+        karena tanpa sinyal.'
     HTTPValidationError:
       properties:
         detail:

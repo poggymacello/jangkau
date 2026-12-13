@@ -37,7 +37,7 @@ Pengguna utama adalah operator Pusdalops BPBD kabupaten/kota. Pengguna kedua ada
 ## Fitur dan cara kerja
 
 ### Alur
-1. **Ambil.** Poller backend memanggil API MAGMA paling cepat sekali per 60 detik dan menyimpan setiap VAR, VEN, VONA, dan perubahan status yang baru.
+1. **Ambil.** Poller backend memanggil API MAGMA setiap 180 detik, dengan cache per endpoint dan batas harian (sekitar 1.550 panggilan per hari), dan menyimpan setiap VAR, VEN, VONA, dan perubahan status yang baru.
 2. **Urai.** Parser membaca teks rekomendasi: radius, beberapa sektor, rentang arah, radius dari pusat lain, dan alur sungai beserta jarak sempadannya. Bagian yang yakin digambar. Bila ada bagian yang ragu, hasilnya ditandai `perlu_cek`: bagian itu tampil sebagai teks asli, dan zona menunggu persetujuan operator sebelum paket bisa dikirim.
 3. **Iris dan bandingkan.** Mesin zona mengiris zona dengan data lokasi yang sudah dipra-hitung, lalu membandingkannya dengan zona dari rekomendasi sebelumnya: lokasi mana yang baru masuk, tetap, atau keluar. Setiap lokasi punya satu lembar per zona. VEN, VONA, atau perubahan status yang tidak mengubah zona masuk ke linimasa lembar yang sudah ada, tanpa lembar atau notifikasi baru. Lembar baru hanya dibuat saat zona berubah, untuk lokasi yang baru masuk zona, atau saat operator mengirim ulang.
 4. **Setujui dan kirim.** Operator memeriksa zona dan teks asli, menyetujui, lalu mengirim paket. Setiap lokasi mendapat tautan lembar `/l/{token}` (lewat Web Push, ntfy, atau disalin ke WhatsApp).
@@ -104,17 +104,19 @@ Hanya endpoint di tabel ini yang benar-benar dipanggil. Daftar prefiks yang diiz
 |---|---|---|---|
 | `POST /api/login/stakeholder` | Meminta token Bearer | Hanya bila belum ada token, token tersisa kurang dari 5 menit, atau API menjawab 401. Token disimpan di `.cache/token.json` dan dipakai ulang sampai 00:00 UTC setelah `expired_at` | `client.py`, `_login()` |
 | `GET /api/v2/volcano/list` | Daftar gunung: kode, nama, koordinat puncak (pusat zona), zona waktu | Setiap siklus poller, cache 3600 dtk | `sumber.py`, `SumberLive.daftar_gunung()`, dipanggil `scheduler.run_once()` |
-| `GET /api/v2/volcano/list/status-date` | Level dan tanggal berlaku semua gunung | Setiap siklus poller, cache 300 dtk | `SumberLive.daftar_gunung()` |
-| `GET /api/v2/volcano/ven?page=1` | VEN terbaru: pemicu setiap letusan, berisi teks rekomendasi | Setiap siklus poller, cache 55 dtk | `SumberLive.kejadian_baru()` |
-| `GET /api/v2/volcano/vona?page=1` | VONA terbaru: kode warna, tinggi dan arah abu, ditampilkan sebagai teks tanpa model sebaran | Setiap siklus poller, cache 55 dtk | `SumberLive.kejadian_baru()` |
-| `GET /api/v2/volcano/var/{kode}` | VAR terbaru dan teks rekomendasi per gunung yang dipantau | Setiap siklus poller, satu panggilan per gunung, cache 55 dtk. Gunung yang dipantau: `JANGKAU_PANTAU` (bawaan `LWK,KRA,DUK,SMR,AWU`) ditambah semua gunung Level III dan IV | `SumberLive.kejadian_baru()` |
+| `GET /api/v2/volcano/list/status-date` | Level dan tanggal berlaku semua gunung | Setiap siklus poller, cache 600 dtk. Bila gagal, daftar lama di store dipertahankan dengan jam ambilnya | `SumberLive.daftar_gunung()` |
+| `GET /api/v2/volcano/ven?page=1` | VEN terbaru: pemicu setiap letusan, berisi teks rekomendasi | Setiap siklus poller, cache 170 dtk | `SumberLive.kejadian_baru()` |
+| `GET /api/v2/volcano/vona?page=1` | VONA terbaru: kode warna, tinggi dan arah abu, ditampilkan sebagai teks tanpa model sebaran | Setiap siklus poller, cache 170 dtk | `SumberLive.kejadian_baru()` |
+| `GET /api/v2/volcano/var/{kode}` | VAR terbaru dan teks rekomendasi per gunung yang dipantau | Satu panggilan per gunung, cache 1800 dtk (VAR terbit per 6 jam). Gunung yang dipantau: `JANGKAU_PANTAU` (bawaan `LWK,KRA,DUK,SMR,AWU`) ditambah semua gunung Level III dan IV; di atas batas lunak harian hanya `JANGKAU_PANTAU` | `SumberLive.kejadian_baru()` |
 | `GET /api/v2/volcano/var/filter`, `/ven/filter`, `/vona/filter` | Riwayat per rentang tanggal untuk membuat fixture replay | Dijalankan manual, sekali per pembaruan fixture, semua halaman sampai 10 halaman, tanpa cache | [backend/scripts/ambil_fixtures.py](backend/scripts/ambil_fixtures.py) |
 
 `SumberLive.riwayat_filter()` (endpoint `*/filter`, cache 600 dtk) sudah tersedia untuk riwayat per gunung, tetapi belum dipanggil rute mana pun.
 
 ### Aturan pemanggilan
 - **Login paling banyak sekali per jam.** Token disimpan di server dan dipakai ulang. Login baru hanya terjadi pada tiga keadaan di tabel; tidak ada login per permintaan.
-- **Cache dan jeda.** Setiap respons disimpan di memori per path dan parameter selama TTL di tabel. Di antara dua panggilan jaringan ada jeda paling sedikit 3 detik (`MIN_GAP_SECONDS`). Poller berjalan paling cepat setiap 60 detik (`POLL_INTERVAL_SECONDS`; nilai di bawah 60 dinaikkan ke 60).
+- **Cache dan jeda.** Setiap respons disimpan di memori per path dan parameter selama TTL di tabel. Di antara dua panggilan jaringan ada jeda paling sedikit 3 detik (`MIN_GAP_SECONDS`). Poller berjalan setiap 180 detik (`POLL_INTERVAL_SECONDS`, bawaan 180; nilai di bawah 60 dinaikkan ke 60). TTL membatasi laju walau interval diperkecil.
+- **Anggaran harian.** Setiap permintaan ke MAGMA dihitung per hari UTC di `.cache/kuota.json` (reset 00:00 UTC, 07:00 WIB). Perkiraan dengan 10 gunung VAR: VEN dan VONA 2 x 480, VAR sekitar 450, status-date sekitar 120, list 24, total sekitar 1.550 per hari. Di 3.500 (`MAGMA_BATAS_LUNAK`) VAR hanya untuk `JANGKAU_PANTAU`; di 4.500 (`MAGMA_BATAS_KERAS`) tidak ada permintaan baru sampai reset. Batas yang dikutip dari dokumentasi API: 60 per menit dan 5.000 per hari per app_id. `GET /api/kuota` menampilkan jumlah hari ini per endpoint.
+- **Jawaban 429.** Client membaca `Retry-After` dan menahan semua permintaan sampai waktunya lewat, juga setelah restart. Selama itu store tetap menyajikan data terakhir dengan jam ambil aslinya.
 - **Hanya endpoint terdokumentasi.** Path di luar `ALLOWED_PREFIXES` ditolak sebelum permintaan keluar.
 - **Satu mesin live.** Hanya satu mesin tim yang memakai `JANGKAU_MODE=live`. Anggota lain memakai replay, sehingga kredensial tidak dibagi dan batas login tidak terlampaui.
 - **Mode replay.** `SumberReplay` membaca respons asli API yang disimpan di `fixtures/` (diambil 11 Des 2026 dengan `ambil_fixtures.py`) dan memutarnya secara kronologis, satu kejadian per langkah. Mode ini tidak menyentuh jaringan; CI selalu berjalan di mode ini. Skenario: `lewotobi_nov2024`, `krakatau_sep2026`, `dukono_mei2026`, `semeru_des2026`, `awu_des2026`, atau `semua`.
