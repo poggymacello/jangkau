@@ -14,7 +14,7 @@ import type {
   StyleSpecification,
 } from 'maplibre-gl'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
-import { DEM_ATTRIBUTION, DEM_URL } from '../jangkau/map-style'
+import { CITRA_URL, DEM_ATTRIBUTION, DEM_URL } from '../jangkau/map-style'
 
 /** Puncak Lewotobi Laki-laki, sama dengan pusat peta halaman cerita. */
 export const PUNCAK: [number, number] = [122.7682, -8.5389]
@@ -25,6 +25,7 @@ const HIJAU = '#249057' // --received
 const ABU = '#a39b91'
 const KONTUR = '#8a5a2b'
 
+const GAYA_MS = 50 // jeda pembaruan gelombang dan desa (~20 fps)
 const R_MAKS = 26 // km, sedikit di atas radius data cerita (25 km)
 const PERIODE = 14 // detik per gelombang
 const TUMBUH = 9 // gelombang melebar, hampir rata supaya terlihat melewati desa satu per satu
@@ -35,7 +36,8 @@ const dem = (): StyleSpecification['sources'][string] => ({
   tiles: [DEM_URL],
   encoding: 'terrarium',
   tileSize: 256,
-  maxzoom: 14,
+  // z13 cukup untuk orbit beranda; z14 melipatgandakan jumlah tile di latar depan
+  maxzoom: 13,
   attribution: DEM_ATTRIBUTION,
 })
 
@@ -48,11 +50,9 @@ const GAYA: StyleSpecification = {
     // citra sama dengan gaya Satelit dasbor; edisi 2016 karena berlisensi CC BY 4.0
     citra: {
       type: 'raster',
-      tiles: [
-        'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg',
-      ],
+      tiles: [CITRA_URL],
       tileSize: 256,
-      maxzoom: 14,
+      maxzoom: 13,
       attribution:
         'Citra: Sentinel-2 cloudless 2016 oleh EOX IT Services GmbH, CC BY 4.0 (berisi data Copernicus Sentinel 2016 yang diolah)',
     },
@@ -133,7 +133,7 @@ const GAYA: StyleSpecification = {
 
 const KOSONG: FeatureCollection = { type: 'FeatureCollection', features: [] }
 
-function lingkar(km: number, n = 120): [number, number][] {
+function lingkar(km: number, n = 72): [number, number][] {
   const [lon, lat] = PUNCAK
   const dx = km / (111.32 * Math.cos((lat * Math.PI) / 180))
   const dy = km / 110.574
@@ -176,7 +176,7 @@ function ubinKontur(lib: MapLib) {
     demKontur = new mlcontour.DemSource({
       url: DEM_URL,
       encoding: 'terrarium',
-      maxzoom: 13,
+      maxzoom: 12,
       worker: true,
       id: 'beranda-dem',
     })
@@ -312,6 +312,10 @@ const PENGUAT = 0.003 // km per px selisih, kecil supaya mendekat halus tanpa be
 
 const majuKe = (t: number) => keluar(Math.min(1, t / 9))
 
+/** Kamera mulai dari detik ke-9, saat turun dari atas sudah selesai: sudut pandang pertama sama
+ * dengan poster di belakang peta, dan tile yang dimuat sebelum peta tampil adalah tile orbit. */
+const T_AWAL = 9
+
 /** Kamera pada detik t sejak peta tampil. Awal: turun dari atas, lalu mengorbit pelan. */
 function kamera(t: number, lebar: number, d: number) {
   const hp = lebar < 640
@@ -365,7 +369,7 @@ export async function mulaiLatar(
   let d = 4.4 // km titik pandang di depan puncak, disetel terus supaya kawah di SASARAN_Y
   const awal = o.reduce
     ? { ...KAMERA_DIAM, center: pusat(KAMERA_DIAM.bearing, d) }
-    : kamera(0, el.clientWidth, d)
+    : kamera(T_AWAL, el.clientWidth, d)
   const map = new lib.Map({
     container: el,
     style: GAYA,
@@ -403,13 +407,28 @@ export async function mulaiLatar(
     kawahKeLayar()
   }
 
+  let tGaya = -1e9
   const bingkai = (now: number) => {
     if (mati) return
-    const t = (now - t0) / 1000
+    const t = T_AWAL + (now - t0) / 1000
     map.jumpTo(kamera(t, el.clientWidth, d))
+    if (now - tGaya >= GAYA_MS) {
+      tGaya = now
+      perbaruiGaya(t)
+    }
 
-    // gelombang mulai setelah kamera hampir selesai turun
-    const tg = t - 4.5
+    // selama kamera masih turun, d baru berpengaruh sebagian (d * k), jadi penyetelan ikut ditahan
+    const k = majuKe(t)
+    const y = kawahKeLayar()
+    if (k > 0.5) setel(y, k)
+    raf = requestAnimationFrame(bingkai)
+  }
+
+  /** Gelombang dan desa. setData dan setPaintProperty berat (worker dan evaluasi ulang gaya),
+   * jadi tidak dijalankan tiap bingkai. */
+  const perbaruiGaya = (t: number) => {
+    // gelombang pertama mulai sedetik setelah peta tampil
+    const tg = t - T_AWAL - 1
     const g =
       tg > 0 ? gelombangPada(tg % PERIODE) : { r: -1, garis: 0, hijau: 0 }
     const src = map.getSource('gelombang') as GeoJSONSource | undefined
@@ -452,12 +471,6 @@ export async function mulaiLatar(
       ['interpolate', ['linear'], lewat, 0, 0.8, 2, 0],
       0,
     ])
-
-    // selama kamera masih turun, d baru berpengaruh sebagian (d * k), jadi penyetelan ikut ditahan
-    const k = majuKe(t)
-    const y = kawahKeLayar()
-    if (k > 0.5) setel(y, k)
-    raf = requestAnimationFrame(bingkai)
   }
 
   map.on('load', () => {
@@ -482,7 +495,8 @@ export async function mulaiLatar(
       raf = requestAnimationFrame(bingkai)
     }
     map.once('idle', tunjuk)
-    window.setTimeout(tunjuk, 5000)
+    // jangan menunggu semua tile cakrawala; poster di belakang menutup sisa yang belum termuat
+    window.setTimeout(tunjuk, 2500)
   })
 
   return () => {

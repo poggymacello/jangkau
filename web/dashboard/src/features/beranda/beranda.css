@@ -1,4 +1,9 @@
 /* Halaman depan (/). Peta 3D terang di dasar, tabir putih hangat untuk keterbacaan, teks paling atas. */
+.beranda-poster {
+  position: absolute;
+  inset: 0;
+  background: url('./poster-beranda.webp') center 62% / cover no-repeat;
+}
 .beranda-peta {
   position: absolute;
   inset: 0;

@@ -37,7 +37,9 @@ INFO_BENCANA = {
     "/api/info/{lokasi_id}",
 }
 # GET teknis: tidak memuat status/rekomendasi/kejadian
-TEKNIS = {"/api/health", "/api/kuota", "/api/operator/saya", "/api/replay/status", "/api/notifikasi/kunci"}
+TEKNIS = {"/api/health", "/api/kuota", "/api/operator/saya", "/api/replay/status", "/api/notifikasi/kunci",
+          # tile peta (gambar elevasi dan citra), bukan informasi kebencanaan
+          "/api/ubin/dem/{z}/{x}/{y}.png", "/api/ubin/citra/{z}/{y}/{x}.jpg"}
 
 
 @pytest.fixture
