@@ -1,3 +1,4 @@
+**Bahasa Indonesia** | [English](README.en.md)
 # Jangkau - Rekomendasi Resmi Sampai ke Lapangan
 
 ![Jangkau: dari laporan resmi MAGMA ke lembar per lokasi dan dasbor BPBD](docs/img/jangkau-banner.png)
